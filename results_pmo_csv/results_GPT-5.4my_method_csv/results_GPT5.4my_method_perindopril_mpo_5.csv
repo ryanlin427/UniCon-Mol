@@ -1,0 +1,845 @@
+﻿generation,smiles,score,sub_score,explore/exploit
+1,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1cccc(-c2ccccn2)c1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",explore
+2,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1cccc2ncccc12,0.7008,"{'TanimotoScoringFunction_0': 0.4911, 'RDKit_num_aromatic_rings': 1.0}",exploit
+3,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1cccc2scnc12,0.7103,"{'TanimotoScoringFunction_0': 0.5046, 'RDKit_num_aromatic_rings': 1.0}",explore
+4,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1cccc(-c2ccccn2)c1,0.6827,"{'TanimotoScoringFunction_0': 0.4661, 'RDKit_num_aromatic_rings': 1.0}",exploit
+5,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1,0.6827,"{'TanimotoScoringFunction_0': 0.4661, 'RDKit_num_aromatic_rings': 1.0}",explore
+6,DUPLICATE,N/A,{},exploit
+6,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccsc2)cc1,0.6916,"{'TanimotoScoringFunction_0': 0.4783, 'RDKit_num_aromatic_rings': 1.0}",middle
+7,DUPLICATE,N/A,{},explore
+7,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2cncnc2)cc1,0.6827,"{'TanimotoScoringFunction_0': 0.4661, 'RDKit_num_aromatic_rings': 1.0}",middle
+8,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1,0.6827,"{'TanimotoScoringFunction_0': 0.4661, 'RDKit_num_aromatic_rings': 1.0}",exploit
+9,DUPLICATE,N/A,{},explore
+9,DUPLICATE,N/A,{},middle
+10,DUPLICATE,N/A,{},exploit
+10,CCOC(=O)C(NC(C)CC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccc2)cc1,0.6827,"{'TanimotoScoringFunction_0': 0.4661, 'RDKit_num_aromatic_rings': 1.0}",middle
+11,CCOC(=O)C(NC(C)CCC(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1,0.6921,"{'TanimotoScoringFunction_0': 0.479, 'RDKit_num_aromatic_rings': 1.0}",explore
+12,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",exploit
+13,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",explore
+14,DUPLICATE,N/A,{},exploit
+14,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2cccnc2)cc1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",middle
+15,DUPLICATE,N/A,{},explore
+15,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2cncnc2)cc1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",middle
+16,CCOC(=O)C(NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1)c1ccccc1,0.2353,"{'TanimotoScoringFunction_0': 0.4091, 'RDKit_num_aromatic_rings': 0.1353}",exploit
+17,CCCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)C(=O)OCC,0.0183,"{'TanimotoScoringFunction_0': 1.0, 'RDKit_num_aromatic_rings': 0.0003}",explore
+18,DUPLICATE,N/A,{},exploit
+18,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncn2)cc1,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",middle
+19,CCOC(=O)C(NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1)c1ccc(C)cc1,0.2366,"{'TanimotoScoringFunction_0': 0.4135, 'RDKit_num_aromatic_rings': 0.1353}",explore
+20,CCOC(=O)C(NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1)c1ccncc1,0.2353,"{'TanimotoScoringFunction_0': 0.4091, 'RDKit_num_aromatic_rings': 0.1353}",exploit
+21,CCCC(NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1)C(=O)OCC,0.7652,"{'TanimotoScoringFunction_0': 0.5856, 'RDKit_num_aromatic_rings': 1.0}",explore
+22,CCCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1,0.6975,"{'TanimotoScoringFunction_0': 0.4865, 'RDKit_num_aromatic_rings': 1.0}",exploit
+23,CCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1,0.6682,"{'TanimotoScoringFunction_0': 0.4464, 'RDKit_num_aromatic_rings': 1.0}",explore
+24,CCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1,0.6682,"{'TanimotoScoringFunction_0': 0.4464, 'RDKit_num_aromatic_rings': 1.0}",exploit
+25,DUPLICATE,N/A,{},explore
+25,DUPLICATE,N/A,{},middle
+26,DUPLICATE,N/A,{},exploit
+26,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(F)cc1,0.2899,"{'TanimotoScoringFunction_0': 0.6211, 'RDKit_num_aromatic_rings': 0.1353}",middle
+27,INVALID,N/A,{},explore
+27,DUPLICATE,N/A,{},middle
+28,DUPLICATE,N/A,{},exploit
+28,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccoc2)cc1,0.7391,"{'TanimotoScoringFunction_0': 0.5463, 'RDKit_num_aromatic_rings': 1.0}",middle
+29,CCCC(NC(C)C(=O)OCC)(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccncc2)cc1,0.6952,"{'TanimotoScoringFunction_0': 0.4833, 'RDKit_num_aromatic_rings': 1.0}",explore
+30,DUPLICATE,N/A,{},exploit
+30,DUPLICATE,N/A,{},middle
+31,DUPLICATE,N/A,{},explore
+31,CCCC(NC(C)C(=O)OCC)(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2cnccn2)cc1,0.6952,"{'TanimotoScoringFunction_0': 0.4833, 'RDKit_num_aromatic_rings': 1.0}",middle
+32,CCCC(NC(C(=O)OCC)c1ccc(-c2cnccn2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7467,"{'TanimotoScoringFunction_0': 0.5575, 'RDKit_num_aromatic_rings': 1.0}",exploit
+33,CCCC(NC(C(=O)OCC)c1ccccc1-c1cnccn1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7467,"{'TanimotoScoringFunction_0': 0.5575, 'RDKit_num_aromatic_rings': 1.0}",explore
+34,CCOC(=O)C(NC(C)CC)c1ccc(-c2ccncc2)cc1C(=O)N1C(C(=O)O)CC2CCCCC21,0.695,"{'TanimotoScoringFunction_0': 0.4831, 'RDKit_num_aromatic_rings': 1.0}",exploit
+35,DUPLICATE,N/A,{},explore
+35,CCOC(=O)C(NC(C)CC)c1ccc(-c2ccccn2)cc1C(=O)N1C(C(=O)O)CC2CCCCC21,0.695,"{'TanimotoScoringFunction_0': 0.4831, 'RDKit_num_aromatic_rings': 1.0}",middle
+36,CCCC(C)NC(C(=O)OCC)c1ccc(-c2ccccn2)cc1C(=O)N1C(C(=O)O)CC2CCCCC21,0.7221,"{'TanimotoScoringFunction_0': 0.5214, 'RDKit_num_aromatic_rings': 1.0}",exploit
+37,CCCC(C)NC(C(=O)OCC)c1ccc(-c2cccc3ccccc23)cc1C(=O)N1C(C(=O)O)CC2CCCCC21,0.253,"{'TanimotoScoringFunction_0': 0.4729, 'RDKit_num_aromatic_rings': 0.1353}",explore
+38,CCCC(NC(C(=O)OCC)c1ccc(-c2ccncc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7467,"{'TanimotoScoringFunction_0': 0.5575, 'RDKit_num_aromatic_rings': 1.0}",exploit
+39,CCOC(=O)C(NC(CC)C(=O)N1C(C(=O)O)CC2CCCCC21)c1cccc(-c2ccncc2)c1,0.7102,"{'TanimotoScoringFunction_0': 0.5043, 'RDKit_num_aromatic_rings': 1.0}",explore
+40,CCOC(=O)C(CCCc1ccc(-c2ccncc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",exploit
+41,CCOC(=O)C(CCCc1ccc(-c2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+42,DUPLICATE,N/A,{},exploit
+42,CCOC(=O)C(CCCc1ccc(-c2cccnc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+43,DUPLICATE,N/A,{},explore
+43,CCOC(=O)C(CCCc1ccc(-c2cnccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+44,DUPLICATE,N/A,{},exploit
+44,CCOC(=O)C(CCCc1ccc(-c2cncnc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+45,CCOC(=O)C(CCCc1ccc(-c2ccccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+46,DUPLICATE,N/A,{},exploit
+46,DUPLICATE,N/A,{},middle
+47,DUPLICATE,N/A,{},explore
+47,COC(=O)C(CCCc1ccc(-c2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7192,"{'TanimotoScoringFunction_0': 0.5172, 'RDKit_num_aromatic_rings': 1.0}",middle
+48,CCOC(=O)C(CC)NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccc2)cc1,0.7194,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 1.0}",exploit
+49,CCOC(=O)C(CC)NC(C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc(-c2ccccn2)cc1,0.7194,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 1.0}",explore
+50,CCCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccc(-c2ccncc2)cc1)C(=O)OCC,0.6863,"{'TanimotoScoringFunction_0': 0.4711, 'RDKit_num_aromatic_rings': 1.0}",exploit
+51,DUPLICATE,N/A,{},explore
+51,CCCC(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccccc1)C(=O)OCC,0.2737,"{'TanimotoScoringFunction_0': 0.5534, 'RDKit_num_aromatic_rings': 0.1353}",middle
+52,DUPLICATE,N/A,{},exploit
+52,DUPLICATE,N/A,{},middle
+53,CCOC(=O)C(CCc1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccccc1,0.6476,"{'TanimotoScoringFunction_0': 0.4194, 'RDKit_num_aromatic_rings': 1.0}",explore
+54,DUPLICATE,N/A,{},exploit
+54,CCOC(=O)C(CCCc1ccc(-c2ccncn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+55,DUPLICATE,N/A,{},explore
+55,CCOC(=O)C(CCCc1ccc(-c2ccc(F)cc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",middle
+56,DUPLICATE,N/A,{},exploit
+56,CCOC(=O)C(CCCc1ccc(-c2ccoc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+57,DUPLICATE,N/A,{},explore
+57,DUPLICATE,N/A,{},middle
+58,DUPLICATE,N/A,{},exploit
+58,DUPLICATE,N/A,{},middle
+59,CCOC(=O)C(CCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+60,CCOC(=O)C(CCCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",exploit
+61,DUPLICATE,N/A,{},explore
+61,CCOC(=O)C(CCCc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+62,DUPLICATE,N/A,{},exploit
+62,DUPLICATE,N/A,{},middle
+63,DUPLICATE,N/A,{},explore
+63,CCOC(=O)C(CCCc1ccc2ncncc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+64,DUPLICATE,N/A,{},exploit
+64,CCOC(=O)C(CCCc1ccc2ncoc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+65,CCOC(=O)C(CCCc1ccc(C)cn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3073,"{'TanimotoScoringFunction_0': 0.6979, 'RDKit_num_aromatic_rings': 0.1353}",explore
+66,DUPLICATE,N/A,{},exploit
+66,CCCOC(=O)C(CCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7663,"{'TanimotoScoringFunction_0': 0.5872, 'RDKit_num_aromatic_rings': 1.0}",middle
+67,DUPLICATE,N/A,{},explore
+67,INVALID,N/A,{},middle
+68,DUPLICATE,N/A,{},exploit
+68,DUPLICATE,N/A,{},middle
+69,CCCOC(=O)C(CCCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7663,"{'TanimotoScoringFunction_0': 0.5872, 'RDKit_num_aromatic_rings': 1.0}",explore
+70,DUPLICATE,N/A,{},exploit
+70,INVALID,N/A,{},middle
+71,CCOC(=O)C(CCCc1ccc(-c2nccs2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+72,DUPLICATE,N/A,{},exploit
+72,CCOC(=O)C(CCCc1ccc2c(c1)OCC2)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2931,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 0.1353}",middle
+73,DUPLICATE,N/A,{},explore
+73,DUPLICATE,N/A,{},middle
+74,DUPLICATE,N/A,{},exploit
+74,CCOC(=O)C(CCCc1ccc(Cl)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3035,"{'TanimotoScoringFunction_0': 0.6804, 'RDKit_num_aromatic_rings': 0.1353}",middle
+75,CCOC(=O)C(CCCc1ccccc1)c1ccc(CCNC(C)C(=O)N2C(C(=O)O)CC3CCCCC32)cc1,0.6928,"{'TanimotoScoringFunction_0': 0.48, 'RDKit_num_aromatic_rings': 1.0}",explore
+76,DUPLICATE,N/A,{},exploit
+76,DUPLICATE,N/A,{},middle
+77,CCCC(C(=O)OCC)c1ccc(CCNC(C)C(=O)N2C(C(=O)O)CC3CCCCC32)cc1,0.2914,"{'TanimotoScoringFunction_0': 0.6275, 'RDKit_num_aromatic_rings': 0.1353}",explore
+78,DUPLICATE,N/A,{},exploit
+78,COC(=O)C(CCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7496,"{'TanimotoScoringFunction_0': 0.5619, 'RDKit_num_aromatic_rings': 1.0}",middle
+79,COC(=O)C(CCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7496,"{'TanimotoScoringFunction_0': 0.5619, 'RDKit_num_aromatic_rings': 1.0}",explore
+80,CCOC(=O)C(CCCCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",exploit
+81,CCOC(=O)C(CCCCc1ccc2ccsc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",explore
+82,DUPLICATE,N/A,{},exploit
+82,DUPLICATE,N/A,{},middle
+83,CCOC(=O)C(CCCCc1ccc(-c2ccc3ccsc3c2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2673,"{'TanimotoScoringFunction_0': 0.528, 'RDKit_num_aromatic_rings': 0.1353}",explore
+84,CCOC(=O)C(CCCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",exploit
+85,CCOC(=O)C(CCCCc1ccc(Oc2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7447,"{'TanimotoScoringFunction_0': 0.5546, 'RDKit_num_aromatic_rings': 1.0}",explore
+86,DUPLICATE,N/A,{},exploit
+86,INVALID,N/A,{},middle
+87,CCOC(=O)C(CCCCc1ccc(-c2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",explore
+88,DUPLICATE,N/A,{},exploit
+88,CCOC(=O)C(CCCCc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+89,DUPLICATE,N/A,{},explore
+89,INVALID,N/A,{},middle
+90,DUPLICATE,N/A,{},exploit
+90,INVALID,N/A,{},middle
+91,CCOC(=O)C(CCCCc1ccc(-c2ccncc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",explore
+92,DUPLICATE,N/A,{},exploit
+92,CCOC(=O)C(CCCCc1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3019,"{'TanimotoScoringFunction_0': 0.6735, 'RDKit_num_aromatic_rings': 0.1353}",middle
+93,CCOC(=O)C(CCCCc1ccc(-c2cccnc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",explore
+94,DUPLICATE,N/A,{},exploit
+94,DUPLICATE,N/A,{},middle
+95,CCOC(=O)C(CCCc1ccccc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+96,DUPLICATE,N/A,{},exploit
+96,DUPLICATE,N/A,{},middle
+97,DUPLICATE,N/A,{},explore
+97,CCOC(=O)C(CCCc1ccccc1-c1cncnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+98,DUPLICATE,N/A,{},exploit
+98,DUPLICATE,N/A,{},middle
+99,DUPLICATE,N/A,{},explore
+99,CCOC(=O)C(CCCc1ccccc1-c1cnccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+100,DUPLICATE,N/A,{},exploit
+100,CCOC(=O)C(CCCc1ccc(F)c(F)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3004,"{'TanimotoScoringFunction_0': 0.6667, 'RDKit_num_aromatic_rings': 0.1353}",middle
+101,DUPLICATE,N/A,{},explore
+101,CCOC(=O)C(CCCc1ccc(-c2ccccc2)cn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+102,DUPLICATE,N/A,{},exploit
+102,CC(C)OC(=O)C(CCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7413,"{'TanimotoScoringFunction_0': 0.5495, 'RDKit_num_aromatic_rings': 1.0}",middle
+103,CCOC(=O)C(C)NC(CCCc1ccc2sccc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7577,"{'TanimotoScoringFunction_0': 0.5741, 'RDKit_num_aromatic_rings': 1.0}",explore
+104,CCOC(=O)C(C)NC(CCCc1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7577,"{'TanimotoScoringFunction_0': 0.5741, 'RDKit_num_aromatic_rings': 1.0}",exploit
+105,DUPLICATE,N/A,{},explore
+105,CCOC(=O)C(C)NC(CCCc1ccccc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2911,"{'TanimotoScoringFunction_0': 0.6263, 'RDKit_num_aromatic_rings': 0.1353}",middle
+106,DUPLICATE,N/A,{},exploit
+106,DUPLICATE,N/A,{},middle
+107,CCOC(=O)C(C)NC(Cc1ccccc1-c1ccccc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",explore
+108,DUPLICATE,N/A,{},exploit
+108,COC(=O)C(CCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7488,"{'TanimotoScoringFunction_0': 0.5607, 'RDKit_num_aromatic_rings': 1.0}",middle
+109,DUPLICATE,N/A,{},explore
+109,DUPLICATE,N/A,{},middle
+110,DUPLICATE,N/A,{},exploit
+110,INVALID,N/A,{},middle
+111,DUPLICATE,N/A,{},explore
+111,DUPLICATE,N/A,{},middle
+112,DUPLICATE,N/A,{},exploit
+112,DUPLICATE,N/A,{},middle
+113,DUPLICATE,N/A,{},explore
+113,COC(=O)C(CCCc1ccc(-c2ccccc2)cn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7192,"{'TanimotoScoringFunction_0': 0.5172, 'RDKit_num_aromatic_rings': 1.0}",middle
+114,DUPLICATE,N/A,{},exploit
+114,DUPLICATE,N/A,{},middle
+115,DUPLICATE,N/A,{},explore
+115,CCOC(=O)C(CCCc1ccc(-c2ccncc2)cn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+116,DUPLICATE,N/A,{},exploit
+116,DUPLICATE,N/A,{},middle
+117,INVALID,N/A,{},explore
+117,INVALID,N/A,{},middle
+118,DUPLICATE,N/A,{},exploit
+118,CCOC(=O)C(CCCc1ccc2nccnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+119,DUPLICATE,N/A,{},explore
+119,CCCOC(=O)C(CCCc1ccc(-c2ccoc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.746,"{'TanimotoScoringFunction_0': 0.5565, 'RDKit_num_aromatic_rings': 1.0}",middle
+120,DUPLICATE,N/A,{},exploit
+120,CCOC(=O)C(CCCc1ccccc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+121,DUPLICATE,N/A,{},explore
+121,CCOC(=O)C(CCCc1ccncc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+122,DUPLICATE,N/A,{},exploit
+122,DUPLICATE,N/A,{},middle
+123,DUPLICATE,N/A,{},explore
+123,CCOC(=O)C(CCCc1ccncc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+124,DUPLICATE,N/A,{},exploit
+124,DUPLICATE,N/A,{},middle
+125,DUPLICATE,N/A,{},explore
+125,CCOC(=O)C(CCCc1ccsc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+126,DUPLICATE,N/A,{},exploit
+126,DUPLICATE,N/A,{},middle
+127,DUPLICATE,N/A,{},explore
+127,CCOC(=O)C(CCCc1ccccc1-c1ccnnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+128,DUPLICATE,N/A,{},exploit
+128,DUPLICATE,N/A,{},middle
+129,DUPLICATE,N/A,{},explore
+129,DUPLICATE,N/A,{},middle
+130,DUPLICATE,N/A,{},exploit
+130,DUPLICATE,N/A,{},middle
+131,CCCC(C(=O)OCC)c1ccccc1-c1ccnnc1,0.4245,"{'TanimotoScoringFunction_0': 0.1802, 'RDKit_num_aromatic_rings': 1.0}",explore
+132,CCOC(=O)C(CCCc1ccccc1-c1ccccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",exploit
+133,DUPLICATE,N/A,{},explore
+133,DUPLICATE,N/A,{},middle
+134,DUPLICATE,N/A,{},exploit
+134,CCOC(=O)C(CCCc1ccc2oc3ccccc3c2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2775,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 0.1353}",middle
+135,DUPLICATE,N/A,{},explore
+135,DUPLICATE,N/A,{},middle
+136,DUPLICATE,N/A,{},exploit
+136,DUPLICATE,N/A,{},middle
+137,CCOC(=O)C(CCCc1ccc2ccccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",explore
+138,DUPLICATE,N/A,{},exploit
+138,DUPLICATE,N/A,{},middle
+139,DUPLICATE,N/A,{},explore
+139,DUPLICATE,N/A,{},middle
+140,DUPLICATE,N/A,{},exploit
+140,CCOC(=O)C(CCCc1ccc2ccsc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+141,DUPLICATE,N/A,{},explore
+141,DUPLICATE,N/A,{},middle
+142,DUPLICATE,N/A,{},exploit
+142,DUPLICATE,N/A,{},middle
+143,DUPLICATE,N/A,{},explore
+143,CCOC(=O)C(CCCc1ccccc1-c1ccoc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+144,DUPLICATE,N/A,{},exploit
+144,CCOC(=O)C(CCCc1ccc(C)c2ccccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7876,"{'TanimotoScoringFunction_0': 0.6204, 'RDKit_num_aromatic_rings': 1.0}",middle
+145,DUPLICATE,N/A,{},explore
+145,DUPLICATE,N/A,{},middle
+146,DUPLICATE,N/A,{},exploit
+146,INVALID,N/A,{},middle
+147,DUPLICATE,N/A,{},explore
+147,CCOC(=O)C(CCCc1ccc2cnccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+148,DUPLICATE,N/A,{},exploit
+148,INVALID,N/A,{},middle
+149,DUPLICATE,N/A,{},explore
+149,DUPLICATE,N/A,{},middle
+150,DUPLICATE,N/A,{},exploit
+150,DUPLICATE,N/A,{},middle
+151,DUPLICATE,N/A,{},explore
+151,DUPLICATE,N/A,{},middle
+152,DUPLICATE,N/A,{},exploit
+152,DUPLICATE,N/A,{},middle
+153,DUPLICATE,N/A,{},explore
+153,DUPLICATE,N/A,{},middle
+154,DUPLICATE,N/A,{},exploit
+154,DUPLICATE,N/A,{},middle
+155,DUPLICATE,N/A,{},explore
+155,CCOC(=O)C(CCCCc1ccc2ccncc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+156,DUPLICATE,N/A,{},exploit
+156,CCOC(=O)C(CCCCc1ccc2cnccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+157,CCOC(=O)C(CCCCc1ccccc1-c1ccccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",explore
+158,DUPLICATE,N/A,{},exploit
+158,DUPLICATE,N/A,{},middle
+159,DUPLICATE,N/A,{},explore
+159,DUPLICATE,N/A,{},middle
+160,DUPLICATE,N/A,{},exploit
+160,CCOC(=O)C(CCCCc1ccc2ccccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+161,CCOC(=O)C(CCCCc1ccc2nc3ccccc3cc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2706,"{'TanimotoScoringFunction_0': 0.541, 'RDKit_num_aromatic_rings': 0.1353}",explore
+162,DUPLICATE,N/A,{},exploit
+162,DUPLICATE,N/A,{},middle
+163,INVALID,N/A,{},explore
+163,INVALID,N/A,{},middle
+164,DUPLICATE,N/A,{},exploit
+164,INVALID,N/A,{},middle
+165,DUPLICATE,N/A,{},explore
+165,CCOC(=O)C(CCCCc1ccc2ncc3ccccc3c2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2706,"{'TanimotoScoringFunction_0': 0.541, 'RDKit_num_aromatic_rings': 0.1353}",middle
+166,INVALID,N/A,{},exploit
+166,INVALID,N/A,{},middle
+167,DUPLICATE,N/A,{},explore
+167,CCOC(=O)C(CCc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+168,CCOC(=O)C(CCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",exploit
+169,CCOC(=O)C(CCc1ccc(-c2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+170,DUPLICATE,N/A,{},exploit
+170,DUPLICATE,N/A,{},middle
+171,DUPLICATE,N/A,{},explore
+171,CCOC(=O)C(CCc1ccc(-c2ccncc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+172,DUPLICATE,N/A,{},exploit
+172,INVALID,N/A,{},middle
+173,DUPLICATE,N/A,{},explore
+173,DUPLICATE,N/A,{},middle
+174,DUPLICATE,N/A,{},exploit
+174,DUPLICATE,N/A,{},middle
+175,DUPLICATE,N/A,{},explore
+175,CCOC(=O)C(CCc1ccc(-c2cnccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+176,DUPLICATE,N/A,{},exploit
+176,DUPLICATE,N/A,{},middle
+177,CCOC(=O)C(CCc1ccc(-c2cccnc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+178,DUPLICATE,N/A,{},exploit
+178,DUPLICATE,N/A,{},middle
+179,CCOC(=O)C(CCc1ccccc1-c1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+180,DUPLICATE,N/A,{},exploit
+180,DUPLICATE,N/A,{},middle
+181,CCOC(=O)C(CCc1ccccc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+182,DUPLICATE,N/A,{},exploit
+182,CCOC(=O)C(CCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",middle
+183,CCOC(=O)C(CCc1ccc2sccc2c1)NC(C)C(=O)N1CC2c3ccccc3C2CC1C(=O)O,0.2188,"{'TanimotoScoringFunction_0': 0.3538, 'RDKit_num_aromatic_rings': 0.1353}",explore
+184,DUPLICATE,N/A,{},exploit
+184,DUPLICATE,N/A,{},middle
+185,CCOC(=O)C(NC(C)CCc1ccccc1-c1nccs1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7194,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 1.0}",explore
+186,CCOC(=O)C(NC(C)CCc1ccc2sccc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7391,"{'TanimotoScoringFunction_0': 0.5463, 'RDKit_num_aromatic_rings': 1.0}",exploit
+187,CCOC(=O)C(NC(C)CCc1ccc2ncsc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7391,"{'TanimotoScoringFunction_0': 0.5463, 'RDKit_num_aromatic_rings': 1.0}",explore
+188,CCOC(=O)C(NC(C)c1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7303,"{'TanimotoScoringFunction_0': 0.5333, 'RDKit_num_aromatic_rings': 1.0}",exploit
+189,CCOC(=O)C(NC(C)c1ccc(Oc2ccccc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.6918,"{'TanimotoScoringFunction_0': 0.4786, 'RDKit_num_aromatic_rings': 1.0}",explore
+190,DUPLICATE,N/A,{},exploit
+190,CCOC(=O)C(NC(C)c1ccc2sccc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7303,"{'TanimotoScoringFunction_0': 0.5333, 'RDKit_num_aromatic_rings': 1.0}",middle
+191,DUPLICATE,N/A,{},explore
+191,CCOC(=O)C(NC(C)c1ccc2cc(F)sc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7234,"{'TanimotoScoringFunction_0': 0.5234, 'RDKit_num_aromatic_rings': 1.0}",middle
+192,DUPLICATE,N/A,{},exploit
+192,DUPLICATE,N/A,{},middle
+193,CCOC(=O)C(NC(C)c1ccc2ccsc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7303,"{'TanimotoScoringFunction_0': 0.5333, 'RDKit_num_aromatic_rings': 1.0}",explore
+194,DUPLICATE,N/A,{},exploit
+194,CCOC(=O)C(CCCc1ccc2ccoc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+195,DUPLICATE,N/A,{},explore
+195,DUPLICATE,N/A,{},middle
+196,DUPLICATE,N/A,{},exploit
+196,INVALID,N/A,{},middle
+197,DUPLICATE,N/A,{},explore
+197,CCOC(=O)C(CCCc1cccc2ccccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+198,DUPLICATE,N/A,{},exploit
+198,DUPLICATE,N/A,{},middle
+199,DUPLICATE,N/A,{},explore
+199,CCOC(=O)C(CCCc1ccc2ccncc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+200,DUPLICATE,N/A,{},exploit
+200,INVALID,N/A,{},middle
+201,DUPLICATE,N/A,{},explore
+201,CCOC(=O)C(CCCc1ccc2cccnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+202,DUPLICATE,N/A,{},exploit
+202,DUPLICATE,N/A,{},middle
+203,CCOC(=O)C(CCCc1ccc2nc3ccccc3cc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.274,"{'TanimotoScoringFunction_0': 0.5546, 'RDKit_num_aromatic_rings': 0.1353}",explore
+204,DUPLICATE,N/A,{},exploit
+204,CCOC(=O)C(CCCc1nc2ccccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+205,CCOC(=O)C(CCCc1nc2ccccc2s1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+206,DUPLICATE,N/A,{},exploit
+206,DUPLICATE,N/A,{},middle
+207,DUPLICATE,N/A,{},explore
+207,CCOC(=O)C(CCCc1ccc(-c2cc(F)ccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",middle
+208,DUPLICATE,N/A,{},exploit
+208,DUPLICATE,N/A,{},middle
+209,DUPLICATE,N/A,{},explore
+209,DUPLICATE,N/A,{},middle
+210,DUPLICATE,N/A,{},exploit
+210,INVALID,N/A,{},middle
+211,DUPLICATE,N/A,{},explore
+211,DUPLICATE,N/A,{},middle
+212,DUPLICATE,N/A,{},exploit
+212,DUPLICATE,N/A,{},middle
+213,DUPLICATE,N/A,{},explore
+213,CCOC(=O)C(CCCc1ccc(-c2ccc(Cl)cc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",middle
+214,DUPLICATE,N/A,{},exploit
+214,DUPLICATE,N/A,{},middle
+215,CCOC(=O)C(CCCc1ccc(-c2nccc3ccccc23)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2673,"{'TanimotoScoringFunction_0': 0.528, 'RDKit_num_aromatic_rings': 0.1353}",explore
+216,DUPLICATE,N/A,{},exploit
+216,INVALID,N/A,{},middle
+217,DUPLICATE,N/A,{},explore
+217,CCOC(=O)C(CCCc1ccc(-c2ccc3ccccc3n2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2673,"{'TanimotoScoringFunction_0': 0.528, 'RDKit_num_aromatic_rings': 0.1353}",middle
+218,DUPLICATE,N/A,{},exploit
+218,INVALID,N/A,{},middle
+219,DUPLICATE,N/A,{},explore
+219,DUPLICATE,N/A,{},middle
+220,DUPLICATE,N/A,{},exploit
+220,DUPLICATE,N/A,{},middle
+221,CCOC(=O)C(NC(C)CC)C(=O)N1C(C(=O)O)CC2CCCCC21,0.0157,"{'TanimotoScoringFunction_0': 0.7375, 'RDKit_num_aromatic_rings': 0.0003}",explore
+222,CCOC(=O)C(C)NC(CCc1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7684,"{'TanimotoScoringFunction_0': 0.5905, 'RDKit_num_aromatic_rings': 1.0}",exploit
+223,DUPLICATE,N/A,{},explore
+223,DUPLICATE,N/A,{},middle
+224,CCOC(=O)C(NC(C)CCCc1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7291,"{'TanimotoScoringFunction_0': 0.5315, 'RDKit_num_aromatic_rings': 1.0}",exploit
+225,CCOC(=O)C(NC(C)CCCc1cccc2ncccc12)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7194,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 1.0}",explore
+226,CCOC(=O)C(C)NC(Cc1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7596,"{'TanimotoScoringFunction_0': 0.5769, 'RDKit_num_aromatic_rings': 1.0}",exploit
+227,CCCC(NC(C)C(=O)OCC)C(=O)N1C(C(=O)O)CC2CCCCC21,0.0173,"{'TanimotoScoringFunction_0': 0.8933, 'RDKit_num_aromatic_rings': 0.0003}",explore
+228,DUPLICATE,N/A,{},exploit
+228,CCOC(=O)C(C)NC(Cc1ccc2sccc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7596,"{'TanimotoScoringFunction_0': 0.5769, 'RDKit_num_aromatic_rings': 1.0}",middle
+229,INVALID,N/A,{},explore
+229,INVALID,N/A,{},middle
+230,DUPLICATE,N/A,{},exploit
+230,INVALID,N/A,{},middle
+231,INVALID,N/A,{},explore
+231,INVALID,N/A,{},middle
+232,INVALID,N/A,{},exploit
+232,CCOC(=O)C(C)NC(=O)C(Cc1ccc2sccc2c1)N1C(C(=O)O)CC2CCCCC21,0.6814,"{'TanimotoScoringFunction_0': 0.4643, 'RDKit_num_aromatic_rings': 1.0}",middle
+233,CCOC(=O)C(C)NC(=O)C(Cc1ccccc1)N1C(C(=O)O)CC2CCCCC21,0.2614,"{'TanimotoScoringFunction_0': 0.5049, 'RDKit_num_aromatic_rings': 0.1353}",explore
+234,CCOC(=O)C(C)NC(=O)C(CCc1ccc2occc2c1)N1C(C(=O)O)CC2CCCCC21,0.6913,"{'TanimotoScoringFunction_0': 0.4779, 'RDKit_num_aromatic_rings': 1.0}",exploit
+235,CCOC(=O)C(C)NC(=O)C(CCc1ccccc1-c1ccccn1)N1C(C(=O)O)CC2CCCCC21,0.6653,"{'TanimotoScoringFunction_0': 0.4426, 'RDKit_num_aromatic_rings': 1.0}",explore
+236,DUPLICATE,N/A,{},exploit
+236,COC(=O)C(C)NC(=O)C(CCc1ccc2occc2c1)N1C(C(=O)O)CC2CCCCC21,0.6433,"{'TanimotoScoringFunction_0': 0.4138, 'RDKit_num_aromatic_rings': 1.0}",middle
+237,COC(=O)C(C)NC(=O)C(CCc1ccc(-c2ccccc2)nc1)N1C(C(=O)O)CC2CCCCC21,0.6197,"{'TanimotoScoringFunction_0': 0.384, 'RDKit_num_aromatic_rings': 1.0}",explore
+238,DUPLICATE,N/A,{},exploit
+238,DUPLICATE,N/A,{},middle
+239,CCOC(=O)C(C)NC(=O)C(CCc1ccccc1-c1ccncc1)N1C(C(=O)O)CC2CCCCC21,0.6653,"{'TanimotoScoringFunction_0': 0.4426, 'RDKit_num_aromatic_rings': 1.0}",explore
+240,DUPLICATE,N/A,{},exploit
+240,DUPLICATE,N/A,{},middle
+241,DUPLICATE,N/A,{},explore
+241,CCOC(=O)C(C)NC(=O)C(CCc1ccc2scnc2c1)N1C(C(=O)O)CC2CCCCC21,0.6913,"{'TanimotoScoringFunction_0': 0.4779, 'RDKit_num_aromatic_rings': 1.0}",middle
+242,DUPLICATE,N/A,{},exploit
+242,CCOC(=O)C(CCc1ccc2ccoc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",middle
+243,CCOC(=O)C(CCc1ccc2ccccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+244,CCOC(=O)C(CCc1ccc2occc2c1)c1ccc(NC(C)C(=O)N2C(C(=O)O)CC3CCCCC32)cc1,0.2549,"{'TanimotoScoringFunction_0': 0.48, 'RDKit_num_aromatic_rings': 0.1353}",exploit
+245,CCOC(=O)CCCc1ccc(-c2ccc(NC(C)C(=O)N3C(C(=O)O)CC4CCCCC43)cc2)cc1,0.6831,"{'TanimotoScoringFunction_0': 0.4667, 'RDKit_num_aromatic_rings': 1.0}",explore
+246,DUPLICATE,N/A,{},exploit
+246,CCOC(=O)C(CCc1ccc2oc3ccccc3c2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2812,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 0.1353}",middle
+247,CCOC(=O)C(CCc1cc2ccccc2s1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",explore
+248,DUPLICATE,N/A,{},exploit
+248,DUPLICATE,N/A,{},middle
+249,CCOC(=O)C(CCc1ccc2ncoc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",explore
+250,INVALID,N/A,{},exploit
+250,INVALID,N/A,{},middle
+251,DUPLICATE,N/A,{},explore
+251,CCOC(=O)C(CCc1ccc(Cl)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3083,"{'TanimotoScoringFunction_0': 0.7021, 'RDKit_num_aromatic_rings': 0.1353}",middle
+252,DUPLICATE,N/A,{},exploit
+252,DUPLICATE,N/A,{},middle
+253,DUPLICATE,N/A,{},explore
+253,CCOC(=O)C(CCc1ccc(-c2ccc(F)cc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7676,"{'TanimotoScoringFunction_0': 0.5893, 'RDKit_num_aromatic_rings': 1.0}",middle
+254,DUPLICATE,N/A,{},exploit
+254,DUPLICATE,N/A,{},middle
+255,DUPLICATE,N/A,{},explore
+255,DUPLICATE,N/A,{},middle
+256,DUPLICATE,N/A,{},exploit
+256,INVALID,N/A,{},middle
+257,DUPLICATE,N/A,{},explore
+257,CCOC(=O)C(CCc1ccc(-c2ccncn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+258,DUPLICATE,N/A,{},exploit
+258,INVALID,N/A,{},middle
+259,DUPLICATE,N/A,{},explore
+259,CCOC(=O)C(CCc1ccc(-c2cccs2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+260,DUPLICATE,N/A,{},exploit
+260,INVALID,N/A,{},middle
+261,DUPLICATE,N/A,{},explore
+261,DUPLICATE,N/A,{},middle
+262,DUPLICATE,N/A,{},exploit
+262,INVALID,N/A,{},middle
+263,CCOC(=O)C(Cc1ccc(-c2ccccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7568,"{'TanimotoScoringFunction_0': 0.5727, 'RDKit_num_aromatic_rings': 1.0}",explore
+264,DUPLICATE,N/A,{},exploit
+264,DUPLICATE,N/A,{},middle
+265,CCOC(=O)C(Cc1ccc(-c2cccnc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7568,"{'TanimotoScoringFunction_0': 0.5727, 'RDKit_num_aromatic_rings': 1.0}",explore
+266,INVALID,N/A,{},exploit
+266,INVALID,N/A,{},middle
+267,DUPLICATE,N/A,{},explore
+267,CCOC(=O)C(Cc1ccc(-c2ccoc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7673,"{'TanimotoScoringFunction_0': 0.5888, 'RDKit_num_aromatic_rings': 1.0}",middle
+268,DUPLICATE,N/A,{},exploit
+268,INVALID,N/A,{},middle
+269,CCOC(=O)C(Cc1ccc(-c2ccccc2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7568,"{'TanimotoScoringFunction_0': 0.5727, 'RDKit_num_aromatic_rings': 1.0}",explore
+270,DUPLICATE,N/A,{},exploit
+270,DUPLICATE,N/A,{},middle
+271,CCOC(=O)C(Cc1ccc(-c2nc3ccccc3s2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2677,"{'TanimotoScoringFunction_0': 0.5294, 'RDKit_num_aromatic_rings': 0.1353}",explore
+272,CCOC(=O)C(Cc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7898,"{'TanimotoScoringFunction_0': 0.6238, 'RDKit_num_aromatic_rings': 1.0}",exploit
+273,CCCC(C(=O)OCC)c1ccc2sccc2c1NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7807,"{'TanimotoScoringFunction_0': 0.6095, 'RDKit_num_aromatic_rings': 1.0}",explore
+274,DUPLICATE,N/A,{},exploit
+274,INVALID,N/A,{},middle
+275,CCCC(C(=O)OCC)c1ccc2sc3ccccc3c2c1NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2721,"{'TanimotoScoringFunction_0': 0.547, 'RDKit_num_aromatic_rings': 0.1353}",explore
+276,DUPLICATE,N/A,{},exploit
+276,DUPLICATE,N/A,{},middle
+277,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc2sc3ccccc3c2c1,0.2647,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 0.1353}",explore
+278,DUPLICATE,N/A,{},exploit
+278,DUPLICATE,N/A,{},middle
+279,CCCC(NC(C(=O)OCC)c1ccc2sc3ccccc3c2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2711,"{'TanimotoScoringFunction_0': 0.5431, 'RDKit_num_aromatic_rings': 0.1353}",explore
+280,DUPLICATE,N/A,{},exploit
+280,INVALID,N/A,{},middle
+281,CCOC(=O)C(NC(C)C)c1ccccc1NC(=O)C1C(C(=O)O)CC2CCCCC21,0.2332,"{'TanimotoScoringFunction_0': 0.4018, 'RDKit_num_aromatic_rings': 0.1353}",explore
+282,INVALID,N/A,{},exploit
+282,INVALID,N/A,{},middle
+283,CCOC(=O)C(NC(C)c1ccccc1)c1ccc(NC(=O)C2C(C(=O)O)CC3CCCCC32)nc1,0.584,"{'TanimotoScoringFunction_0': 0.3411, 'RDKit_num_aromatic_rings': 1.0}",explore
+284,INVALID,N/A,{},exploit
+284,INVALID,N/A,{},middle
+285,DUPLICATE,N/A,{},explore
+285,COC(=O)C(NC(C)c1ccccc1)c1ccc(NC(=O)C2C(C(=O)O)CC3CCCCC32)nc1,0.5365,"{'TanimotoScoringFunction_0': 0.2879, 'RDKit_num_aromatic_rings': 1.0}",middle
+286,DUPLICATE,N/A,{},exploit
+286,DUPLICATE,N/A,{},middle
+287,INVALID,N/A,{},explore
+287,CCCC(C)NC(C(=O)OCC)c1ccncc1NC(=O)C1C(C(=O)O)CC2CCCCC21,0.2482,"{'TanimotoScoringFunction_0': 0.4554, 'RDKit_num_aromatic_rings': 0.1353}",middle
+288,DUPLICATE,N/A,{},exploit
+288,DUPLICATE,N/A,{},middle
+289,CCOC(=O)C(NCCc1ccccc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2717,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 0.1353}",explore
+290,CCOC(=O)C(NCCc1ccc2occc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7071,"{'TanimotoScoringFunction_0': 0.5, 'RDKit_num_aromatic_rings': 1.0}",exploit
+291,CCCNC(C(=O)OCC)C(=O)N1C(C(=O)O)CC2CCCCC21,0.0155,"{'TanimotoScoringFunction_0': 0.7125, 'RDKit_num_aromatic_rings': 0.0003}",explore
+292,DUPLICATE,N/A,{},exploit
+292,CCOC(=O)C(C)NC(Cc1ccc(F)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2893,"{'TanimotoScoringFunction_0': 0.6186, 'RDKit_num_aromatic_rings': 0.1353}",middle
+293,CCOC(=O)C(C)NC(Cc1ccc(-c2ccncc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",explore
+294,DUPLICATE,N/A,{},exploit
+294,INVALID,N/A,{},middle
+295,DUPLICATE,N/A,{},explore
+295,CCOC(=O)C(C)NC(Cc1ccc(-c2cncnc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",middle
+296,DUPLICATE,N/A,{},exploit
+296,INVALID,N/A,{},middle
+297,DUPLICATE,N/A,{},explore
+297,CCOC(=O)C(C)NC(Cc1ccc(-c2cccnc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",middle
+298,DUPLICATE,N/A,{},exploit
+298,DUPLICATE,N/A,{},middle
+299,DUPLICATE,N/A,{},explore
+299,CCOC(=O)C(C)NC(Cc1ccc(-c2ccoc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7385,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 1.0}",middle
+300,DUPLICATE,N/A,{},exploit
+300,DUPLICATE,N/A,{},middle
+301,CCOC(=O)C(C)NC(Cc1ccc(-c2ccsc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7385,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 1.0}",explore
+302,DUPLICATE,N/A,{},exploit
+302,CCOC(=O)C(C)NC(Cc1ccc2c(c1)OCO2)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2794,"{'TanimotoScoringFunction_0': 0.5769, 'RDKit_num_aromatic_rings': 0.1353}",middle
+303,CCOC(=O)C(C)NC(Cc1ccc(-c2ccccc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",explore
+304,INVALID,N/A,{},exploit
+304,INVALID,N/A,{},middle
+305,DUPLICATE,N/A,{},explore
+305,DUPLICATE,N/A,{},middle
+306,DUPLICATE,N/A,{},exploit
+306,DUPLICATE,N/A,{},middle
+307,DUPLICATE,N/A,{},explore
+307,COC(=O)C(C)NC(Cc1ccc(-c2ccccn2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.6823,"{'TanimotoScoringFunction_0': 0.4655, 'RDKit_num_aromatic_rings': 1.0}",middle
+308,DUPLICATE,N/A,{},exploit
+308,DUPLICATE,N/A,{},middle
+309,CCOC(=O)C(C)NC(Cc1ccc(-c2ccccn2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",explore
+310,CCOC(=O)C(C)NC(Cc1ccc(-c2ccoc2-c2ccccc2)cc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2519,"{'TanimotoScoringFunction_0': 0.4688, 'RDKit_num_aromatic_rings': 0.1353}",exploit
+311,DUPLICATE,N/A,{},explore
+311,DUPLICATE,N/A,{},middle
+312,DUPLICATE,N/A,{},exploit
+312,CCOC(=O)C(C)NC(Cc1cccnc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2924,"{'TanimotoScoringFunction_0': 0.6316, 'RDKit_num_aromatic_rings': 0.1353}",middle
+313,CCOC(=O)C(C)NC(Cc1ccccc1-c1cccnc1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",explore
+314,DUPLICATE,N/A,{},exploit
+314,CC(C)OC(=O)C(CCc1ccccc1-c1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7131,"{'TanimotoScoringFunction_0': 0.5085, 'RDKit_num_aromatic_rings': 1.0}",middle
+315,DUPLICATE,N/A,{},explore
+315,DUPLICATE,N/A,{},middle
+316,CCOC(=O)C(CCc1ccc2ocnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",exploit
+317,CCOC(=O)C(CCc1ccc2ocnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccc2ocnc2c1,0.0111,"{'TanimotoScoringFunction_0': 0.3662, 'RDKit_num_aromatic_rings': 0.0003}",explore
+318,DUPLICATE,N/A,{},exploit
+318,INVALID,N/A,{},middle
+319,INVALID,N/A,{},explore
+319,INVALID,N/A,{},middle
+320,DUPLICATE,N/A,{},exploit
+320,CCOC(=O)C(CCc1ccc2c(c1)-c1ccccc1CC2)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",middle
+321,DUPLICATE,N/A,{},explore
+321,CCOC(=O)CC(CCc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",middle
+322,CCOC(=O)CC(CCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7385,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 1.0}",exploit
+323,CCOC(=O)CC(CCc1ccc2sccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7385,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 1.0}",explore
+324,CCOC(=O)CC(CCc1ccc2oc3ccccc3c2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.258,"{'TanimotoScoringFunction_0': 0.4918, 'RDKit_num_aromatic_rings': 0.1353}",exploit
+325,CCOC(=O)CC(CCc1ccccc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7101,"{'TanimotoScoringFunction_0': 0.5042, 'RDKit_num_aromatic_rings': 1.0}",explore
+326,DUPLICATE,N/A,{},exploit
+326,DUPLICATE,N/A,{},middle
+327,DUPLICATE,N/A,{},explore
+327,CCOC(=O)CC(CCc1ccncc1-c1ccccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7101,"{'TanimotoScoringFunction_0': 0.5042, 'RDKit_num_aromatic_rings': 1.0}",middle
+328,DUPLICATE,N/A,{},exploit
+328,DUPLICATE,N/A,{},middle
+329,DUPLICATE,N/A,{},explore
+329,CCOC(=O)CC(CCc1ccccc1-c1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7101,"{'TanimotoScoringFunction_0': 0.5042, 'RDKit_num_aromatic_rings': 1.0}",middle
+330,DUPLICATE,N/A,{},exploit
+330,DUPLICATE,N/A,{},middle
+331,CCOC(=O)CC(CCCc1ccccc1-c1ccncn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7013,"{'TanimotoScoringFunction_0': 0.4918, 'RDKit_num_aromatic_rings': 1.0}",explore
+332,CCOC(=O)CC(CCCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7287,"{'TanimotoScoringFunction_0': 0.531, 'RDKit_num_aromatic_rings': 1.0}",exploit
+333,CCOC(=O)CC(CCCc1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2794,"{'TanimotoScoringFunction_0': 0.5769, 'RDKit_num_aromatic_rings': 0.1353}",explore
+334,DUPLICATE,N/A,{},exploit
+334,DUPLICATE,N/A,{},middle
+335,CCOC(=O)CC(CCCc1ccccc1-c1ccccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7013,"{'TanimotoScoringFunction_0': 0.4918, 'RDKit_num_aromatic_rings': 1.0}",explore
+336,DUPLICATE,N/A,{},exploit
+336,CCOC(=O)CC(CCc1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2835,"{'TanimotoScoringFunction_0': 0.5941, 'RDKit_num_aromatic_rings': 0.1353}",middle
+337,CCOC(=O)CC(CCc1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccccc1,0.5881,"{'TanimotoScoringFunction_0': 0.3459, 'RDKit_num_aromatic_rings': 1.0}",explore
+338,DUPLICATE,N/A,{},exploit
+338,DUPLICATE,N/A,{},middle
+339,CCOC(=O)CC(CCc1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21c1ccccc1,0.5881,"{'TanimotoScoringFunction_0': 0.3459, 'RDKit_num_aromatic_rings': 1.0}",explore
+340,DUPLICATE,N/A,{},exploit
+340,CCCOC(=O)CC(CCc1ccc2occc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7194,"{'TanimotoScoringFunction_0': 0.5175, 'RDKit_num_aromatic_rings': 1.0}",middle
+341,CCOC(=O)CC(CCc1ccc2scnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7385,"{'TanimotoScoringFunction_0': 0.5455, 'RDKit_num_aromatic_rings': 1.0}",explore
+342,CCOC(=O)C(CCCc1ccc2scnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",exploit
+343,DUPLICATE,N/A,{},explore
+343,DUPLICATE,N/A,{},middle
+344,DUPLICATE,N/A,{},exploit
+344,DUPLICATE,N/A,{},middle
+345,CCOC(=O)C(CCCc1ccc2ocnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+346,DUPLICATE,N/A,{},exploit
+346,CCOC(=O)C(CCCc1ccc2nccn2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+347,DUPLICATE,N/A,{},explore
+347,CCOC(=O)C(CCCc1ccccc1-c1cncs1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+348,DUPLICATE,N/A,{},exploit
+348,DUPLICATE,N/A,{},middle
+349,DUPLICATE,N/A,{},explore
+349,DUPLICATE,N/A,{},middle
+350,DUPLICATE,N/A,{},exploit
+350,INVALID,N/A,{},middle
+351,DUPLICATE,N/A,{},explore
+351,DUPLICATE,N/A,{},middle
+352,DUPLICATE,N/A,{},exploit
+352,DUPLICATE,N/A,{},middle
+353,CCOC(=O)C(CCCc1ccccc1-c1nccs1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+354,DUPLICATE,N/A,{},exploit
+354,INVALID,N/A,{},middle
+355,DUPLICATE,N/A,{},explore
+355,DUPLICATE,N/A,{},middle
+356,CCOC(=O)C(CCCc1ccccc1Oc1nccs1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",exploit
+357,DUPLICATE,N/A,{},explore
+357,DUPLICATE,N/A,{},middle
+358,DUPLICATE,N/A,{},exploit
+358,INVALID,N/A,{},middle
+359,DUPLICATE,N/A,{},explore
+359,CCOC(=O)C(CCCc1ccccc1-c1ccc(F)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",middle
+360,DUPLICATE,N/A,{},exploit
+360,DUPLICATE,N/A,{},middle
+361,DUPLICATE,N/A,{},explore
+361,CCOC(=O)C(CCCc1ccc(CC2CCCCC2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.2775,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 0.1353}",middle
+362,DUPLICATE,N/A,{},exploit
+362,CCOC(=O)C(CCCc1cccc2ncccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+363,DUPLICATE,N/A,{},explore
+363,DUPLICATE,N/A,{},middle
+364,DUPLICATE,N/A,{},exploit
+364,DUPLICATE,N/A,{},middle
+365,DUPLICATE,N/A,{},explore
+365,CCOC(=O)C(CCCc1cnc2ccccn12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+366,DUPLICATE,N/A,{},exploit
+366,DUPLICATE,N/A,{},middle
+367,CCOC(=O)C(CCCc1cccc(-c2ccccn2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+368,DUPLICATE,N/A,{},exploit
+368,INVALID,N/A,{},middle
+369,CCOC(=O)C(CCCc1cccc(-c2ccccc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+370,DUPLICATE,N/A,{},exploit
+370,DUPLICATE,N/A,{},middle
+371,DUPLICATE,N/A,{},explore
+371,CCOC(=O)C(CCCc1cccc(-c2ccncc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+372,CCOC(=O)C(CCCc1cccc2occc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",exploit
+373,CCOC(=O)C(CCCc1cccc2sccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+374,DUPLICATE,N/A,{},exploit
+374,DUPLICATE,N/A,{},middle
+375,CCOC(=O)C(CCCc1ccc2ncsc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+376,DUPLICATE,N/A,{},exploit
+376,DUPLICATE,N/A,{},middle
+377,DUPLICATE,N/A,{},explore
+377,DUPLICATE,N/A,{},middle
+378,DUPLICATE,N/A,{},exploit
+378,INVALID,N/A,{},middle
+379,DUPLICATE,N/A,{},explore
+379,INVALID,N/A,{},middle
+380,DUPLICATE,N/A,{},exploit
+380,CCOC(=O)C(CCCc1cc2ccnc3ccccc3c-2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.274,"{'TanimotoScoringFunction_0': 0.5546, 'RDKit_num_aromatic_rings': 0.1353}",middle
+381,DUPLICATE,N/A,{},explore
+381,CCOC(=O)C(CCCc1ccc(Cl)c(-c2ccncc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",middle
+382,DUPLICATE,N/A,{},exploit
+382,INVALID,N/A,{},middle
+383,DUPLICATE,N/A,{},explore
+383,DUPLICATE,N/A,{},middle
+384,DUPLICATE,N/A,{},exploit
+384,DUPLICATE,N/A,{},middle
+385,DUPLICATE,N/A,{},explore
+385,DUPLICATE,N/A,{},middle
+386,DUPLICATE,N/A,{},exploit
+386,DUPLICATE,N/A,{},middle
+387,DUPLICATE,N/A,{},explore
+387,CCOC(=O)C(CCCc1ccc(Cl)c(-c2ccc(F)cc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7511,"{'TanimotoScoringFunction_0': 0.5641, 'RDKit_num_aromatic_rings': 1.0}",middle
+388,DUPLICATE,N/A,{},exploit
+388,DUPLICATE,N/A,{},middle
+389,CCOC(=O)C(CCCc1ccc(Cl)c(-c2ccccc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7576,"{'TanimotoScoringFunction_0': 0.5739, 'RDKit_num_aromatic_rings': 1.0}",explore
+390,DUPLICATE,N/A,{},exploit
+390,INVALID,N/A,{},middle
+391,DUPLICATE,N/A,{},explore
+391,DUPLICATE,N/A,{},middle
+392,DUPLICATE,N/A,{},exploit
+392,DUPLICATE,N/A,{},middle
+393,DUPLICATE,N/A,{},explore
+393,CCOC(=O)C(CCCc1ccc(OC)c(-c2ccccc2)c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7567,"{'TanimotoScoringFunction_0': 0.5726, 'RDKit_num_aromatic_rings': 1.0}",middle
+394,DUPLICATE,N/A,{},exploit
+394,INVALID,N/A,{},middle
+395,DUPLICATE,N/A,{},explore
+395,CCOC(=O)C(CCCc1ccccc1-c1ncccn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+396,DUPLICATE,N/A,{},exploit
+396,CCOC(=O)C(CCCC1CCCCC1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.0153,"{'TanimotoScoringFunction_0': 0.6947, 'RDKit_num_aromatic_rings': 0.0003}",middle
+397,CCOC(=O)C(CCCc1ccccc1)c1ccccc1C(=O)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.6956,"{'TanimotoScoringFunction_0': 0.4839, 'RDKit_num_aromatic_rings': 1.0}",explore
+398,DUPLICATE,N/A,{},exploit
+398,CCOC(=O)C(CCc1nccc2occc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",middle
+399,CCOC(=O)C(CCc1nccc2occc12)NC(C)C(=O)N1C(C(=O)O)CC2=CCCCC21,0.6537,"{'TanimotoScoringFunction_0': 0.4274, 'RDKit_num_aromatic_rings': 1.0}",explore
+400,DUPLICATE,N/A,{},exploit
+400,INVALID,N/A,{},middle
+401,CCOC(=O)C(CCc1nccc2ccccc12)NC(C)C(=O)N1C(C(=O)O)CC2=CCCCC21,0.6455,"{'TanimotoScoringFunction_0': 0.4167, 'RDKit_num_aromatic_rings': 1.0}",explore
+402,DUPLICATE,N/A,{},exploit
+402,INVALID,N/A,{},middle
+403,CCOC(=O)C(CCc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2=CCCCC21,0.6455,"{'TanimotoScoringFunction_0': 0.4167, 'RDKit_num_aromatic_rings': 1.0}",explore
+404,DUPLICATE,N/A,{},exploit
+404,DUPLICATE,N/A,{},middle
+405,DUPLICATE,N/A,{},explore
+405,DUPLICATE,N/A,{},middle
+406,DUPLICATE,N/A,{},exploit
+406,INVALID,N/A,{},middle
+407,CCOC(=O)C(CCc1ccc(-c2ccccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+408,DUPLICATE,N/A,{},exploit
+408,DUPLICATE,N/A,{},middle
+409,DUPLICATE,N/A,{},explore
+409,DUPLICATE,N/A,{},middle
+410,DUPLICATE,N/A,{},exploit
+410,DUPLICATE,N/A,{},middle
+411,DUPLICATE,N/A,{},explore
+411,DUPLICATE,N/A,{},middle
+412,DUPLICATE,N/A,{},exploit
+412,DUPLICATE,N/A,{},middle
+413,DUPLICATE,N/A,{},explore
+413,DUPLICATE,N/A,{},middle
+414,DUPLICATE,N/A,{},exploit
+414,CCOC(=O)C(CCc1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3116,"{'TanimotoScoringFunction_0': 0.7174, 'RDKit_num_aromatic_rings': 0.1353}",middle
+415,CCOC(=O)C(CCc1ccc(-c2ccccc2)nc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",explore
+416,DUPLICATE,N/A,{},exploit
+416,CCOC(=O)C(CCc1cc2ccccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",middle
+417,DUPLICATE,N/A,{},explore
+417,CCOC(=O)C(CCc1ccc2cccnc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+418,DUPLICATE,N/A,{},exploit
+418,CCOC(=O)C(CCc1ccc2ncncc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+419,DUPLICATE,N/A,{},explore
+419,DUPLICATE,N/A,{},middle
+420,DUPLICATE,N/A,{},exploit
+420,DUPLICATE,N/A,{},middle
+421,CCOC(=O)C(CCc1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3116,"{'TanimotoScoringFunction_0': 0.7174, 'RDKit_num_aromatic_rings': 0.1353}",explore
+422,DUPLICATE,N/A,{},exploit
+422,CCOC(=O)C(CCc1ccccc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+423,DUPLICATE,N/A,{},explore
+423,CCOC(=O)C(CCc1ccccc1-c1ccoc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+424,DUPLICATE,N/A,{},exploit
+424,DUPLICATE,N/A,{},middle
+425,DUPLICATE,N/A,{},explore
+425,DUPLICATE,N/A,{},middle
+426,DUPLICATE,N/A,{},exploit
+426,CCOC(=O)C(CCc1ccco1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3168,"{'TanimotoScoringFunction_0': 0.7416, 'RDKit_num_aromatic_rings': 0.1353}",middle
+427,INVALID,N/A,{},explore
+427,INVALID,N/A,{},middle
+428,DUPLICATE,N/A,{},exploit
+428,DUPLICATE,N/A,{},middle
+429,DUPLICATE,N/A,{},explore
+429,CCOC(=O)C(CCc1nc2ccccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",middle
+430,DUPLICATE,N/A,{},exploit
+430,CCOC(=O)C(CCc1nccc2ccccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+431,CCOC(=O)C(CCc1ccc2ccccc2n1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+432,DUPLICATE,N/A,{},exploit
+432,INVALID,N/A,{},middle
+433,DUPLICATE,N/A,{},explore
+433,DUPLICATE,N/A,{},middle
+434,DUPLICATE,N/A,{},exploit
+434,DUPLICATE,N/A,{},middle
+435,DUPLICATE,N/A,{},explore
+435,DUPLICATE,N/A,{},middle
+436,DUPLICATE,N/A,{},exploit
+436,INVALID,N/A,{},middle
+437,CCCC(C(=O)OCC)c1cc2ncccc2cc1NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7698,"{'TanimotoScoringFunction_0': 0.5926, 'RDKit_num_aromatic_rings': 1.0}",explore
+438,DUPLICATE,N/A,{},exploit
+438,INVALID,N/A,{},middle
+439,INVALID,N/A,{},explore
+439,INVALID,N/A,{},middle
+440,DUPLICATE,N/A,{},exploit
+440,CCOC(=O)C(Cc1ccc2ncccc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7783,"{'TanimotoScoringFunction_0': 0.6058, 'RDKit_num_aromatic_rings': 1.0}",middle
+441,DUPLICATE,N/A,{},explore
+441,CCOC(=O)C(Cc1ccc2ccncc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7783,"{'TanimotoScoringFunction_0': 0.6058, 'RDKit_num_aromatic_rings': 1.0}",middle
+442,DUPLICATE,N/A,{},exploit
+442,DUPLICATE,N/A,{},middle
+443,CCOC(=O)C(Cc1ccc2ccncc2c1)NC(C(=O)N1C(C(=O)O)CC2CCCCC21)C(C)C,0.7319,"{'TanimotoScoringFunction_0': 0.5357, 'RDKit_num_aromatic_rings': 1.0}",explore
+444,CCOC(=O)C(Cc1ccc2occc2c1)NC(C(C)C)C(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7255,"{'TanimotoScoringFunction_0': 0.5263, 'RDKit_num_aromatic_rings': 1.0}",exploit
+445,CCOC(=O)C(Cc1ccc2sccc2c1)NC(C(C)C)C(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7255,"{'TanimotoScoringFunction_0': 0.5263, 'RDKit_num_aromatic_rings': 1.0}",explore
+446,DUPLICATE,N/A,{},exploit
+446,INVALID,N/A,{},middle
+447,CCOC(=O)C(Cc1ccc2sccc2c1)c1ccccc1NC(C(C)C)C(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.239,"{'TanimotoScoringFunction_0': 0.4222, 'RDKit_num_aromatic_rings': 0.1353}",explore
+448,CCOC(=O)C(CCc1ccc2occc2c1)NC(C(C)C)C(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7434,"{'TanimotoScoringFunction_0': 0.5526, 'RDKit_num_aromatic_rings': 1.0}",exploit
+449,CCOC(=O)C(CCc1ccc(-c2ccccn2)cc1)NC(C(C)C)C(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7157,"{'TanimotoScoringFunction_0': 0.5122, 'RDKit_num_aromatic_rings': 1.0}",explore
+450,DUPLICATE,N/A,{},exploit
+450,CCOC(=O)C(CCCc1cc2ncccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",middle
+451,INVALID,N/A,{},explore
+451,INVALID,N/A,{},middle
+452,DUPLICATE,N/A,{},exploit
+452,DUPLICATE,N/A,{},middle
+453,CCOC(=O)C(CCCc1cc2sccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.8084,"{'TanimotoScoringFunction_0': 0.6535, 'RDKit_num_aromatic_rings': 1.0}",explore
+454,INVALID,N/A,{},exploit
+454,INVALID,N/A,{},middle
+455,DUPLICATE,N/A,{},explore
+455,CCOC(=O)C(CCCc1nccs1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3116,"{'TanimotoScoringFunction_0': 0.7174, 'RDKit_num_aromatic_rings': 0.1353}",middle
+456,DUPLICATE,N/A,{},exploit
+456,DUPLICATE,N/A,{},middle
+457,CCOC(=O)C(CCCc1cccc(-c2ccccc2)n1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+458,DUPLICATE,N/A,{},exploit
+458,CCOC(=O)C(CCCc1nccc2ccccc12)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+459,DUPLICATE,N/A,{},explore
+459,DUPLICATE,N/A,{},middle
+460,DUPLICATE,N/A,{},exploit
+460,DUPLICATE,N/A,{},middle
+461,DUPLICATE,N/A,{},explore
+461,CCOC(=O)C(CCCc1ncccc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+462,DUPLICATE,N/A,{},exploit
+462,DUPLICATE,N/A,{},middle
+463,DUPLICATE,N/A,{},explore
+463,CCOC(=O)C(CCCc1ccsc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7746,"{'TanimotoScoringFunction_0': 0.6, 'RDKit_num_aromatic_rings': 1.0}",middle
+464,DUPLICATE,N/A,{},exploit
+464,DUPLICATE,N/A,{},middle
+465,CCOC(=O)C(CCCc1cc2ccccc2s1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7966,"{'TanimotoScoringFunction_0': 0.6346, 'RDKit_num_aromatic_rings': 1.0}",explore
+466,CCOC(=O)C(CCCCc1cc2ccccc2o1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",exploit
+467,DUPLICATE,N/A,{},explore
+467,CCOC(=O)C(CCCCc1ccc2ccoc2c1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7854,"{'TanimotoScoringFunction_0': 0.6168, 'RDKit_num_aromatic_rings': 1.0}",middle
+468,DUPLICATE,N/A,{},exploit
+468,INVALID,N/A,{},middle
+469,DUPLICATE,N/A,{},explore
+469,DUPLICATE,N/A,{},middle
+470,DUPLICATE,N/A,{},exploit
+470,DUPLICATE,N/A,{},middle
+471,DUPLICATE,N/A,{},explore
+471,DUPLICATE,N/A,{},middle
+472,DUPLICATE,N/A,{},exploit
+472,DUPLICATE,N/A,{},middle
+473,CCOC(=O)C(CCCCc1ccc(-c2ccccn2)cc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",explore
+474,DUPLICATE,N/A,{},exploit
+474,DUPLICATE,N/A,{},middle
+475,DUPLICATE,N/A,{},explore
+475,CCOC(=O)C(CCCCc1ccncc1-c1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",middle
+476,DUPLICATE,N/A,{},exploit
+476,DUPLICATE,N/A,{},middle
+477,DUPLICATE,N/A,{},explore
+477,DUPLICATE,N/A,{},middle
+478,DUPLICATE,N/A,{},exploit
+478,DUPLICATE,N/A,{},middle
+479,DUPLICATE,N/A,{},explore
+479,CCOC(=O)C(CCCCc1ccncc1-c1ccncc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7543,"{'TanimotoScoringFunction_0': 0.569, 'RDKit_num_aromatic_rings': 1.0}",middle
+480,DUPLICATE,N/A,{},exploit
+480,DUPLICATE,N/A,{},middle
+481,DUPLICATE,N/A,{},explore
+481,CCOC(=O)C(CCCc1ccccc1-c1ccncn1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",middle
+482,DUPLICATE,N/A,{},exploit
+482,DUPLICATE,N/A,{},middle
+483,DUPLICATE,N/A,{},explore
+483,DUPLICATE,N/A,{},middle
+484,DUPLICATE,N/A,{},exploit
+484,DUPLICATE,N/A,{},middle
+485,DUPLICATE,N/A,{},explore
+485,DUPLICATE,N/A,{},middle
+486,DUPLICATE,N/A,{},exploit
+486,DUPLICATE,N/A,{},middle
+487,CCOC(=O)C(CCCc1ccccc1-c1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7642,"{'TanimotoScoringFunction_0': 0.5841, 'RDKit_num_aromatic_rings': 1.0}",explore
+488,DUPLICATE,N/A,{},exploit
+488,DUPLICATE,N/A,{},middle
+489,DUPLICATE,N/A,{},explore
+489,DUPLICATE,N/A,{},middle
+490,DUPLICATE,N/A,{},exploit
+490,DUPLICATE,N/A,{},middle
+491,DUPLICATE,N/A,{},explore
+491,CCOC(=O)C(CCOc1ccccc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3066,"{'TanimotoScoringFunction_0': 0.6947, 'RDKit_num_aromatic_rings': 0.1353}",middle
+492,DUPLICATE,N/A,{},exploit
+492,DUPLICATE,N/A,{},middle
+493,CCOC(=O)C(CCc1cccnc1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.3116,"{'TanimotoScoringFunction_0': 0.7174, 'RDKit_num_aromatic_rings': 0.1353}",explore
+494,DUPLICATE,N/A,{},exploit
+494,DUPLICATE,N/A,{},middle
+495,DUPLICATE,N/A,{},explore
+495,CCOC(=O)C(CCC1CCCCC1)NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21,0.0155,"{'TanimotoScoringFunction_0': 0.7174, 'RDKit_num_aromatic_rings': 0.0003}",middle
+496,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc2occc2c1,0.7605,"{'TanimotoScoringFunction_0': 0.5784, 'RDKit_num_aromatic_rings': 1.0}",exploit
+497,CCOC(=O)C(NC(C)C(=O)N1C(C(=O)O)CC2CCCCC21)c1ccc2ccccc2c1,0.7496,"{'TanimotoScoringFunction_0': 0.5619, 'RDKit_num_aromatic_rings': 1.0}",explore
+498,DUPLICATE,N/A,{},exploit
+498,DUPLICATE,N/A,{},middle
+499,CCCC(NC(C(=O)OCC)c1ccc2ccccc2c1)C(=O)N1C(C(=O)O)CC2CCCCC21,0.7673,"{'TanimotoScoringFunction_0': 0.5888, 'RDKit_num_aromatic_rings': 1.0}",explore
+500,DUPLICATE,N/A,{},exploit
+500,DUPLICATE,N/A,{},middle

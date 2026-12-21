@@ -1,0 +1,605 @@
+﻿expert_id,description
+1,"The reference molecule described by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" possesses the following key structural and chemical features:
+
+- Core Murcko Scaffold: A fused bicyclic heteroaromatic system composed of:
+  - A 6-membered ring with two nitrogen atoms (a pyrimidine-like ring).
+  - An adjacent 6-membered pure carbon aromatic ring (benzene).
+- A second bicyclic system attached via an aniline-type nitrogen (Nc3ccc4ncsc4c3):
+  - A 6-membered pure carbon aromatic ring (benzene) fused to a 5-membered heterocycle containing one nitrogen and one sulfur atom (a thiazole-like ring).
+- Substituents and functional groups:
+  - A propoxy group (CCCO-) attached to one aromatic ring carbon.
+  - A sulfonyl substituent (S(=O)(=O)) attached to a tertiary butyl group (C(C)(C)C), linked to the aromatic system.
+- Atomic composition within the full molecule:
+  - 22 carbon atoms.
+  - 3 oxygen atoms.
+  - 4 nitrogen atoms.
+  - 2 sulfur atoms.
+- Ring infrastructure summary:
+  - One pure carbon 6-membered aromatic ring.
+  - One 6-membered heteroaromatic ring containing two nitrogens.
+  - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur.
+
+This molecular framework integrates fused heteroaromatic systems with sulfonamide-like and alkoxy substituents, providing multiple hydrogen bond donor and acceptor sites, aromatic stacking potential, and steric bulk from the tert-butyl sulfonyl group."
+2,"The isolated pharmacophore similarity constraint references the molecule with SMILES:  
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Structural dissection and key chemical features:
+
+1. Core Murcko Scaffold:  
+- Bicyclic fused system composed of:  
+  - A 6-membered aromatic ring fused to a 6-membered heteroaromatic ring containing two nitrogen atoms (a purine-like bicyclic system).  
+  - The bicyclic system is substituted with an aniline-type nitrogen connected to another aromatic heterocyclic ring system.
+
+2. Ring Systems:  
+- One pure carbon 6-membered aromatic ring (phenyl).  
+- One 6-membered heteroaromatic ring containing two nitrogens (pyrimidine-like).  
+- One pure carbon 6-membered aromatic ring (phenyl) attached to the aniline nitrogen.  
+- One 5-membered heterocyclic ring containing one nitrogen and one sulfur atom (thiazole-like).
+
+3. Key Functional Groups and Substituents:  
+- Alkoxy substituent: a propoxy group (CCCO-) attached to the phenyl ring.  
+- Sulfonyl substituent: a sulfonyl (S(=O)2) group attached to the phenyl ring, further substituted with a tert-butyl group (C(C)(C)C).  
+- Aniline linkage: nitrogen connecting the bicyclic purine-like system to the phenyl-thiazole moiety.  
+- Aromatic heterocycles: purine-like bicyclic system and thiazole ring.  
+
+4. Atom counts and composition:  
+- Total atoms: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.  
+- Presence of multiple heteroatoms contributing to hydrogen bonding and electronic properties.
+
+Summary:  
+The pharmacophore similarity constraint requires a molecular anchor that contains a bicyclic purine-like fused ring system with a nitrogen aniline linkage to a phenyl-thiazole heterocycle, decorated with propoxy and sulfonyl-tert-butyl substituents. The key features include fused aromatic heterocycles with nitrogen and sulfur heteroatoms, sulfonyl and alkoxy functional groups, and a defined atom count consistent with the described scaffold."
+3,"The isolated constraint concerns a pharmacophore similarity with a required anchor structure defined by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit verification and scaffold analysis, the reference structure consists of:
+
+- Total atom count: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.
+- Core Murcko scaffold: bicyclic fused system described as c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+- Ring system:
+  - One pure carbon 6-membered aromatic ring (phenyl-type)
+  - One 6-membered heteroaromatic ring containing two nitrogens (a pyrimidine-like ring fused to the phenyl)
+  - Another pure carbon 6-membered aromatic ring (phenyl)
+  - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur (a thiazole or thiazoline moiety)
+- Key substituents:
+  - A propoxy group (CCCO-) attached to an aromatic carbon via an oxygen (ether linkage)
+  - A sulfonyl substituent (S(=O)(=O)) attached to a tertiary butyl group (C(C)(C)C), indicating a bulky sulfonamide or sulfonyl-tert-butyl fragment
+  - An aniline-type NH linkage connecting the fused bicyclic system to another aromatic heterocycle (the 5-membered N,S ring)
+  
+In summary, the reference pharmacophore anchor includes:
+
+- A fused bicyclic aromatic heterocycle composed of a phenyl ring fused to a pyrimidine ring
+- An aniline linker connecting to a heteroaryl thiazole ring
+- Peripheral substituents: propoxy ether and bulky sulfonyl-tert-butyl group
+- Aromatic and heteroaromatic rings with nitrogen and sulfur heteroatoms
+- Multiple hydrogen bond donor and acceptor sites (NH, sulfonyl oxygens, heterocyclic nitrogens and sulfurs)
+- Overall topology: fused bicyclic heteroaromatic core with appended heteroaryl substituent and bulky alkoxy-sulfonyl side chain
+
+This defines the pharmacophore anchor that any similar molecule must incorporate to meet the ""pharmacophore similarity"" constraint with the given threshold."
+4,"The reference structure described by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" consists of the following fundamental chemical components and topological features:
+
+- Core Murcko Scaffold: The central framework is a fused bicyclic system composed of:
+  - A six-membered aromatic ring with two nitrogen atoms (a pyrimidine-like ring).
+  - A six-membered pure carbon aromatic ring fused to the pyrimidine ring.
+- Attached to this bicyclic core is a substituted aniline moiety (Nc3ccc4ncsc4c3), which features:
+  - A phenyl ring (six-membered pure carbon aromatic ring).
+  - A fused five-membered heterocyclic ring containing one nitrogen and one sulfur atom (a thiazole ring).
+- Functional groups and substituents include:
+  - An alkoxy group (CCCO-) attached to one of the aromatic rings, specifically a propoxy substituent.
+  - A sulfonyl substituent (S(=O)(=O)) attached to the aromatic ring, bearing a bulky tert-butyl group (C(C)(C)C).
+- Atom counts and composition:
+  - Total of 22 carbon atoms.
+  - Three oxygen atoms, primarily in the sulfonyl and alkoxy groups.
+  - Four nitrogen atoms located within heterocycles and the aniline linkage.
+  - Two sulfur atoms, one in the thiazole ring and one in the sulfonyl group.
+- Ring infrastructure:
+  - One pure carbon 6-membered aromatic ring (phenyl).
+  - One 6-membered ring containing two nitrogen atoms (pyrimidine-like).
+  - Another pure carbon 6-membered aromatic ring as part of the aniline substituent.
+  - One 5-membered heterocyclic ring containing one nitrogen and one sulfur atom (thiazole).
+
+This structure is characterized by a fused bicyclic heteroaromatic core with nitrogen and sulfur heteroatoms, multiple aromatic rings, a bulky sulfonyl-tert-butyl substituent, and an alkoxy chain, providing a complex pharmacophore with diverse hydrogen bonding, aromatic stacking, and steric features."
+5,"The isolated constraint specifies a pharmacophore similarity requirement with respect to the reference molecule described by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit factual metadata and scaffold analysis, the reference structure consists of:
+
+- Exact atom count: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.
+- Ring system:
+  - A bicyclic fused system involving:
+    - One pure carbon 6-membered aromatic ring.
+    - One 6-membered aromatic ring containing two nitrogen atoms (a diazine heterocycle).
+  - Another pure carbon 6-membered aromatic ring.
+  - A 5-membered heterocycle containing one nitrogen and one sulfur atom (a thiazole or related heterocycle).
+- Functional groups and key moieties:
+  - An alkoxy substituent (propoxy, CCCO-) attached to an aromatic ring.
+  - A sulfonyl group (S(=O)(=O)) linked to a tertiary butyl substituent (C(C)(C)C).
+  - An aniline-type linkage (Nc3...) connecting the bicyclic diazine to another aromatic ring fused with the thiazole.
+- Overall, the core Murcko scaffold is defined as 'c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1', representing a fused aromatic heterocyclic system with nitrogen and sulfur heteroatoms.
+
+In summary, the reference pharmacophore features:
+
+- Multiple aromatic rings with fused heterocycles containing N and S.
+- Hydrogen bond donor (aniline NH).
+- Hydrogen bond acceptors (heterocyclic nitrogens, sulfonyl oxygens).
+- Hydrophobic bulky tert-butyl sulfonyl substituent.
+- Alkoxy side chain providing lipophilic oxygen functionality.
+
+This constraint requires new molecules to have pharmacophore features similar or matching to this reference, preserving the key spatial and electronic features embedded in this complex fused heterocyclic scaffold with specific heteroatoms and substituents."
+6,"The isolated constraint is a pharmacophore similarity threshold (≥) relative to the reference molecule with SMILES:  
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Structural decoding of the reference molecule:
+
+1. Core Murcko Scaffold:  
+   - Bicyclic fused system consisting of:  
+     - One 6-membered aromatic ring fused to another 6-membered heteroaromatic ring containing two nitrogen atoms (a purine-like bicyclic system).  
+   - The fused bicyclic system is substituted with an aniline-type linkage (Nc3ccc4ncsc4c3), connecting to another bicyclic heteroaromatic system.
+
+2. Ring Systems:  
+   - One pure carbon 6-membered aromatic ring (phenyl).  
+   - One 6-membered aromatic ring containing two nitrogens (pyrimidine-like).  
+   - One pure carbon 6-membered aromatic ring (phenyl).  
+   - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur (thiazole-like).
+
+3. Key Functional Groups and Substituents:  
+   - Alkoxy substituent: a propoxy group (CCCO-) attached to an aromatic ring.  
+   - Sulfonyl substituent: S(=O)(=O) attached to a tertiary butyl group (C(C)(C)C), i.e., a tert-butyl sulfonyl moiety.  
+   - Aniline-type amine linkage connecting two aromatic systems (Nc3ccc...).  
+   - Multiple heteroatoms: Oxygen (3 atoms), Nitrogen (4 atoms), Sulfur (2 atoms) distributed in heterocycles and substituents.
+
+4. Atom Count:  
+   - Total 22 carbon atoms.  
+   - 3 oxygen atoms (likely in alkoxy and sulfonyl groups).  
+   - 4 nitrogen atoms (in heterocycles and amine linkage).  
+   - 2 sulfur atoms (in thiazole ring and sulfonyl group).
+
+Summary:  
+The reference molecule features a fused bicyclic heteroaromatic core (purine-like), linked via an aniline nitrogen to another bicyclic heteroaromatic system (phenyl-thiazole fused), decorated with a propoxy substituent and a bulky tert-butyl sulfonyl group. The rings include aromatic carbons and heteroatoms (N, S), with key functional groups such as alkoxy, sulfonyl, and amine linkages defining the pharmacophore features."
+7,"The isolated constraint pertains to a pharmacophore similarity with a required anchor matching or exceeding the reference molecule given by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit factual verification, the key structural and pharmacophoric features of the reference molecule are:
+
+- Core Murcko Scaffold: bicyclic fused system consisting of a quinazoline-like fused heterocycle:
+  - A 6-membered aromatic ring fused to a 6-membered heteroaromatic ring containing two nitrogen atoms (ncnc).
+- Substituted aniline linkage (Nc3ccc4ncsc4c3):
+  - An aniline (phenyl ring with an amino substituent) connected to a fused thiazole-like bicyclic system (a 6-membered ring fused to a 5-membered ring containing nitrogen and sulfur).
+- Peripheral substituents:
+  - A propoxy group (CCCO-) attached to the aromatic system.
+  - A sulfonyl group (S(=O)(=O)) attached to a tertiary butyl substituent (C(C)(C)C) on the aromatic ring.
+- Atom counts: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.
+- Ring infrastructure:
+  - One pure carbon 6-membered aromatic ring.
+  - One 6-membered ring containing 2 nitrogens (heteroaromatic).
+  - Another pure carbon 6-membered ring.
+  - One 5-membered ring containing 1 nitrogen and 1 sulfur (thiazole-like).
+
+Pharmacophoric elements implied by the structure include:
+
+- Aromatic hydrogen bond acceptors/donors from the nitrogen atoms in the heterocycles.
+- Hydrogen bond donor from the aniline NH.
+- Sulfonyl group as a strong hydrogen bond acceptor.
+- Hydrophobic bulky tertiary butyl group.
+- Ether oxygen as a hydrogen bond acceptor.
+- Aromatic rings providing planar hydrophobic and π-stacking interactions.
+
+Summary:
+
+The reference molecule consists of a fused bicyclic quinazoline-like core with nitrogen heteroatoms, an aniline linker attached to a fused thiazole-containing bicyclic system, a propoxy substituent, and a bulky sulfonyl-tert-butyl substituent. The pharmacophore features include multiple hydrogen bond donors and acceptors (heterocyclic nitrogens, sulfonyl oxygens, ether oxygen, aniline NH), aromatic ring systems for π interactions, and hydrophobic bulky groups."
+8,"The isolated constraint describes a pharmacophore similarity requirement referencing the molecule with SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Based on the RDKit factual verification, the reference molecule’s key chemical and topological features are:
+
+- Exact atom composition: 
+  - Carbon (C): 22 atoms
+  - Oxygen (O): 3 atoms
+  - Nitrogen (N): 4 atoms
+  - Sulfur (S): 2 atoms
+
+- Core Murcko scaffold: 
+  - Bicyclic fused system: c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+    - This scaffold consists of:
+      - A six-membered aromatic carbon ring fused to a six-membered heteroaromatic ring containing two nitrogen atoms (a purine-like bicyclic system).
+      - An aniline-type nitrogen substituent (Nc3ccc4ncsc4c3) attached to the bicyclic core.
+
+- Ring infrastructure:
+  - One pure carbon 6-membered aromatic ring (benzene-like).
+  - One 6-membered heteroaromatic ring containing two nitrogen atoms (pyrimidine-like).
+  - Another pure carbon 6-membered aromatic ring.
+  - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur atom (thiazole-like).
+
+- Key functional groups and substituents:
+  - A 3-carbon alkoxy chain (CCCO-) attached to the aromatic ring.
+  - A sulfonyl group (S(=O)(=O)) attached to a tertiary carbon (C(C)(C)C), indicating a bulky tert-butyl sulfonyl substituent.
+  - An aniline linkage connecting the bicyclic core to a fused thiazole-containing aromatic system.
+
+Summary:
+
+The reference pharmacophore is built around a fused bicyclic purine-like scaffold with multiple aromatic rings, including heterocycles with nitrogen and sulfur atoms (thiazole). It incorporates polar functional groups such as sulfonyl and alkoxy substituents, and an aniline-type nitrogen linker. The molecular framework is rigid with fused rings, and the substituents provide both hydrophobic bulk (tert-butyl sulfonyl) and polar character (alkoxy, sulfonyl oxygens, heteroatoms). This pharmacophore likely features hydrogen bond donors and acceptors (aniline NH, sulfonyl oxygens, ring nitrogens), aromatic stacking potential, and steric bulk from the tert-butyl sulfonyl group.
+
+This detailed structural decoding defines the pharmacophore features that candidate molecules must meet or exceed in similarity."
+9,"The provided reference structure with SMILES:  
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Key detailed structural components and features are:
+
+1. **Core Murcko Scaffold**:  
+   - Bicyclic fused system comprising:  
+     - A 6-membered aromatic ring with two nitrogen atoms (a purine-like or pyrimidine-like heterocycle).  
+     - A fused 6-membered aromatic ring composed entirely of carbon atoms.  
+   - Overall, the scaffold is described as: c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+
+2. **Ring Systems**:  
+   - One pure carbon 6-membered aromatic ring (benzene-like).  
+   - One 6-membered aromatic heterocycle containing two nitrogen atoms.  
+   - One additional pure carbon 6-membered aromatic ring (likely overlapping or fused).  
+   - One 5-membered heterocyclic ring containing one nitrogen and one sulfur atom (thiazole or thiazoline-like).
+
+3. **Functional Groups**:  
+   - Alkoxy substituent: a propoxy group (CCCO-) attached to the aromatic ring.  
+   - Sulfonyl substituent: a sulfonyl group (S(=O)(=O)) attached to a tertiary butyl group (C(C)(C)C), indicating a bulky sulfonamide or sulfone moiety.  
+   - Aniline-type linker: an amino group (Nc3...) bridging between ring systems, connecting the fused bicyclic scaffold to another aromatic heterocycle.  
+   - Heteroaromatic rings: thiazole ring fused or connected to a phenyl ring (ncsc motif).  
+
+4. **Atom Counts and Composition**:  
+   - Total atoms: 22 carbon atoms, 3 oxygen atoms, 4 nitrogen atoms, 2 sulfur atoms.  
+   - This reflects a moderately heteroatom-rich aromatic scaffold with significant sulfur and nitrogen content.
+
+5. **Topological Linkages**:  
+   - The molecule features fused bicyclic aromatic systems linked via aniline nitrogen to a heteroaryl ring.  
+   - Substituents positioned on the aromatic rings include alkoxy and sulfonyl groups, contributing to electronic and steric properties.
+
+In summary, the reference pharmacophore scaffold is a fused bicyclic heteroaromatic system with multiple nitrogen and sulfur heteroatoms, bearing bulky sulfonyl and alkoxy substituents, connected through an aniline linker to a thiazole-containing heteroaryl ring system."
+10,"The reference structure described by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" can be dissected as follows:
+
+- Atom Count and Elemental Composition:
+  - 22 carbon atoms
+  - 3 oxygen atoms
+  - 4 nitrogen atoms
+  - 2 sulfur atoms
+
+- Ring System and Core Scaffold:
+  - Core Murcko scaffold identified as: c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+  - This scaffold includes:
+    - One pure carbon 6-membered aromatic ring (benzene-like)
+    - One 6-membered ring containing two nitrogen atoms (a diazine-type ring, likely a pyrimidine or similar heterocycle)
+    - Another pure carbon 6-membered aromatic ring
+    - One 5-membered heterocyclic ring containing one nitrogen and one sulfur atom (a thiazole or related heterocycle)
+
+- Key Functional Groups and Substituents:
+  - An ether linkage at the start: CCCO- (propoxy group attached to aromatic system)
+  - A sulfonyl group attached to the aromatic ring: S(=O)(=O)C(C)(C)C (a tert-butyl sulfonyl substituent)
+  - An aniline-type NH linker bridging two aromatic/heteroaromatic systems (Nc3ccc4ncsc4c3)
+  - The heteroaromatic fused bicyclic system combining nitrogen and sulfur heteroatoms
+
+- Topological Linkages:
+  - The molecule features fused bicyclic heteroaromatic systems with nitrogen and sulfur heteroatoms.
+  - The sulfonyl substituent is directly attached to an aromatic carbon.
+  - The propoxy group is linked via an oxygen to the aromatic system.
+  - The aniline nitrogen connects two distinct aromatic/heteroaromatic rings.
+
+Summary: The pharmacophore anchor consists of a fused bicyclic heteroaromatic scaffold with multiple nitrogen and sulfur heteroatoms, a sulfonyl tert-butyl substituent, a propoxy group, and an aniline linker connecting aromatic rings. The core structural elements emphasize nitrogen and sulfur heterocycles with specific substitution patterns and functional groups contributing to the pharmacophore signature."
+11,"The reference structure specified by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" can be dissected as follows:
+
+1. Core Murcko Scaffold:
+   - Fused bicyclic system comprising:
+     - A six-membered aromatic ring containing two nitrogen atoms (a pyrimidine-like ring).
+     - A six-membered pure carbon aromatic ring fused to the above nitrogen-containing ring.
+   - Aniline-type linkage (an amine substituent connected to an aromatic ring).
+
+2. Ring Systems:
+   - One pure carbon 6-membered aromatic ring (phenyl).
+   - One 6-membered aromatic ring containing two nitrogen atoms (pyrimidine-like).
+   - Another pure carbon 6-membered aromatic ring (phenyl).
+   - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur atom (thiazole-like).
+
+3. Functional Groups and Substituents:
+   - Alkoxy group: a propoxy (-OCH2CH2CH3) substituent attached to an aromatic ring.
+   - Sulfonyl group: sulfonyl substituent (S(=O)2) attached to a tertiary butyl group (C(C)(C)C).
+   - Secondary aromatic amine linkage (Nc3ccc...).
+   - Thiazole heterocycle fused or connected to a phenyl ring.
+   - Multiple aromatic nitrogen heterocycles contributing to hydrogen bond acceptor/donor sites.
+
+4. Atomic Composition:
+   - Total atoms: 22 carbon (C), 3 oxygen (O), 4 nitrogen (N), 2 sulfur (S).
+
+This pharmacophore similarity constraint requires a molecular structure that preserves this core architecture: fused bicyclic nitrogen-containing aromatic system, aniline-type connection to another aromatic system with a thiazole ring, alkoxy substitution, and a sulfonyl-tert-butyl group."
+12,"The isolated constraint concerns pharmacophore similarity with a reference molecule given by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit verified facts and the Murcko scaffold analysis, the reference molecule consists of the following fundamental chemical components and structural features:
+
+1. **Atom Composition:**
+   - Carbon (C): 22 atoms
+   - Oxygen (O): 3 atoms
+   - Nitrogen (N): 4 atoms
+   - Sulfur (S): 2 atoms
+
+2. **Core Murcko Scaffold:**
+   - Defined as: c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+   - This scaffold integrates:
+     - A bicyclic fused ring system combining aromatic rings
+     - Multiple nitrogen heteroatoms embedded in rings
+     - A fused thiazole-like 5-membered ring with sulfur and nitrogen
+
+3. **Ring Infrastructure:**
+   - One pure carbon 6-membered aromatic ring (benzene-like)
+   - One 6-membered aromatic ring containing two nitrogen atoms (a diazine-type ring, e.g., pyrimidine)
+   - Another pure carbon 6-membered aromatic ring
+   - One 5-membered heterocyclic ring containing one nitrogen and one sulfur atom (thiazole or similar)
+
+4. **Key Functional Groups and Substituents:**
+   - A sulfonyl moiety: S(=O)(=O) attached to a tertiary carbon center (C(C)(C)C), indicating a tert-butyl sulfonyl group
+   - An alkoxy substituent: A propoxy group (CCCO-) attached to an aromatic ring
+   - An aniline-type linkage: Amino group (Nc3...) connecting two aromatic systems
+   - Multiple aromatic nitrogen heterocycles (pyrimidine and thiazole rings)
+
+5. **Topological Linkages:**
+   - The molecule features fused bicyclic heteroaromatic systems with nitrogen and sulfur heteroatoms
+   - Substitutions occur at aromatic carbons with electron-withdrawing sulfonyl and electron-donating alkoxy groups
+   - The amino linkage connects two aromatic fragments, facilitating conjugation
+
+In summary, the reference pharmacophore comprises a fused bicyclic heteroaromatic scaffold with nitrogen and sulfur heteroatoms, decorated with a tert-butyl sulfonyl group, an alkoxy substituent, and an aniline-like amino linkage bridging aromatic systems. The ring system includes multiple 6-membered rings (pure carbon and diazine) and a 5-membered thiazole-like ring."
+13,"The reference molecule described by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" and its associated metadata consists of the following fundamental chemical features:
+
+1. **Atom Composition:**
+   - Carbon (C): 22 atoms
+   - Oxygen (O): 3 atoms
+   - Nitrogen (N): 4 atoms
+   - Sulfur (S): 2 atoms
+
+2. **Ring Systems:**
+   - A fused bicyclic system comprising:
+     - One six-membered aromatic ring made entirely of carbon atoms.
+     - One six-membered heteroaromatic ring containing two nitrogen atoms (a diazine-type ring).
+   - An additional six-membered pure carbon aromatic ring (likely phenyl).
+   - A five-membered heteroaromatic ring containing one nitrogen and one sulfur atom (a thiazole or thiadiazole-type ring).
+
+3. **Core Scaffold:**
+   - The Murcko scaffold is identified as 'c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1', indicating a fused bicyclic heteroaromatic core with a nitrogen-substituted phenyl ring connected to a heterocycle containing nitrogen and sulfur.
+
+4. **Key Functional Groups and Substituents:**
+   - An alkoxy substituent: a propoxy group (CCCO-) attached to an aromatic ring.
+   - A sulfonyl group (S(=O)(=O)) attached to a tertiary carbon center with two methyl substituents (C(C)(C)C), indicating a tert-butyl sulfonyl moiety.
+   - An aniline-like nitrogen linkage (Nc3...) connecting aromatic rings.
+   
+5. **Topological Linkages:**
+   - The molecule features aromatic linkages with nitrogen atoms bridging phenyl and heteroaromatic rings.
+   - The presence of sulfonyl and alkoxy substituents on the aromatic framework introduces polarity and potential hydrogen bond acceptor/donor sites.
+
+In summary, the molecule is a fused heteroaromatic system incorporating multiple nitrogen and sulfur heteroatoms, substituted with alkoxy and bulky sulfonyl groups, with a defined ring architecture including fused six-membered and five-membered heterocycles."
+14,"The isolated constraint pertains to pharmacophore similarity with a required anchor matching or exceeding the reference structure given by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit factual verification, the key structural features and pharmacophoric elements of the reference molecule are:
+
+1. Murcko Core Scaffold:
+   - Bicyclic fused system composed of:
+     - A 6-membered aromatic ring with all carbon atoms (phenyl-like).
+     - A 6-membered heteroaromatic ring containing two nitrogen atoms (a purine-like or pyrimidine-like ring).
+   - Aniline-type linkage (Nc3ccc...) connecting to another bicyclic heterocycle.
+
+2. Ring Infrastructure:
+   - One pure carbon 6-membered ring (phenyl).
+   - One 6-membered heteroaromatic ring with two nitrogens.
+   - Another pure carbon 6-membered ring (phenyl).
+   - One 5-membered heterocyclic ring containing one nitrogen and one sulfur (thiazole or isothiazole-like).
+
+3. Functional Groups:
+   - Alkoxy substituent: a propoxy group (CCCO-) attached to the first phenyl ring.
+   - Sulfonyl substituent: a sulfonyl group (S(=O)(=O)) attached to the phenyl ring, substituted with a tertiary butyl group (C(C)(C)C) on the sulfonyl.
+   - Aniline nitrogen linking the bicyclic heteroaromatic system to the thiazole-containing bicyclic system.
+
+4. Atom Counts and Composition:
+   - Total atoms: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.
+   - Heteroatoms arranged to provide hydrogen bond acceptor and donor sites consistent with pharmacophore features.
+
+Summary:
+The reference pharmacophore anchor comprises a fused bicyclic aromatic/heteroaromatic core with a distinct ring system involving nitrogen and sulfur heteroatoms, connected via an aniline linker, decorated with alkoxy and sulfonyl-tert-butyl substituents. The pharmacophore features likely include aromatic ring systems, hydrogen bond donor (aniline NH), hydrogen bond acceptors (nitrogens in heterocycles, sulfonyl oxygens), hydrophobic tert-butyl group, and spatial arrangement imposed by fused bicyclic rings."
+15,"The reference structure described by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" consists of the following fundamental chemical components and topological features:
+
+1. **Core Murcko Scaffold:**
+   - A fused bicyclic system composed of:
+     - A six-membered aromatic ring (benzene-like) composed entirely of carbon atoms.
+     - A six-membered heteroaromatic ring fused to it, containing two nitrogen atoms (a pyrimidine-like ring).
+   - This bicyclic system is connected via an amine linkage (–NH–) to another bicyclic heteroaromatic system.
+
+2. **Secondary Bicyclic System:**
+   - A six-membered aromatic ring composed of carbon atoms.
+   - Fused to a five-membered heteroaromatic ring containing one nitrogen and one sulfur atom (likely a thiazole or related heterocycle).
+
+3. **Substituents and Functional Groups:**
+   - A propoxy group (–O–CH2–CH2–CH3) attached to one of the benzene carbons.
+   - A sulfonyl group (–S(=O)2–) attached to a carbon on the benzene ring, further substituted with a tert-butyl group (–C(CH3)3).
+   - The amine linkage connecting the two bicyclic systems (–NH–).
+
+4. **Atom Counts:**
+   - Total of 22 carbon atoms.
+   - 3 oxygen atoms, present in the propoxy and sulfonyl groups.
+   - 4 nitrogen atoms distributed in the heterocycles and the amine linkage.
+   - 2 sulfur atoms: one in the sulfonyl group and one in the five-membered heterocycle.
+
+5. **Ring Infrastructure:**
+   - One pure carbon six-membered aromatic ring (benzene).
+   - One six-membered heteroaromatic ring with two nitrogens (pyrimidine-like).
+   - One pure carbon six-membered aromatic ring (part of the secondary bicyclic system).
+   - One five-membered heteroaromatic ring with one nitrogen and one sulfur (thiazole-like).
+
+In summary, the pharmacophore similarity constraint anchors on a complex fused bicyclic heteroaromatic scaffold featuring multiple nitrogen and sulfur heteroatoms, linked through an amine bridge, and decorated with electron-rich ether and electron-withdrawing sulfonyl-tert-butyl substituents. The spatial and electronic features are defined by the fused aromatic/heteroaromatic rings and the polar functional groups."
+16,"The reference structure specified by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" and its core Murcko scaffold ""c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1"" consists of the following fundamental chemical components and topological features:
+
+1. **Atom Count and Composition:**
+   - Total atoms: 22 carbon (C), 3 oxygen (O), 4 nitrogen (N), 2 sulfur (S).
+
+2. **Ring Systems:**
+   - One pure carbon 6-membered aromatic ring (benzene-like).
+   - One 6-membered heteroaromatic ring containing two nitrogen atoms (a diazine-type ring).
+   - Another pure carbon 6-membered aromatic ring.
+   - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur atom (likely a thiazole or related heterocycle).
+
+3. **Linkages and Connectivity:**
+   - The core scaffold is a fused bicyclic system combining the 6-membered aromatic and 6-membered diazine rings.
+   - An aniline-type linkage (Nc3...) connects the fused bicyclic system to another aromatic system containing the 5-membered N,S-heterocycle.
+   - An ether substituent (CCCO-) attached to one of the aromatic rings, indicating a propoxy group.
+   - A sulfonyl substituent (S(=O)(=O)C(C)(C)C) attached to an aromatic ring, featuring a sulfone group bonded to a tertiary butyl group.
+
+4. **Functional Groups:**
+   - Aromatic amine (aniline-type NH connected to aromatic ring).
+   - Ether (propoxy group).
+   - Sulfone (SO2) attached to a tertiary butyl moiety.
+   - Heteroaromatic rings with nitrogen and sulfur heteroatoms.
+
+5. **Topological Characteristics:**
+   - The molecule features fused bicyclic aromatic systems and linked heteroaromatic rings.
+   - The scaffold includes planar aromatic systems with heteroatoms contributing to potential hydrogen bonding and electronic interactions.
+   - Substituents provide both steric bulk (tert-butyl sulfone) and polarity (ether oxygen, sulfone oxygens).
+
+This pharmacophore similarity constraint requires any analog or designed molecule to incorporate these core structural motifs and functional groups to maintain similar spatial and electronic features."
+17,"The reference structure characterized by the SMILES ""CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C"" can be dissected as follows:
+
+- Molecular Formula Components:
+  - Carbon (C): 22 atoms
+  - Oxygen (O): 3 atoms
+  - Nitrogen (N): 4 atoms
+  - Sulfur (S): 2 atoms
+
+- Core Scaffold (Murcko Scaffold):
+  - Bicyclic fused system consisting of:
+    - A six-membered aromatic ring fused to a six-membered heteroaromatic ring containing two nitrogen atoms (a purine-like or pyrimidine-like fused system).
+    - An aniline-type linkage (Nc3ccc4ncsc4c3) where an amine nitrogen connects to a phenyl ring fused with a five-membered heterocycle containing one nitrogen and one sulfur atom (a thiazole or thiazoline ring).
+
+- Ring Infrastructure:
+  - One pure carbon 6-membered aromatic ring (phenyl ring).
+  - One six-membered heteroaromatic ring containing two nitrogen atoms.
+  - One five-membered heterocycle containing one nitrogen and one sulfur atom (thiazole or related).
+  - Another pure carbon 6-membered aromatic ring fused to the heteroaromatic ring.
+
+- Key Functional Groups and Substituents:
+  - Alkoxy group: a propoxy chain (CCCO-) attached to the aromatic system.
+  - Sulfonyl group: a sulfone substituent (S(=O)(=O)) attached to a tertiary carbon center (C(C)(C)C), indicating a tert-butyl sulfonyl moiety.
+  - Amino linkage bridging two aromatic/heteroaromatic systems (secondary amine).
+  
+- Topological Linkages:
+  - Aromatic and heteroaromatic fused ring systems with conjugation.
+  - Substitution pattern includes electron-withdrawing sulfone group and electron-donating alkoxy group.
+  - The amino nitrogen acts as a bridge connecting two aromatic systems, potentially involved in hydrogen bonding or pharmacophoric interactions.
+
+This pharmacophore similarity constraint requires new molecules to incorporate this core fused bicyclic heteroaromatic scaffold with the described ring systems and functional groups as an essential structural anchor."
+18,"The isolated constraint concerns pharmacophore similarity with respect to the reference molecule given by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Based on the RDKit-verified facts and the Murcko scaffold extraction, the key structural and pharmacophoric features of this reference molecule are as follows:
+
+1. **Core Murcko Scaffold:**
+   - A fused bicyclic system composed of:
+     - A six-membered aromatic ring with two nitrogen atoms (a pyrimidine-like ring).
+     - A six-membered aromatic ring fused to the pyrimidine ring, containing only carbon atoms (a phenyl ring).
+   - An aniline-type linkage (Nc3ccc4ncsc4c3) attached to the fused bicyclic system, where:
+     - The aniline nitrogen (NH) connects to a substituted bicyclic heteroaromatic system.
+     - The attached bicyclic heterocycle includes a phenyl ring fused to a five-membered ring containing one nitrogen and one sulfur (a thiazole or related heterocycle).
+
+2. **Ring Systems:**
+   - One pure carbon 6-membered aromatic ring (phenyl).
+   - One 6-membered aromatic ring containing two nitrogens (pyrimidine-like).
+   - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur (thiazole-like).
+   - Additional phenyl ring in the aniline substituent.
+
+3. **Functional Groups and Substituents:**
+   - A terminal propoxy group (CCCO-) attached to the phenyl ring.
+   - A sulfonyl substituent (S(=O)(=O)) attached to the phenyl ring.
+   - A bulky tertiary butyl substituent attached to the sulfonyl group (C(C)(C)C).
+   - Multiple aromatic amine linkages (NH connecting aromatic systems).
+   - Heteroatoms distributed as: 4 nitrogen atoms, 2 sulfur atoms, and 3 oxygen atoms.
+
+4. **Topological Linkages:**
+   - The fused bicyclic system is connected to the aniline moiety via an amine linkage.
+   - The aniline moiety is further fused to a thiazole ring.
+   - The sulfonyl and propoxy substituents are para- or meta-substituted on the phenyl ring.
+
+5. **Pharmacophoric Elements:**
+   - Aromatic rings for π-π stacking or hydrophobic interactions.
+   - Hydrogen bond donors (NH groups) and acceptors (N in heterocycles, sulfonyl oxygens).
+   - Polar sulfonyl group providing strong hydrogen bond acceptor capability.
+   - Alkoxy group contributing to moderate polarity and possible hydrogen bond acceptor.
+
+In summary, the reference molecule's pharmacophore is characterized by a fused pyrimidine-phenyl bicyclic core, an aniline-linked thiazole heterocycle, sulfonyl and alkoxy substituents, aromatic amine linkages, and a balance of hydrophobic and hydrogen bonding features distributed over a rigid polycyclic scaffold."
+19,"The isolated constraint concerns pharmacophore similarity with a required anchor matching or exceeding the reference structure given by the SMILES:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+From the RDKit factual verification and structural decoding:
+
+1. Atom Count and Composition:
+   - Total atoms: 22 carbons (C), 3 oxygens (O), 4 nitrogens (N), 2 sulfurs (S).
+
+2. Core Murcko Scaffold:
+   - The key scaffold is described as: c1ccc2c(Nc3ccc4ncsc4c3)ncnc2c1
+   - This corresponds to a fused bicyclic system involving:
+     - A six-membered aromatic ring fused to a six-membered heteroaromatic ring containing two nitrogens (a purine-like bicyclic system).
+     - A linked aniline-type nitrogen substituent connecting to another bicyclic heteroaromatic system (c3ccc4ncsc4c3), which is a thiazole fused or connected to a benzene ring.
+
+3. Ring Infrastructure:
+   - One pure carbon 6-membered aromatic ring (benzene).
+   - One 6-membered heteroaromatic ring containing two nitrogens (likely a pyrimidine or purine-like ring).
+   - Another pure carbon 6-membered aromatic ring (benzene).
+   - One 5-membered heteroaromatic ring containing one nitrogen and one sulfur (thiazole).
+
+4. Functional Groups and Decorations:
+   - An ether linkage: CCCO- (propoxy) attached to the aromatic system.
+   - A sulfonyl substituent: S(=O)(=O)C(C)(C)C, i.e., a sulfonyl group attached to a tertiary butyl moiety.
+   - Amino linkage: Nc3ccc4ncsc4c3, an aniline-type nitrogen connecting to the fused heterocycle.
+
+Summary of key chemical features:
+- Fused bicyclic heteroaromatic core with purine-like character.
+- Multiple aromatic rings including benzene and thiazole.
+- Presence of nitrogen and sulfur heteroatoms in ring systems.
+- Ether substituent (propoxy group).
+- Sulfonyl (SO2) group attached to a bulky tert-butyl group.
+- Amino linkage connecting heterocycles.
+
+This pharmacophore anchor requires molecular designs to preserve this complex fused bicyclic heteroaromatic scaffold with specific heteroatom placement, aromaticity, and the characteristic substituents (ether, sulfonyl-tert-butyl, amino-linked heterocycles) to maintain the pharmacophoric similarity threshold."
+20,"The isolated constraint concerns pharmacophore similarity with a reference molecule defined by the SMILES string:
+
+CCCOc1cc2ncnc(Nc3ccc4ncsc4c3)c2cc1S(=O)(=O)C(C)(C)C
+
+Structural and chemical dissection of this reference pharmacophore and its core scaffold reveals the following:
+
+1. Core Murcko Scaffold:
+- A bicyclic fused system composed of:
+  - One six-membered aromatic ring containing two nitrogen atoms (a pyrimidine-like ring).
+  - One six-membered aromatic ring purely carbon-based fused to the pyrimidine ring.
+- A linked aniline-type moiety (Nc3ccc4ncsc4c3) where:
+  - The aniline nitrogen is connected to another bicyclic system.
+  - This bicyclic system includes a six-membered aromatic ring fused to a five-membered heterocycle containing one nitrogen and one sulfur atom (thiazole-like).
+
+2. Atom Counts and Composition:
+- Total atom counts: 22 carbons, 3 oxygens, 4 nitrogens, 2 sulfurs.
+- Functional groups include:
+  - Ether linkage (CCCO-), specifically a propoxy substituent attached to aromatic ring.
+  - Sulfonyl group (S(=O)(=O)) attached to a tertiary butyl substituent (C(C)(C)C).
+  - Multiple heteroaromatic nitrogen atoms within fused ring systems.
+  - Thiazole ring (5-membered heterocycle with N and S).
+  - Aniline-type NH linker connecting two aromatic systems.
+
+3. Ring Systems:
+- One pure carbon 6-membered aromatic ring.
+- One 6-membered aromatic ring with two nitrogens (pyrimidine-like).
+- One 5-membered heterocyclic ring with one nitrogen and one sulfur atom (thiazole).
+- The fused bicyclic systems are aromatic and planar, contributing to pharmacophoric features such as hydrogen bond acceptors/donors and pi-stacking.
+
+4. Key Pharmacophoric Features:
+- Hydrogen bond donor: Aniline NH group.
+- Hydrogen bond acceptors: Nitrogen atoms in pyrimidine and thiazole rings, sulfonyl oxygens.
+- Hydrophobic regions: tert-butyl group, propoxy chain.
+- Aromatic pi systems: multiple fused aromatic rings enabling stacking interactions.
+
+Summary:
+The reference pharmacophore scaffold is a fused bicyclic aromatic system containing pyrimidine and benzene rings, connected via an aniline NH to another bicyclic heteroaromatic system containing a thiazole ring. The molecule includes polar functional groups (sulfonyl, ether, heteroaromatic nitrogens) that serve as hydrogen bond acceptors and donors, along with hydrophobic substituents (tert-butyl and propoxy) that contribute to spatial and hydrophobic interactions. The ring systems include one pure carbon 6-membered ring, one 6-membered ring with two nitrogens, and one 5-membered ring with one nitrogen and one sulfur, consistent with the Murcko scaffold and ring infrastructure described."

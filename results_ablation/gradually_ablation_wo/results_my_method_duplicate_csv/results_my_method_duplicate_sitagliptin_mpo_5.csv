@@ -1,0 +1,101 @@
+﻿generation,smiles,score,sub_score,explore/exploit
+1,Nc1nnc2n1CCN(C(=O)C(N)Cc1cc(F)c(F)c(C(F)(F)F)c1)C2,0.0001,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.7627}",explore
+2,Nc1ncnc2c1CCN(C(=O)C(N)Cc1cc(F)c(F)c(C(F)(F)F)c1)N2,0.0007,"{'TanimotoScoringFunction_0': 0.0057, 'RDKit_logP': 0.1659, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.8465}",exploit
+3,Nc1ncnc2c1OCCN(C(=O)C(N)Cc1cc(F)c(F)c(C(F)(F)F)c1)N2,0.0,"{'TanimotoScoringFunction_0': 0.0073, 'RDKit_logP': 0.0251, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.7627}",explore
+4,Nc1ncnc2c1n(C(=O)CCO)n2C(=O)C(N)Cc1cc(O)c(O)c(F)c1,0.0,"{'TanimotoScoringFunction_0': 0.097, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0199}",exploit
+5,NC(=O)C(N)Cc1ccc(CC(C(=O)O)N2CCN(n3cnc4cnc(C(F)(F)F)nc43)C2)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0124, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+6,INVALID,N/A,{},exploit
+7,NC(=O)C(N)Cc1ccc(CC(C(=O)N2CCN(n3cnc4cnc(C(F)(F)F)nc43)C2)C(F)(F)F)cc1C(F)(F)F,0.0,"{'TanimotoScoringFunction_0': 0.0216, 'RDKit_logP': 0.1954, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+8,INVALID,N/A,{},exploit
+9,INVALID,N/A,{},explore
+10,INVALID,N/A,{},exploit
+11,INVALID,N/A,{},explore
+12,INVALID,N/A,{},exploit
+13,NC(=O)C(N)Cc1ccc(CC(C(N)=O)C(=O)N2CCN(n3cnc4cnc(C(F)(F)F)nc43)C2)c(O)c1,0.0,"{'TanimotoScoringFunction_0': 0.0279, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+14,INVALID,N/A,{},exploit
+15,NC(=O)C(N)Cc1ccc(CC(C(=O)N2CCN(n3cnc4cnc(C(F)(F)F)nc43)C2)C(F)(F)F)c(O)c1,0.0,"{'TanimotoScoringFunction_0': 0.0146, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+16,NC(=O)C(N)Cc1cc(F)cc(F)c1CC(C(=O)N1CCN(n2cnc3cnc(C(F)(F)F)nc32)C1)C(F)(F)F,0.0,"{'TanimotoScoringFunction_0': 0.0053, 'RDKit_logP': 0.1657, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+17,INVALID,N/A,{},explore
+18,NC(=O)C(N)Cc1cc(F)cc(F)c1CC(CO)C(=O)N1CCN(n2cnc3cnc(CO)nc32)C1,0.0,"{'TanimotoScoringFunction_0': 0.0367, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+19,NC(=O)C(N)Cc1cc(F)cc(F)c1CC(CO)C(=O)Nc1ccc(N2CCN(c3cnc(C(F)(F)F)nc3)CC2)c(F)c1,0.0,"{'TanimotoScoringFunction_0': 0.0125, 'RDKit_logP': 0.1847, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+20,NC(=O)C(N)Cc1cc(F)cc(F)c1CC(CO)C(=O)Nc1ccc(N2CCN(c3cnc(F)nc3)CC2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0579, 'RDKit_logP': 0.0003, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+21,CC(Cc1c(F)cc(F)cc1CC(N)C(N)=O)C(=O)Nc1ccc(-n2cnnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0878, 'RDKit_logP': 0.0761, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0002}",explore
+22,CC(Cc1c(F)cc(F)cc1CC(N)N1CCN(C(F)(F)F)CC1)C(=O)Nc1ccc(-n2cnnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0109, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+23,CC(Cc1c(F)cc(F)cc1CC(N)N1CCN(C(F)(F)F)CC1)C(=O)Nc1ccc(-n2ccnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0142, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+24,CC(Cc1c(F)cc(F)cc1CC(N)NC(=O)C1CCN(C(F)(F)F)C1)c1ccc(-n2ccnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0155, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0006, 'IsomerScoringFunction_3': 0.0}",exploit
+25,INVALID,N/A,{},explore
+26,INVALID,N/A,{},exploit
+27,INVALID,N/A,{},explore
+28,INVALID,N/A,{},exploit
+29,CC(Cc1c(F)cc(F)cc1CC(N)NC(=O)C1CNCCN1)c1ccc(-n2ccnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0876, 'RDKit_logP': 0.6962, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+30,INVALID,N/A,{},exploit
+31,INVALID,N/A,{},explore
+32,CC(Cc1c(F)cc(F)cc1CC(N)C(=O)N1Cc2nnc(C(F)(F)F)n2C1)c1ccc(-n2ccnc2)c(F)c1O,0.0,"{'TanimotoScoringFunction_0': 0.0003, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+33,NC(CC(=O)N1CCn2c(nnc2C(F)(F)F)C1)Cc1cc(F)c(F)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 1.0, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 1.0}",explore
+34,INVALID,N/A,{},exploit
+35,NC(CC(=O)N1CCn2c(nnc2C(F)F)C1)Cc1cc(F)c(F)cc1F,0.0006,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.9209, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.8465}",explore
+36,NC(CC(=O)N1CCn2cnnc2C1)Cc1cc(F)c(F)cc1F,0.0001,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.0, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.3315}",exploit
+37,INVALID,N/A,{},explore
+38,INVALID,N/A,{},exploit
+39,NC(CC(=O)N1Cc2cncnc2N(C(F)(F)F)C1)Cc1cc(F)c(F)cc1F,0.0072,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.0683, 'RDKit_tpsa': 0.9445, 'IsomerScoringFunction_3': 0.9011}",explore
+40,INVALID,N/A,{},exploit
+41,NC(CC(=O)N1Cc2nnc(C(F)(F)F)n2C1)Cc1cc(F)c(F)cc1F,0.0001,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.9777, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.5465}",explore
+42,NC1CCN(C(=O)Cn2cnc(C(F)(F)F)n2)CC1Cc1cc(F)c(F)cc1F,0.0666,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.8447, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.5465}",exploit
+43,NC1CCN(C(=O)Cn2cnc3ncnnc32)CC1Cc1cc(F)c(F)cc1F,0.0002,"{'TanimotoScoringFunction_0': 0.0014, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0821}",explore
+44,NC1CCN(C(=O)CNc2nncn2Cc2cc(F)c(F)cc2F)CC1,0.003,"{'TanimotoScoringFunction_0': 0.0005, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0553, 'IsomerScoringFunction_3': 0.1054}",exploit
+45,INVALID,N/A,{},explore
+46,NC1CCN(C(=O)CNc2nnc(C(F)(F)F)n2Cc2cc(F)c(F)cc2F)CC1,0.0092,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.8653, 'RDKit_tpsa': 0.0553, 'IsomerScoringFunction_3': 0.2375}",exploit
+47,INVALID,N/A,{},explore
+48,NC1CCC(NC(=O)CNc2nnc(C(F)(F)F)n2Cc2cc(F)c(F)cc2F)CC1,0.0014,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.0247, 'RDKit_tpsa': 0.0002, 'IsomerScoringFunction_3': 0.0216}",exploit
+49,NC1CN(C(=O)NC(=O)CNc2nnc(C(F)(F)F)n2Cc2cc(F)c(F)cc2F)C1,0.0,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.5465}",explore
+50,NC1CCC(NC(=O)CNc2nnc(C(F)(F)F)n2Cc2cc(F)c(F)cc2F)C1,0.0051,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.7437, 'RDKit_tpsa': 0.0002, 'IsomerScoringFunction_3': 0.2375}",exploit
+51,NC1CCC(NC(=O)CNc2nnc(C(F)F)n2Cc2cc(F)c(O)cc2F)C1,0.0,"{'TanimotoScoringFunction_0': 0.0111, 'RDKit_logP': 0.1965, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0328}",explore
+52,NC1CCC(NC(=O)CNc2nnc(C(F)(F)F)n2Cc2cc(O)c(F)cc2F)C1,0.0,"{'TanimotoScoringFunction_0': 0.0006, 'RDKit_logP': 0.3764, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0892}",exploit
+53,NC1CC(NC(=O)CNc2nnc(C(F)(F)F)n2Cc2cccnc2)C1N,0.0,"{'TanimotoScoringFunction_0': 0.0749, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0449}",explore
+54,NC1CC(NC(=O)CNc2nnc(C(F)(F)F)n2Cc2c(F)cc(F)cc2F)C1N,0.0,"{'TanimotoScoringFunction_0': 0.0019, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.3679}",exploit
+55,INVALID,N/A,{},explore
+56,NC1CC(NC(=O)CN2Cc3nnc(C(F)(F)F)n3C2)C1N,0.0,"{'TanimotoScoringFunction_0': 0.0059, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.023}",exploit
+57,CN1Cc2nnc(C(F)(F)F)n2C1.NC1CCC(NC(=O)CCc2cc(F)cc(F)c2)CC1N,0.0,"{'TanimotoScoringFunction_0': 0.0014, 'RDKit_logP': 0.8912, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+58,CN1Cc2nnc(C(F)(F)F)n2C1NC(=O)CC(N)c1cc(F)cc(F)c1,0.0467,"{'TanimotoScoringFunction_0': 0.0005, 'RDKit_logP': 0.2488, 'RDKit_tpsa': 0.0553, 'IsomerScoringFunction_3': 0.7627}",exploit
+59,NC(=O)CC(N)c1cc(F)cc(F)c1N1CCN(c2ncc(C(F)(F)F)cn2)CC1,0.0064,"{'TanimotoScoringFunction_0': 0.0032, 'RDKit_logP': 0.9791, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0755}",explore
+60,N#Cc1cnc(N2CCN(c3c(F)cc(F)cc3C(N)CC(N)=O)CC2)nc1,0.0,"{'TanimotoScoringFunction_0': 0.0321, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0256}",exploit
+61,NC(=O)C(CN1CCN(c2c(F)cc(F)cc2-n2c(C(F)(F)F)cn3nncc23)CC1)C(N)=O,0.0,"{'TanimotoScoringFunction_0': 0.0149, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0062}",explore
+62,NC(=O)C(CN1CCN(c2c(F)cc(F)cc2-n2c(C(F)(F)F)cn3nncc23)C1)C(F)(F)F,0.061,"{'TanimotoScoringFunction_0': 0.0104, 'RDKit_logP': 0.0248, 'RDKit_tpsa': 0.3102, 'IsomerScoringFunction_3': 0.1738}",exploit
+63,INVALID,N/A,{},explore
+64,NC(=O)C(CCN1CCN(c2ccc(F)cc2F)n2cncc2C1)C(F)(F)F,0.1233,"{'TanimotoScoringFunction_0': 0.0123, 'RDKit_logP': 0.3649, 'RDKit_tpsa': 0.1553, 'IsomerScoringFunction_3': 0.3315}",exploit
+65,NC(=O)C(CCN1CCN(c2ccc(C(F)(F)F)cc2F)n2cncc2C1)C(F)(F)F,0.002,"{'TanimotoScoringFunction_0': 0.0148, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.1553, 'IsomerScoringFunction_3': 0.1471}",explore
+66,NC(=O)C(CCN1CCN(c2ccc(C(F)(F)F)cc2F)n2cncc2C1)c1ccc(C(F)(F)F)cc1,0.0,"{'TanimotoScoringFunction_0': 0.0251, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.1553, 'IsomerScoringFunction_3': 0.0}",exploit
+67,INVALID,N/A,{},explore
+68,NC(=O)C(CCN1CCN(c2cncc(C(F)(F)F)c2)n2cncc2C1)c1cncc(C(F)(F)F)c1,0.0,"{'TanimotoScoringFunction_0': 0.0289, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0055, 'IsomerScoringFunction_3': 0.0}",exploit
+69,NC(=O)C(CCN1CCN(c2cc(F)cc(F)c2)n2cncc2C1)c1cncc(C(F)(F)F)c1,0.0002,"{'TanimotoScoringFunction_0': 0.0127, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.8106, 'IsomerScoringFunction_3': 0.0001}",explore
+70,INVALID,N/A,{},exploit
+71,NC(=O)N1CCN(c2cc(F)cc(F)c2)C(=O)N1CCCN1CCN(c2cncc(C(F)(F)F)c2)CC1,0.0,"{'TanimotoScoringFunction_0': 0.0421, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0507, 'IsomerScoringFunction_3': 0.0}",explore
+72,INVALID,N/A,{},exploit
+73,NC(=O)N1CCN(c2cc(F)cc(F)c2)C(=O)N1CCCN1CCC(=O)N1,0.0,"{'TanimotoScoringFunction_0': 0.115, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0155}",explore
+74,NC(=O)N1CCN(c2ncc(C(F)(F)F)cn2)C(=O)N1CCCN1CC(N)CN1,0.0,"{'TanimotoScoringFunction_0': 0.0914, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0005}",exploit
+75,NC(=O)N1CCN(c2cc(Cl)c(F)c(F)c2F)C(=O)N1CCCN1CC(N)CN1,0.0,"{'TanimotoScoringFunction_0': 0.1081, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0056}",explore
+76,DUPLICATE,N/A,{},exploit
+77,DUPLICATE,N/A,{},explore
+78,INVALID,N/A,{},exploit
+79,NC(CNC(=O)C(N)Cc1c(C(F)(F)F)nnc2c1CCN2)CC(F)c1c(F)cc(F)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0039, 'RDKit_logP': 0.3795, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0006}",explore
+80,INVALID,N/A,{},exploit
+81,CN1CCc2c1nnc(C(F)(F)F)c2CC(N)C(=O)NCC(N)C(O)C(F)c1c(F)cc(F)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0039, 'RDKit_logP': 0.0014, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",explore
+82,NC(Cc1c(N2CCNCC2N)cnnc1C(F)F)C(=O)NCC(N)C(O)C(F)c1c(F)cc(F)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0265, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0}",exploit
+83,NC(Cc1cn2ncnc2n1C(F)(F)F)C(=O)NCC(N)C(O)C(F)c1c(F)cc(F)cc1F,0.0,"{'TanimotoScoringFunction_0': 0.0131, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.038}",explore
+84,INVALID,N/A,{},exploit
+85,DUPLICATE,N/A,{},explore
+86,NC(CC(=O)N1CCc2nnc(C(F)(F)F)n2C1)Cc1cc(F)c(F)cc1F,0.0003,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 1.0, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 1.0}",exploit
+87,NC(CC(=O)N1CCc2nnc(C(F)F)n2C1)Cc1cc(F)ccc1F,0.0485,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.5452, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.5134}",explore
+88,NC(CCc1cc(F)ccc1F)CC(=O)N1CCc2nnc(C(F)(F)F)n2C1,0.0186,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.455, 'RDKit_tpsa': 1.0, 'IsomerScoringFunction_3': 0.3315}",exploit
+89,INVALID,N/A,{},explore
+90,NC(CCc1cc(F)c(O)cc1F)CC(=O)N1CCc2nnc(C(F)F)n2C1,0.0053,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.8236, 'RDKit_tpsa': 0.0003, 'IsomerScoringFunction_3': 0.1146}",exploit
+91,NC(CCc1c(F)cc(F)c(F)c1O)CC(=O)N1CCc2nnc(C(F)(F)F)n2C1,0.0022,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.8918, 'RDKit_tpsa': 0.0003, 'IsomerScoringFunction_3': 0.4346}",explore
+92,NC1CCN(C(=O)CCc2cc(F)c(F)c(O)c2F)c2nnc(C(F)(F)F)n2C1,0.0109,"{'TanimotoScoringFunction_0': 0.0001, 'RDKit_logP': 0.8823, 'RDKit_tpsa': 0.0003, 'IsomerScoringFunction_3': 0.9011}",exploit
+93,CC(N)CC1CCN(C(=O)NCCc2cc(F)c(F)c(O)c2F)c2nc(C(F)(F)F)n(n2)C1,0.0,"{'TanimotoScoringFunction_0': 0.002, 'RDKit_logP': 0.0, 'RDKit_tpsa': 0.0, 'IsomerScoringFunction_3': 0.0003}",explore
+94,INVALID,N/A,{},exploit
+95,INVALID,N/A,{},explore
+96,CC(N)CC(=O)N1CCN(c2nnc(C(F)(F)F)[nH]2)C1CCc1c(F)cc(F)cc1F,0.0067,"{'TanimotoScoringFunction_0': 0.0003, 'RDKit_logP': 0.0174, 'RDKit_tpsa': 0.0188, 'IsomerScoringFunction_3': 0.0216}",exploit
+97,CC(N)CC(=O)N1CCN(c2cnnn2C(F)(F)F)C1CCc1c(F)cc(F)cc1F,0.0342,"{'TanimotoScoringFunction_0': 0.0018, 'RDKit_logP': 0.0439, 'RDKit_tpsa': 0.8106, 'IsomerScoringFunction_3': 0.0216}",explore
+98,CC(N)CC(=O)N1CCN(c2nnc(C(F)(F)F)n2C)C1Cc1c(F)cc(F)cc1F,0.0272,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.6386, 'RDKit_tpsa': 0.8106, 'IsomerScoringFunction_3': 0.0216}",exploit
+99,CC(N)CC(=O)N1CCOCC1c1nnc(C(F)(F)F)n1Cc1c(F)cc(F)cc1F,0.0181,"{'TanimotoScoringFunction_0': 0.0001, 'RDKit_logP': 0.1595, 'RDKit_tpsa': 0.182, 'IsomerScoringFunction_3': 0.0626}",explore
+100,CC(N)CC(=O)N1CCN(c2nnc(C(F)(F)F)n2Cc2c(F)cc(F)cc2F)CC1,0.016,"{'TanimotoScoringFunction_0': 0.0, 'RDKit_logP': 0.8046, 'RDKit_tpsa': 0.8106, 'IsomerScoringFunction_3': 0.0216}",exploit

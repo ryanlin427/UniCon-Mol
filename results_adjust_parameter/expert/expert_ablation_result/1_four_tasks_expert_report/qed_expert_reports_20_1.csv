@@ -1,0 +1,306 @@
+﻿expert_id,description
+1,"The constraint references the ""qed"" property (quantitative estimate of drug-likeness) with an operator "">="" but without a specified numerical target value (""N/A""). The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" implying that the molecule must contain a specific anchor fragment or substructure essential for the design.
+
+Because no explicit numerical threshold for QED is given, a direct fragment recommendation for hitting a precise QED value is not applicable here.
+
+Instead, the key focus is on the presence of a REQUIRED ANCHOR fragment within the molecule, which serves as a fixed structural element for the compound design or optimization.
+
+Summary:
+- The constraint demands the presence of a mandatory anchor substructure within the molecule.
+- No explicit quantitative QED cutoff is specified.
+- The analysis centers on ensuring the molecule structurally incorporates the required anchor fragment as a fixed core or motif.
+- No fragment recommendations for QED adjustment can be made due to lack of target value."
+2,"The constraint references the property ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but lacks a specific numerical target value (""N/A""). The upstream intent indicates a ""REQUIRED_ANCHOR_MUST_HAVE,"" implying the presence of a mandatory structural anchor that presumably relates to achieving a certain drug-likeness profile.
+
+Since no explicit numerical qed threshold is provided, direct fragment recommendations for a qed value cannot be generated. Instead, the focus is on the concept of a REQUIRED ANCHOR that must be present to influence drug-likeness positively.
+
+Summary:
+- Property: QED (quantitative estimate of drug-likeness), no numerical cutoff specified.
+- Intent: Presence of a mandatory structural anchor fragment to ensure drug-likeness.
+- No direct physical property target to match quantitatively.
+
+Given this, no fragment list for hitting a qed threshold can be provided without a numerical target. The constraint emphasizes structural anchoring that supports drug-likeness but does not specify which fragment or property level."
+3,"The constraint is on ""qed"" (quantitative estimate of drug-likeness) with operator "">="" but without a specified target value (N/A). The operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating a mandatory structural feature or anchor moiety must be present.
+
+Since no numerical threshold for qed is given, the focus is on the presence of a required structural anchor that presumably ensures a baseline drug-likeness or anchors the molecule within a desired chemical space.
+
+Analysis:
+- The constraint implicitly demands a molecular fragment or substructure that serves as a ""required anchor.""
+- This anchor likely contributes positively to drug-likeness metrics such as molecular weight, hydrogen bonding, lipophilicity, and synthetic accessibility.
+- The qed metric aggregates multiple properties (MW, logP, TPSA, H-bond donors/acceptors, rotatable bonds, aromatic rings), so the anchor should be a well-established medicinal chemistry moiety that balances these factors.
+
+In summary, this constraint isolates the need for a mandatory structural anchor fragment that inherently supports or elevates drug-likeness (qed) but does not specify the exact qed threshold. The anchor is a fixed substructure essential for the molecule’s inclusion in the design set."
+4,"The constraint specifies a property_name ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but no numerical target value is given (""N/A""). The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating that the constraint is tied to a mandatory structural anchor rather than a numeric threshold.
+
+Since no explicit numerical qed cutoff is provided, and no reference structure or context is given, a direct physical property fragment recommendation cannot be made.
+
+Interpretation:
+- The qed property relates to drug-likeness, which is a composite metric derived from multiple molecular features (e.g., molecular weight, logP, TPSA, number of H-bond donors/acceptors, rotatable bonds, aromatic rings).
+- Without a numeric threshold, the constraint likely implies the mandatory presence of a structural anchor that inherently contributes positively to drug-likeness.
+- Since no structural details or numeric target are provided, no fragment or structural decomposition is possible here.
+
+Summary:
+- The constraint is a non-numeric, anchor-based requirement related to qed.
+- No direct fragment or structural analysis can be performed.
+- The key takeaway is that the molecule must contain a required anchor fragment that presumably supports drug-likeness, but the anchor itself is unspecified."
+5,"The isolated constraint specifies a property_name ""qed"" with an operator "">="" but does not provide a numerical target_value or reference context. The qed (quantitative estimate of drug-likeness) is a composite physicochemical property metric that integrates multiple molecular features such as molecular weight, logP, hydrogen bond donors and acceptors, TPSA, and rotatable bonds to estimate drug-likeness.
+
+Since no numerical threshold or value is given, and the upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" the constraint implies the molecule must possess a defined QED value (i.e., be a valid drug-like molecule with computable QED), but no explicit cutoff is provided.
+
+Given this, the analysis is:
+
+- The constraint involves the QED property, a composite drug-likeness metric.
+- No explicit numerical threshold or target value is specified.
+- The molecule must be a valid drug-like compound with a meaningful QED score (i.e., not invalid or outside the domain of QED applicability).
+
+No structural or fragment recommendations apply here, as the constraint is incomplete numerically and focused on the presence/validity of the QED property rather than a specific range."
+6,"The constraint specifies a ""qed"" property (quantitative estimate of drug-likeness) with an operator "">="" but lacks a numeric target value (""N/A""), and no reference or verified facts are provided.
+
+Since the qed threshold is unspecified, it is impossible to determine a precise numerical cutoff to guide fragment recommendations.
+
+Therefore, no direct fragment or structural suggestions can be made based on this isolated incomplete qed constraint alone.
+
+If the intent is to require a molecular anchor fragment that inherently contributes positively to drug-likeness, typical medicinal chemistry strategies to increase qed include incorporating:
+
+- Aromatic heterocycles (e.g., pyridine, indole, imidazole) to balance polarity and lipophilicity
+- Small aliphatic rings (e.g., cyclopropyl, cyclobutyl) for shape and metabolic stability
+- Polar hydrogen bond acceptors/donors (e.g., amides, alcohols) to improve solubility and binding
+- Avoidance of reactive or toxicophoric groups
+
+But without a numeric qed target, this remains general medicinal chemistry knowledge rather than a direct answer to the isolated constraint."
+7,"The isolated constraint specifies a ""qed"" property (quantitative estimate of drug-likeness) with an operator "">="" but no explicit numerical target value provided (""N/A""). The upstream operational intent indicates a ""REQUIRED_ANCHOR_MUST_HAVE,"" implying that the molecule must include a certain anchor or core feature, but no direct qed threshold is given.
+
+Since no numerical qed cutoff is specified, no direct fragment recommendations based on a qed value can be generated. Instead, analysis focuses on the nature of the qed property:
+
+- QED is a composite metric derived from multiple molecular properties including molecular weight, logP, number of hydrogen bond donors and acceptors, polar surface area, number of aromatic rings, and structural alerts.
+- High qed values typically correlate with molecules that are drug-like, balanced in lipophilicity, polarity, and size, and free of problematic substructures.
+
+Given the lack of a numerical qed target, no specific fragment sets can be recommended to hit a precise qed threshold. The ""REQUIRED_ANCHOR_MUST_HAVE"" suggests that the molecule must contain a defined structural anchor, but this anchor is unspecified here.
+
+Summary:
+- Constraint concerns the qed property with an unspecified threshold.
+- Upstream intent demands a required anchor feature, but no details are given.
+- No fragment or structural recommendations can be made solely on this constraint without further numerical or structural context."
+8,"The constraint specifies a property_name ""qed"" with an operator "">="" but lacks a numerical target_value (marked as ""N/A""). QED (Quantitative Estimate of Drug-likeness) is a composite metric derived from multiple molecular properties such as molecular weight, logP, TPSA, number of hydrogen bond donors/acceptors, etc., used to estimate the drug-likeness of a compound.
+
+Since the target_value is not provided, no specific numerical threshold is defined for QED. The upstream operational intent ""REQUIRED_ANCHOR_MUST_HAVE"" suggests that the molecule must possess a defined QED value, presumably above some implicit threshold, but this is not explicitly stated.
+
+Given this, no direct fragment recommendation or structural decoding can be made strictly on this isolated constraint alone. The QED property is an aggregate measure, not a structural motif.
+
+Summary:
+- Property: QED (Quantitative Estimate of Drug-likeness)
+- Operator: Greater or equal (≥)
+- Target value: Not specified (N/A)
+- Interpretation: Molecule must have a defined QED value meeting some threshold (unspecified)
+- No direct structural or fragment information can be extracted or recommended without a numerical target."
+9,"The constraint specifies a ""qed"" property with operator "">="" but no explicit target numerical value is given (""N/A""). QED (Quantitative Estimate of Drug-likeness) is a composite physicochemical metric reflecting drug-likeness based on multiple molecular features (MW, logP, TPSA, H-bond donors/acceptors, rotatable bonds, aromatic rings, etc.).
+
+Since no explicit numerical threshold is provided, the constraint implies the presence of a REQUIRED_ANCHOR_MUST_HAVE condition related to QED, likely indicating the molecule must possess a meaningful drug-like anchor fragment or substructure that contributes positively to the overall QED score.
+
+Given this context, the analysis for this isolated QED constraint is:
+
+- QED is a global property derived from multiple molecular features.
+- To satisfy a QED-related anchor constraint, the molecule must contain structural elements that are known to enhance drug-likeness.
+- These include balanced hydrophobic/hydrophilic groups, moderate molecular weight, limited rotatable bonds, and presence of aromatic or heteroaromatic rings.
+- The constraint is not numerical but qualitative, requiring the presence of a drug-like anchor substructure.
+
+No numerical target is given, so no fragment recommendation based on a numeric cutoff is possible here. The focus is on the presence of an anchor substructure contributing positively to QED.
+
+Summary:  
+The isolated QED constraint with no explicit numerical target but flagged as REQUIRED_ANCHOR_MUST_HAVE implies the molecule must include a drug-like anchor fragment that contributes positively to overall drug-likeness (QED), typically involving balanced aromatic/heteroaromatic rings, moderate polarity, and molecular complexity consistent with known drug-like scaffolds."
+10,"The isolated constraint specifies a quantitative estimate of drug-likeness (QED) requirement, but without a defined numerical threshold (""target_value"": ""N/A""). It also states an operational intent that a ""REQUIRED_ANCHOR_MUST_HAVE"" is involved, implying the molecule must incorporate a specific structural anchor or core fragment.
+
+Since no explicit numerical QED value is given, and no reference structure or property value is provided, a direct physical property or structural fragment analysis cannot be performed based on QED itself.
+
+Summary of the constraint components:
+
+- Property: QED (quantitative estimate of drug-likeness), a composite metric derived from multiple molecular properties.
+- Operator: "">="" but no numeric target specified.
+- Reference context: Not provided.
+- Upstream intent: The molecule must contain a required anchor fragment (structural necessity).
+
+Interpretation:
+
+- The QED property is flagged as important, but without a numeric cutoff.
+- The key actionable constraint is the presence of a required anchor fragment within the molecule.
+- No direct numerical or fragment recommendation for QED can be made in isolation.
+- The core chemical focus is on ensuring the molecule contains a defined anchor moiety, which is the primary structural constraint.
+
+Therefore, the isolated constraint chemically encodes:
+
+- Presence of a mandatory structural anchor fragment within the molecule.
+- Implicit expectation that the molecule's drug-likeness (QED) is to be considered, but no explicit numeric threshold is imposed here.
+
+No further structural or fragment details can be extracted without additional information on the anchor or QED target value."
+11,"The constraint specifies a ""qed"" property with operator "">="" but lacks a numerical target value (""N/A""). QED (Quantitative Estimate of Drug-likeness) is a composite metric derived from multiple molecular properties to estimate drug-likeness on a scale from 0 to 1.
+
+Since no explicit numerical threshold is provided, the key operational intent ""REQUIRED_ANCHOR_MUST_HAVE"" indicates that the molecule must inherently possess a meaningful drug-like character as an anchor point.
+
+Given this, to achieve or exceed a typical QED threshold (commonly ≥0.5 or higher in medicinal chemistry), the following fragment types and structural features are generally conducive to high QED scores:
+
+1. Aromatic heterocycles with balanced hydrophobicity and polarity (e.g., pyridine, imidazole, oxazole).
+2. Small to medium-sized alkyl chains or methyl substituents to maintain molecular weight in drug-like range.
+3. Polar hydrogen bond acceptors/donors such as amides, secondary amines, hydroxyl groups to promote solubility and target interactions.
+4. Absence of reactive or toxicophoric groups (e.g., nitro, aldehydes, Michael acceptors).
+5. Balanced lipophilicity fragments like fluorinated phenyl rings or methoxy groups to optimize logP.
+6. Ring systems limited to 1-3 rings to maintain synthetic accessibility and molecular complexity within drug-like space.
+
+In summary, the molecular anchor must incorporate fragments that collectively support favorable drug-like physicochemical profiles, ensuring a QED value consistent with typical medicinal chemistry standards."
+12,"The constraint specifies a property_name ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but without a numerical target value (""N/A""). The upstream operational intent is ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating that the molecule must possess a required anchor feature related to qed, but no explicit threshold is given.
+
+Since no explicit numerical cutoff for qed is provided, a direct fragment recommendation for hitting a specific qed value is not applicable here.
+
+However, interpreting ""REQUIRED_ANCHOR_MUST_HAVE"" in the context of qed implies that the molecule must inherently contain structural features known to contribute positively to drug-likeness.
+
+Key points for qed-related molecular features (general, not fragment recommendations for a target value):
+
+- Presence of common drug-like core scaffolds, often aromatic or heteroaromatic rings.
+- Balanced physicochemical properties: moderate molecular weight, limited rotatable bonds, balanced polarity.
+- Functional groups contributing to favorable ADMET profiles: amides, ethers, hydroxyls, and small alkyl substituents.
+- Avoidance of reactive or toxicophoric groups (e.g., Michael acceptors, nitro groups).
+
+Since the constraint is an anchor ""must-have"" without a numeric target, it is likely a structural or similarity constraint implicitly requiring the molecule to contain drug-like scaffolds or motifs that contribute to qed.
+
+Summary:
+- The constraint demands the molecule to incorporate drug-like structural features that underpin a favorable qed score.
+- No explicit numeric threshold is given, so no precise fragment recommendation is possible.
+- The focus is on the presence of canonical drug-like features (aromatic/heterocyclic rings, balanced polarity, common medicinal chemistry motifs)."
+13,"The constraint specifies a ""qed"" property with the operator "">="" but lacks a numerical target value (""N/A""). QED (quantitative estimate of drug-likeness) is a composite metric derived from multiple molecular properties, reflecting overall drug-likeness.
+
+Since no explicit numerical threshold is provided, a direct fragment recommendation to hit a specific QED value cannot be made. However, to achieve a high QED score generally, medicinal chemistry strategies focus on incorporating fragments that promote favorable drug-like properties, including balanced lipophilicity, moderate molecular weight, limited rotatable bonds, and presence of common bioactive motifs.
+
+Typical fragment types and structural decorations that tend to increase QED scores include:
+
+1. Aromatic or heteroaromatic rings with balanced substitution (e.g., phenyl, pyridine, thiophene) that add molecular complexity without excessive molecular weight.
+2. Polar functional groups such as amides, alcohols, or ethers that improve solubility and hydrogen bonding capacity without increasing polarity excessively.
+3. Small alkyl groups (methyl, ethyl) to modulate lipophilicity moderately.
+4. Bioisosteric replacements like fluorine substitution to improve metabolic stability while maintaining size and electronic properties.
+5. Conformationally restrained scaffolds (e.g., fused bicyclic systems) to reduce rotatable bonds and improve binding efficiency.
+6. Avoidance of excessively large or flexible chains, charged groups, or reactive functionalities that detract from drug-likeness.
+
+In summary, fragments that balance hydrophobic and hydrophilic character, maintain moderate molecular weight, and provide structural rigidity are commonly employed to raise QED values."
+14,"The constraint specifies a property_name ""qed"" with an operator "">="" but no explicit numerical target_value is given (""N/A""). The qed (quantitative estimate of drug-likeness) is a composite metric reflecting multiple molecular properties such as molecular weight, logP, hydrogen bond donors/acceptors, rotatable bonds, aromatic rings, and polar surface area.
+
+Given the lack of a specific threshold, the key isolated aspect here is the emphasis on ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating that the molecule must inherently possess a structural anchor that contributes positively to drug-likeness.
+
+Since no numeric qed target is provided, the best analysis is to identify general fragment types or structural features that typically raise or maintain a high qed score in medicinal chemistry:
+
+- Aromatic or heteroaromatic rings (e.g., phenyl, pyridine, thiophene) that contribute to drug-like scaffolds.
+- Balanced hydrogen bond donors and acceptors (e.g., amide, hydroxyl, amine groups) to optimize solubility and permeability.
+- Moderate molecular weight fragments (e.g., small to medium sized rings or chains) to avoid excessive bulk.
+- Non-excessive lipophilic groups (e.g., methyl, ethyl) to maintain balanced logP.
+- Conformationally restrained motifs (e.g., fused bicyclic systems) to reduce rotatable bonds and improve binding specificity.
+
+Summary: The constraint demands a molecule with an essential ""anchor"" fragment that inherently supports drug-likeness as measured by qed, without specifying a numeric cutoff. The anchor likely involves a well-balanced combination of aromaticity, hydrogen bonding capability, and moderate size/complexity."
+15,"The constraint specifies a ""qed"" property with an operator "">="" but no numerical target value is given (""N/A""). QED refers to the quantitative estimate of drug-likeness, a composite metric derived from multiple molecular properties such as molecular weight, logP, hydrogen bond donors/acceptors, TPSA, rotatable bonds, and aromaticity.
+
+Because no specific numerical threshold is provided, this constraint essentially mandates that the molecular fragment or anchor must inherently possess characteristics contributing positively to drug-likeness.
+
+To fulfill a general requirement for high QED (drug-likeness) without a numeric cutoff, medicinal chemistry fragments or structural features commonly associated with good QED include:
+
+1. Aromatic heterocycles containing nitrogen atoms (e.g., pyridine, pyrimidine, imidazole) – contribute to balanced polarity and aromaticity.
+2. Small aliphatic rings or fused bicyclic systems (e.g., cyclopropane, cyclobutane, bicyclo[1.1.1]pentane) – add shape complexity without excessive molecular weight.
+3. Polar neutral groups such as amides or carbamates – provide hydrogen bonding potential without excessive basicity or acidity.
+4. Fluorinated methyl groups or trifluoromethyl substituents – modulate lipophilicity and metabolic stability.
+5. Ether or thioether linkages – contribute to moderate polarity and flexibility.
+6. Secondary or tertiary amines – provide moderate basicity and hydrogen bond donor/acceptor capacity.
+
+These fragment types are repeatedly observed in drug-like molecules with favorable QED scores. They balance molecular weight, polarity, and hydrogen bonding in a way that enhances overall drug-likeness.
+
+In summary, to satisfy a ""REQUIRED_ANCHOR_MUST_HAVE"" constraint for QED without a numeric threshold, incorporating any of these reproducible, drug-like fragments would be chemically appropriate."
+16,"The constraint specifies a property_name ""qed"" with operator "">="" but the target_value is ""N/A"" and no reference context or verified facts are provided. The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating this is a mandatory property filter on QED (Quantitative Estimate of Drug-likeness).
+
+Since the target_value is unspecified (N/A), no numerical threshold is given to guide fragment recommendations.
+
+Given this, the analysis is:
+
+- Property type: Physical property constraint (QED).
+- QED is a composite metric combining multiple molecular properties (e.g., molecular weight, logP, TPSA, number of hydrogen bond donors/acceptors, rotatable bonds, aromatic rings) into a single drug-likeness score ranging from 0 to 1.
+- Without a target numerical threshold, no specific fragment recommendations can be precisely tailored.
+- However, the operational intent ""REQUIRED_ANCHOR_MUST_HAVE"" implies the molecule must possess this property (QED) at or above some implied threshold, presumably favoring drug-like features.
+
+Therefore, to achieve or maintain a high QED score, medicinal chemistry strategies typically include:
+
+1. Incorporation of aromatic or heteroaromatic rings to balance hydrophobicity and planarity.
+2. Introduction of hydrogen bond donors and acceptors (e.g., amides, hydroxyls, ethers) to optimize polarity and solubility.
+3. Limiting molecular weight and rotatable bonds to maintain drug-likeness and bioavailability.
+4. Avoidance of toxic or reactive groups that reduce drug-likeness.
+5. Inclusion of small polar functional groups (e.g., fluorine, nitriles) to modulate lipophilicity.
+
+However, since no explicit numerical target is given, these are general fragment types associated with typical QED optimization.
+
+Summary: The isolated constraint is a physical property constraint on QED with no specific target value. It implies a required minimum drug-likeness anchor, which is generally achieved by balanced incorporation of aromatic rings, hydrogen bond donors/acceptors, limited flexibility, and moderate polarity."
+17,"The constraint specifies a property_name ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but without a defined numerical target value (""N/A""). The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating this is a mandatory property anchor for the molecule.
+
+Since the target_value is unspecified, no exact numerical threshold can be addressed. However, interpreting the constraint as requiring the molecule to possess a drug-likeness feature (qed) at or above some implicit baseline, the focus is on ensuring the molecule contains structural and physicochemical characteristics generally associated with high QED scores.
+
+Because the constraint is a physical property type (QED), the analysis is to recommend functional groups, fragment types, or structural decoration strategies that typically contribute positively to drug-likeness, thus increasing QED values.
+
+Four to six highly reproducible fragment types or strategies to enhance QED:
+
+1. **Aromatic or Heteroaromatic Rings:** Commonly phenyl, pyridine, thiophene, or indole rings that provide planarity and favorable π-interactions without excessive lipophilicity.
+
+2. **Hydrogen Bond Acceptors/Donors Balanced:** Incorporation of amide groups, hydroxyls, or ethers to provide moderate polarity and hydrogen bonding capacity, improving solubility and target engagement.
+
+3. **Aliphatic Linkers of Moderate Length:** Short alkyl chains (methyl, ethyl) or small saturated rings (cyclopropane, cyclobutane) to maintain molecular flexibility without excessive molecular weight.
+
+4. **Polar Neutral Groups:** Incorporation of nitriles, sulfonamides, or carbamates that add polarity without ionization, enhancing ADME profiles.
+
+5. **Limited Number of Rotatable Bonds:** Structural constraints such as fused bicyclic systems or small rings to reduce conformational entropy penalties.
+
+6. **Avoidance of Reactive or Toxicophores:** Absence of highly reactive groups (e.g., aldehydes, Michael acceptors) which reduce drug-likeness scores.
+
+These fragment types and design strategies are widely employed in medicinal chemistry to achieve molecules with high QED scores, balancing molecular weight, lipophilicity, polarity, and hydrogen bonding capacity."
+18,"The isolated constraint specifies a property_name ""qed"" (quantitative estimate of drug-likeness) with operator "">="" but no explicit target_value given (""N/A""). The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" indicating this is a mandatory property filter related to drug-likeness, but without a numerical cutoff.
+
+Since the constraint concerns the QED property (a composite metric reflecting drug-likeness based on multiple molecular properties such as molecular weight, lipophilicity, polarity, hydrogen bonding, and rotatable bonds), and no explicit threshold is provided, this constraint conceptually demands that the molecule must possess a drug-like profile as quantified by QED.
+
+Because this is a Physical Property Constraint related to QED, the appropriate analysis is to brainstorm fragment types or structural features that reproducibly enhance or maintain high QED values.
+
+Key fragment types and structural decoration strategies commonly used in medicinal chemistry to achieve or maintain high QED (drug-likeness) include:
+
+1. **Aromatic or Heteroaromatic Rings**: Benzene, pyridine, thiophene, pyrrole rings that contribute to planarity and favorable π-systems without excessive molecular weight.
+
+2. **Small Polar Functional Groups**: Amides, sulfonamides, hydroxyl groups, or ethers that improve polarity and hydrogen bonding capacity in a balanced manner without increasing polarity excessively.
+
+3. **Alkyl Chains of Moderate Length**: Methyl, ethyl, isopropyl substituents that add hydrophobic character but avoid excessive lipophilicity or molecular weight.
+
+4. **Fluorine Substitution**: Introduction of fluorine atoms to modulate lipophilicity and metabolic stability without adding significant steric bulk.
+
+5. **Non-flexible Linkers**: Incorporation of small, rigid linkers such as methylene bridges or carbonyl groups to reduce rotatable bonds and improve conformational constraint.
+
+6. **Basic Nitrogen Heterocycles**: Pyrrolidine, piperidine, morpholine rings that provide basicity and hydrogen bond acceptor/donor sites while maintaining favorable physicochemical parameters.
+
+These fragments and decorations are known to balance molecular weight, lipophilicity (logP), polarity (TPSA), and hydrogen bonding to yield molecules with higher QED scores, supporting drug-likeness.
+
+Summary: The QED property constraint, though unspecified numerically here, implies the molecule must be drug-like. Medicinal chemistry fragments that promote drug-likeness include aromatic/heteroaromatic rings, moderate polar groups (amides, hydroxyls), small alkyl substituents, fluorine atoms, conformationally restrictive linkers, and basic nitrogen heterocycles."
+19,"The constraint references the property ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but does not specify a numerical target value (""N/A""). The upstream intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" implying that the molecule must possess a defined anchor or core structure associated with this property filter.
+
+Since no explicit numerical threshold for qed is provided, a direct fragment recommendation for a specific qed value is not applicable here.
+
+Therefore, the isolated constraint demands that the molecule must inherently possess a valid drug-likeness anchor or core fragment that contributes positively to the qed metric, but without a defined cutoff.
+
+In summary:
+
+- Property: QED (quantitative estimate of drug-likeness)
+- Operator: Greater than or equal to (≥)
+- Target value: Not specified (N/A)
+- Interpretation: Molecular designs must include a drug-like anchor or scaffold that inherently supports a favorable qed score, but no explicit numeric threshold is set.
+
+No further fragment or structural recommendations can be made without a defined target qed value."
+20,"The constraint concerns the property ""qed"" (quantitative estimate of drug-likeness) with an operator "">="" but lacks a specific numerical target value (""N/A""). The upstream operational intent states ""REQUIRED_ANCHOR_MUST_HAVE,"" implying the molecule must possess a required anchor feature, but without a defined qed threshold.
+
+Since no explicit numerical qed cutoff is provided, a precise fragment recommendation for hitting a specific qed value cannot be made. However, interpreting the qed property generally:
+
+- QED is a composite metric that integrates multiple molecular properties linked to drug-likeness, including molecular weight, lipophilicity (logP), hydrogen bond donors and acceptors, polar surface area, number of aromatic rings, and number of rotatable bonds.
+
+- Molecules with higher qed scores typically contain balanced drug-like features: moderate size, balanced polarity, limited flexibility, and presence of common medicinal chemistry motifs.
+
+Given the lack of a numerical qed target, no direct fragment recommendations can be given. The constraint essentially mandates the presence of a required anchor moiety (not specified here) in a molecule that would otherwise be evaluated for drug-likeness via qed.
+
+Summary:
+- Property: QED (quantitative estimate of drug-likeness)
+- Operator: >= (threshold not specified)
+- No explicit numerical target for qed
+- Upstream intent: molecule must include a required anchor moiety
+- No direct fragment or structural decoding possible without additional info on anchor or numeric qed target"

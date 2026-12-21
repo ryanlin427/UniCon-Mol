@@ -1,0 +1,682 @@
+﻿expert_id,description
+1,"The given SMARTS pattern ""[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12"" can be structurally decoded as follows:
+
+1. Atom and Bond Composition:
+   - Starts with a nitrogen atom (#7) connected via a single bond to a fused bicyclic heteroaromatic system.
+   
+2. Core Ring System:
+   - The fused bicyclic system consists of two rings sharing atoms, indicated by the ring closure labels ""1"" and ""2"".
+   - The first ring is a six-membered ring containing nitrogen and carbon atoms.
+   - The second ring is fused to the first, also containing nitrogen and carbon atoms.
+
+3. Heteroatoms and Positions:
+   - Nitrogen atoms are present in the ring system at specific positions:
+     - One nitrogen atom is connected directly to the initial nitrogen anchor.
+     - Another nitrogen atom is part of the fused bicyclic system.
+   - The pattern specifies aromatic carbons with one hydrogen each ([c;h1]) and one aromatic carbon with no hydrogens ([c;h0]).
+   
+4. Functional Groups:
+   - A hydroxyl or oxygen substituent (-[#8]) is attached to one of the aromatic carbons in the fused ring system.
+   
+5. Topological Features:
+   - The fused bicyclic ring system is a nitrogen-containing heteroaromatic scaffold.
+   - The presence of nitrogen atoms and an oxygen substituent suggests hydrogen bond donor and acceptor capabilities.
+   - The initial nitrogen atom linked to the ring system serves as an anchor point.
+
+Summary:
+- The structure is a nitrogen atom connected to a fused bicyclic heteroaromatic ring system.
+- The bicyclic system contains multiple nitrogen atoms and aromatic carbons with defined hydrogen counts.
+- There is an oxygen substituent attached to one aromatic carbon within the fused ring.
+- The fused ring system likely corresponds to a purine-like scaffold or a related heterocyclic motif with hydrogen bonding functionality."
+2,"The given constraint is a SMARTS pattern:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissecting this structure into fundamental chemical components:
+
+1. Atoms and Connectivity:
+   - [#7]: A nitrogen atom connected to the rest of the structure.
+   - c1...c12: A fused bicyclic aromatic system involving two rings numbered as 1 and 2.
+   - n: nitrogen atoms within the ring system.
+   - c;h1: aromatic carbon atoms each bearing exactly one hydrogen.
+   - c;h0: aromatic carbon atom with no hydrogens (fully substituted).
+   - -[#8]: a substituent oxygen atom attached to one of the aromatic carbons.
+
+2. Ring System:
+   - The structure contains a bicyclic fused heteroaromatic ring system.
+   - The first ring includes a nitrogen atom (n) and aromatic carbons.
+   - The second ring is fused to the first and contains aromatic carbons and nitrogens.
+   - The numbering c1...c12 indicates ring closure points, forming a bicyclic system.
+
+3. Functional Groups:
+   - Anilino or amino nitrogen ([#7]) attached externally to the fused bicyclic ring system.
+   - A hydroxyl or ether oxygen substituent (-[#8]) attached to one aromatic carbon within the fused bicyclic system.
+   - The ring system includes nitrogen heteroatoms, likely pyrimidine or purine-like.
+
+4. Hydrogen Count:
+   - Several aromatic carbons bearing one hydrogen (c;h1).
+   - One aromatic carbon without hydrogens (c;h0), indicating substitution.
+
+Summary:
+- A bicyclic fused heteroaromatic scaffold containing nitrogen atoms.
+- An external nitrogen atom connected to the ring system.
+- An oxygen substituent attached to an aromatic carbon within the fused bicyclic system.
+- Aromatic carbons with defined hydrogen counts indicating substitution pattern."
+3,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissection into fundamental chemical components and topological features:
+
+1. Atoms and Connectivity:
+- [#7]: A nitrogen atom connected to the rest of the structure.
+- c1...c12: Aromatic carbons forming fused rings, with ring closure labels 1 and 2 indicating a bicyclic fused system.
+- n: Aromatic nitrogen atoms within the rings.
+- [c;h1]: Aromatic carbon atoms each bearing exactly one hydrogen.
+- [c;h0]: Aromatic carbon atom with no hydrogens (substituted).
+- [-[#8]]: A substituent oxygen atom bonded to an aromatic carbon.
+
+2. Ring System:
+- The pattern contains a bicyclic fused heteroaromatic ring system with two nitrogen atoms embedded in the rings.
+- The notation c1...c12 indicates two fused rings sharing atoms.
+- The ring system includes a pyrimidine-like or purine-like motif due to the arrangement of nitrogen atoms and aromatic carbons.
+
+3. Functional Groups:
+- A nitrogen atom connected externally to the bicyclic system ([#7]-).
+- A hydroxyl or oxygen substituent bonded to an aromatic carbon within the fused ring (-[#8]).
+- Multiple aromatic nitrogen atoms within the bicyclic ring system.
+- The aromatic carbons have specific hydrogenation states: some with one hydrogen, some with none.
+
+Summary:
+- The structure is a bicyclic fused heteroaromatic system containing two nitrogen atoms in the rings.
+- It has a nitrogen substituent attached externally to the bicyclic ring.
+- One aromatic carbon in the fused ring system is substituted with an oxygen atom.
+- The aromatic carbons have defined hydrogen counts (some with one hydrogen, some fully substituted).
+- The overall motif suggests a purine-like heterocyclic core with an oxygen substituent and an exocyclic nitrogen attachment."
+4,"The given SMARTS pattern ""[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12"" can be dissected as follows:
+
+1. Atom and Bond Components:
+   - [#7]: A nitrogen atom (generic nitrogen by atomic number).
+   - ""-"": A single bond connecting the initial nitrogen to the rest of the structure.
+
+2. Core Ring System:
+   - ""c1...c12"": Indicates fused aromatic rings sharing atoms, with ring closures labeled 1 and 2.
+   - The rings are aromatic carbons and heteroatoms forming a bicyclic fused system.
+
+3. Heteroatoms and Substituents within the Rings:
+   - ""n"": Aromatic nitrogen atom within the ring.
+   - ""[c;h1]"": Aromatic carbon with exactly one implicit hydrogen.
+   - ""nc"": Sequence indicating nitrogen followed by aromatic carbon.
+   - ""[c;h0]"": Aromatic carbon with zero implicit hydrogens (fully substituted).
+   - ""c(-[#8])"": Aromatic carbon substituted with an oxygen atom (likely a hydroxyl or ether substituent).
+
+4. Structural Interpretation:
+   - The pattern describes a bicyclic heteroaromatic scaffold containing nitrogen atoms and substituted carbons.
+   - The initial nitrogen atom is exocyclic, connected by a single bond to the bicyclic system.
+   - Within the bicyclic system, there is a nitrogen-containing ring fused to an aromatic ring with a hydroxyl or oxygen substituent on one carbon.
+   - The hydrogen count constraints ([c;h1], [c;h0]) specify the substitution pattern on the aromatic carbons, controlling the degree of substitution and aromaticity.
+
+Summary:
+- An exocyclic nitrogen atom single-bonded to a bicyclic fused heteroaromatic system.
+- The bicyclic system contains at least two nitrogen atoms within aromatic rings.
+- One aromatic carbon in the fused system is substituted with an oxygen atom.
+- The aromatic carbons have defined hydrogen counts indicating specific substitution patterns and aromatic character."
+5,"The given SMARTS pattern: [#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Structural decoding:
+
+1. Atoms and Elements:
+- A nitrogen atom (#7) connected to an aromatic carbon.
+- Aromatic carbons (c) and nitrogens (n) involved in fused ring system.
+- Presence of an oxygen substituent (-[#8]) attached to one of the aromatic carbons.
+
+2. Ring System:
+- Two fused aromatic rings indicated by ""c1...c12"" notation.
+- The first ring contains at least one nitrogen (n) and an aromatic carbon with one hydrogen ([c;h1]).
+- The second ring is fused to the first via shared atoms (indices 1 and 2).
+- The pattern includes aromatic nitrogens and carbons with specific hydrogen counts: [c;h1] (carbon with one hydrogen), [c;h0] (carbon with no hydrogens).
+
+3. Functional Groups and Substituents:
+- A nitrogen atom connected externally to the fused bicyclic system.
+- An oxygen substituent attached to one of the carbons in the fused ring system (likely a hydroxyl or carbonyl oxygen).
+- The fused bicyclic system contains heteroatoms (nitrogens) embedded in the aromatic rings.
+
+4. Topological Linkages:
+- The nitrogen atom external to the fused ring is bonded to an aromatic carbon in the bicyclic system.
+- The fused bicyclic system contains a pyrimidine-like motif (n-c-n) and a fused benzene-like ring with a hydroxyl or carbonyl substituent.
+- The hydrogen counts on carbons indicate aromatic carbons with defined substitution patterns.
+
+Summary:
+This SMARTS encodes a bicyclic heteroaromatic scaffold composed of two fused rings containing nitrogen heteroatoms, with an oxygen substituent on one of the carbons, and an exocyclic nitrogen atom bonded to the ring system. The ring system is aromatic, with carbons having defined hydrogen counts indicating substitution pattern and aromaticity."
+6,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissection into fundamental chemical components and topological features:
+
+1. Atom and Bond Types:
+   - [#7]: A nitrogen atom connected by a single bond to the rest of the structure.
+   - c: Aromatic carbon atoms.
+   - n: Aromatic nitrogen atoms.
+   - [c;h1]: Aromatic carbon with exactly one attached hydrogen.
+   - [c;h0]: Aromatic carbon with zero attached hydrogens.
+   - [-[#8]]: Substituent of an oxygen atom bonded to an aromatic carbon.
+
+2. Core Rings and Topology:
+   - The notation ""c1...c12"" indicates fused bicyclic aromatic ring systems.
+   - The pattern involves two fused rings sharing atoms, labeled as ring 1 and ring 2.
+   - The ring system includes:
+     - Nitrogen atoms embedded in the aromatic ring system (positions with 'n').
+     - Carbons with differing hydrogen counts indicating substitution patterns.
+   - The fused bicyclic system is a heterocycle containing at least two nitrogens.
+
+3. Key Functional Groups:
+   - A nitrogen atom (exocyclic) connected to the bicyclic heteroaromatic system.
+   - An oxygen substituent (likely a hydroxyl or carbonyl oxygen) attached to one of the aromatic carbons in the fused ring.
+   - The presence of aromatic nitrogens and carbons with defined hydrogen counts suggests a purine-like or pyrimidine-like bicyclic heteroaromatic scaffold.
+
+Summary:
+- The structure consists of a bicyclic fused heteroaromatic system containing two rings.
+- The fused rings have aromatic carbons and nitrogens, with specific hydrogenation states.
+- There is an exocyclic nitrogen substituent bonded to the bicyclic system.
+- One aromatic carbon in the fused ring system is substituted with an oxygen atom.
+- The overall motif resembles a heterocyclic bicyclic core with nitrogen and oxygen functionalization, typical of purine or related heterocyclic scaffolds."
+7,"The given SMARTS pattern:  
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Structural decoding:
+
+1. Atom and Bond Types:  
+- Starts with a nitrogen atom ([#7]) connected to an aromatic carbon (c1).  
+- Aromatic ring numbering indicates fused bicyclic system (rings 1 and 2 fused).  
+- Presence of heteroatoms: nitrogen (n) and oxygen substituent (-[#8]) attached to one of the aromatic carbons.  
+
+2. Ring System:  
+- Two fused aromatic rings (bicyclic system).  
+- The first ring includes atoms: c1, n, c (with 1 hydrogen), n, c2.  
+- The second ring includes: c2, c (with 1 hydrogen), c (with zero hydrogens), c (with 1 hydrogen), closing back to c1.  
+- This pattern is consistent with a bicyclic heteroaromatic scaffold, likely a purine-like or fused pyrimidine-imidazole system.  
+
+3. Functional Groups and Substituents:  
+- An exocyclic oxygen substituent (-O) attached to one aromatic carbon in the second ring.  
+- The initial nitrogen atom ([#7]) is connected to the bicyclic system, implying an amino or imino linkage.  
+- Several carbons specified with hydrogen counts: some with one hydrogen ([c;h1]) and one with zero hydrogens ([c;h0]), indicating substitution or double bonds within the aromatic system.  
+
+4. Hydrogen Count Specificity:  
+- The pattern specifies aromatic carbons with exact hydrogen counts, controlling substitution pattern and saturation.  
+
+Summary:  
+The reference structure consists of a bicyclic fused heteroaromatic system containing nitrogen atoms embedded in the ring system, with an exocyclic oxygen substituent on one aromatic carbon. The scaffold features a nitrogen atom connected externally to the bicyclic core, and the aromatic carbons have defined hydrogenation states, indicating a specific substitution and electronic pattern within the fused heterocycle."
+8,"The target SMARTS pattern ""[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12"" can be dissected as follows:
+
+- Atom and Bond Connectivity:
+  - Begins with a nitrogen atom (atomic number 7, [#7]) bonded to an aromatic carbon atom that is part of a fused bicyclic system.
+  
+- Core Ring System:
+  - The core is a fused bicyclic heteroaromatic system comprising two rings sharing atoms:
+    - Ring 1: A six-membered aromatic ring containing nitrogen atoms at positions 1 and 3 (counting from ""c1n[c;h1]nc2"").
+    - Ring 2: Another six-membered aromatic ring fused to the first, completing the bicyclic system with the closure indicated by ""c12"".
+  
+- Nitrogen Atoms:
+  - There are multiple nitrogen heteroatoms within the bicyclic system:
+    - One nitrogen directly bonded to the external nitrogen ([#7]-c1n...).
+    - Additional nitrogens within the ring system at defined positions, including one with one implicit hydrogen ([c;h1]) and another without explicit hydrogen count.
+  
+- Hydrogen Count:
+  - Several carbons and nitrogens are specified with hydrogen counts:
+    - [c;h1]: Aromatic carbons or nitrogens bearing one hydrogen.
+    - [c;h0]: Aromatic carbon with no hydrogen (fully substituted).
+  
+- Substituents:
+  - A hydroxyl substituent (-[#8]) attached to one of the aromatic carbons in the bicyclic system, indicating an oxygen atom bonded to that carbon.
+  
+- Summary of Key Functional Groups and Structural Features:
+  - External nitrogen atom bonded to a bicyclic heteroaromatic system.
+  - The bicyclic system contains multiple nitrogen atoms, indicating a fused diazine or triazine-like heterocycle.
+  - Presence of an aromatic hydroxyl substituent on the fused ring.
+  - Aromatic carbons with varying degrees of substitution/hydrogenation.
+  
+Overall, this SMARTS describes a bicyclic fused nitrogen-containing heteroaromatic scaffold with a hydroxyl substituent and an external amine nitrogen attachment."
+9,"The given constraint is a SMARTS pattern specifying a particular substructure with the following features:
+
+1. Atom and Bond Connectivity:
+   - Starts with a nitrogen atom (#7) connected by a single bond to a bicyclic heteroaromatic system.
+   - The bicyclic system consists of fused rings labeled as c1 and c2, indicating aromatic carbons forming two fused rings.
+
+2. Heteroatoms and Substituents within the Bicyclic System:
+   - The first ring contains:
+     - A nitrogen atom (n) at position 1 of the first ring.
+     - A carbon atom with one implicit hydrogen ([c;h1]) adjacent to the nitrogen.
+     - Another nitrogen atom (n) connected to a carbon with one hydrogen ([c;h1]).
+   - The second ring fused to the first contains:
+     - A carbon atom with a hydroxyl or oxygen substituent (-[#8]) attached.
+     - Carbons with zero and one implicit hydrogens ([c;h0], [c;h1]) completing the ring system.
+
+3. Functional Groups and Key Features:
+   - The presence of a nitrogen atom linked externally to the bicyclic system.
+   - A bicyclic fused aromatic heterocycle containing three nitrogen atoms overall.
+   - An oxygen substituent attached to one of the carbons in the bicyclic system.
+   - The pattern specifies explicit hydrogen counts on carbons, indicating precise substitution and saturation states.
+
+4. Topological Summary:
+   - A bicyclic fused heteroaromatic scaffold with three nitrogen atoms.
+   - One oxygen substituent attached to the ring system.
+   - External nitrogen atom connected to the bicyclic core.
+
+In summary, the reference structure consists of a bicyclic fused aromatic heterocycle containing three nitrogen atoms, with an oxygen substituent on one ring carbon, and an external nitrogen atom bonded to the bicyclic system. The carbons in the rings have defined hydrogen counts indicating specific substitution patterns."
+10,"The given constraint is a SMARTS pattern defining a specific molecular substructure:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Structural decoding:
+
+1. Atoms and Linkages:
+   - [#7]: A nitrogen atom connected to the rest of the structure via a single bond.
+   - The nitrogen is connected to a fused bicyclic heteroaromatic system described by the ring closure labels ""1"" and ""2"".
+
+2. Core Rings:
+   - The pattern contains two fused rings sharing atoms, indicated by ring labels ""1"" and ""2"".
+   - The first ring is a six-membered ring with atoms: c1 - n - c - n - c2 - c - c - c12 (the numbering indicates fusion).
+   - The second ring is fused to the first; the fusion involves atoms shared between the rings.
+
+3. Heteroatoms:
+   - Nitrogen atoms are present at positions:
+     - The initial [#7] nitrogen connected externally.
+     - Ring nitrogen atoms at positions labeled n and nc.
+   - An oxygen substituent is present as -[#8] attached to one of the aromatic carbons in the fused ring system.
+
+4. Hydrogen count annotations:
+   - [c;h1]: Aromatic carbon with one hydrogen.
+   - [c;h0]: Aromatic carbon with no hydrogens (fully substituted).
+   - This indicates specific substitution patterns on the aromatic carbons.
+
+5. Functional groups:
+   - The nitrogen connected externally suggests an amine or heterocyclic nitrogen substituent.
+   - The fused bicyclic system is a nitrogen-containing heteroaromatic scaffold.
+   - The oxygen substituent (-[#8]) on one aromatic carbon likely represents a hydroxyl (-OH) or carbonyl oxygen substituent.
+
+Summary:
+- The substructure consists of a nitrogen atom bonded to a fused bicyclic heteroaromatic system.
+- The bicyclic system contains at least two ring nitrogens and aromatic carbons with defined hydrogen substitution patterns.
+- There is an oxygen substituent attached to one of the aromatic carbons within the fused ring system.
+- The overall structure is a nitrogen-linked fused bicyclic heteroaromatic scaffold with an oxygen-containing substituent."
+11,"The reference structure defined by the SMARTS pattern ""[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12"" can be dissected as follows:
+
+1. Atom and Bond Composition:
+   - Starts with a nitrogen atom ([#7]) connected by a single bond to the rest of the structure.
+   - The main scaffold is a fused bicyclic system indicated by the numbering ""c1...c12"".
+
+2. Core Rings:
+   - Two fused heterocyclic aromatic rings are present.
+   - The first ring (ring 1) includes:
+     - A nitrogen atom in position 1 (n).
+     - A carbon atom with one hydrogen (c;h1).
+     - Another nitrogen atom (n).
+   - The second ring (ring 2) includes:
+     - A carbon atom with one hydrogen (c;h1).
+     - A carbon atom substituted with an oxygen atom (c(-[#8])).
+     - A carbon atom with zero hydrogens (c;h0).
+     - A carbon atom with one hydrogen (c;h1).
+   - The two rings share atoms, forming a bicyclic fused system.
+
+3. Functional Groups and Substituents:
+   - An oxygen substituent is attached directly to one carbon in the second ring (c(-[#8])).
+   - The nitrogen at the start is bonded externally to the fused ring system.
+
+4. Hydrogen Count Specifications:
+   - Several carbons are specified with explicit hydrogen counts: some with one hydrogen (c;h1), one with zero hydrogens (c;h0), indicating unsaturation/aromaticity.
+
+5. Aromaticity and Hybridization:
+   - All atoms in the rings are aromatic carbons or nitrogens.
+   - The presence of nitrogen atoms in the ring indicates heteroaromatic character.
+
+Summary:
+- The structure is a bicyclic fused heteroaromatic system containing two nitrogen atoms in the ring system.
+- One nitrogen atom external to the fused bicyclic system is bonded to the ring.
+- One carbon in the second ring is substituted with an oxygen atom (likely a hydroxyl or carbonyl oxygen, depending on connectivity).
+- The rings include carbons with varying hydrogen counts, consistent with aromatic heterocycles.
+- Overall, this is a bicyclic nitrogen-containing heteroaromatic scaffold with an oxygen substituent on the ring and an exocyclic nitrogen attachment."
+12,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissecting this structure into fundamental chemical components:
+
+1. **Atoms and Connectivity:**
+   - Starts with a nitrogen atom ([#7]) connected to an aromatic carbon in a fused bicyclic system.
+   - The bicyclic system is defined by two fused rings, indicated by ring closures ""1"" and ""2"".
+
+2. **Ring System:**
+   - The core consists of a fused bicyclic heteroaromatic system:
+     - Ring 1: 6-membered ring containing nitrogen atoms.
+     - Ring 2: 5- or 6-membered fused ring with aromatic carbons.
+   - The fused system includes:
+     - One nitrogen atom in the ring (n).
+     - Two additional nitrogen atoms in the ring system (positions indicated by 'n' and 'c' with hydrogen count 1).
+     - Aromatic carbons with specific hydrogen counts (c;h1 and c;h0).
+
+3. **Functional Groups:**
+   - The fused bicyclic ring has a hydroxyl or oxygen substituent attached to an aromatic carbon (-[#8]).
+   - The initial nitrogen ([#7]) is bonded externally to the fused bicyclic system.
+
+4. **Hydrogen Count and Aromaticity:**
+   - Several carbons are specified with hydrogen counts:
+     - [c;h1]: aromatic carbon with one attached hydrogen.
+     - [c;h0]: aromatic carbon with no attached hydrogens, likely substituted.
+   - The presence of nitrogen atoms within the ring system with one hydrogen each (possibly secondary amines or pyrrole-like nitrogens).
+
+5. **Summary of Key Features:**
+   - An external nitrogen atom bonded to a fused bicyclic heteroaromatic system.
+   - The bicyclic system contains at least three nitrogen atoms within the rings.
+   - One aromatic carbon in the ring system is substituted with an oxygen atom (likely a hydroxyl or carbonyl oxygen).
+   - The ring system has a mixture of carbons with one or zero hydrogens, indicating substitution pattern and aromaticity.
+   - The fused bicyclic system likely represents a purine-like or related heterocyclic scaffold with oxygen substitution.
+
+In essence, the reference structure is a nitrogen-substituted fused bicyclic nitrogen-rich heteroaromatic scaffold with an oxygen substituent on one aromatic carbon, featuring specific hydrogenation patterns on ring carbons."
+13,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissecting this structure into its fundamental chemical components:
+
+1. Atoms and Linkages:
+   - Starts with a nitrogen atom [#7] connected to an aromatic carbon (c1).
+   - The fragment contains a fused bicyclic aromatic heterocycle with two rings labeled as ""1"" and ""2"".
+
+2. Core Rings:
+   - Ring 1 and Ring 2 are fused; the numbering indicates a bicyclic system.
+   - Ring 1 includes: c1, n, c (with one hydrogen), n, c2 (start of ring 2).
+   - Ring 2 includes: c (with one hydrogen), c (with an oxygen substituent), c (no hydrogen), c (with one hydrogen), closing back to ring 1.
+
+3. Heteroatoms:
+   - Nitrogen atoms: one terminal nitrogen connected externally ([#7]-), two nitrogens within the bicyclic system (n, nc).
+   - Oxygen atom: a substituent attached to one of the carbons in ring 2 (-[#8]).
+
+4. Hydrogen count specifics:
+   - Several carbons specified with hydrogen counts: [c;h1] means aromatic carbon with one hydrogen; [c;h0] means aromatic carbon with no hydrogens (fully substituted).
+
+5. Functional groups:
+   - The bicyclic system is a fused heteroaromatic ring with nitrogen heteroatoms.
+   - There is a hydroxyl or oxygen substituent attached to one carbon in the bicyclic ring (likely a phenolic or enolic oxygen substituent).
+
+6. Overall:
+   - The pattern describes a bicyclic heteroaromatic scaffold containing nitrogen atoms, fused rings, with an oxygen substituent on one of the carbons.
+   - The external nitrogen atom connected to the bicyclic system is likely an amine or similar nitrogen functionality.
+   - The bicyclic system is partially substituted, with one carbon fully substituted (no hydrogen) and others bearing single hydrogens.
+
+Summary:
+- External nitrogen atom linked to fused bicyclic heteroaromatic ring system.
+- Bicyclic system consists of two fused aromatic rings with nitrogen heteroatoms.
+- One carbon in the bicyclic system bears an oxygen substituent.
+- Specific hydrogenation pattern indicating aromatic carbons with defined substitution.
+- The overall motif is a nitrogen-linked fused heteroaromatic bicyclic scaffold with an oxygen substituent."
+14,"The given SMARTS pattern:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+can be dissected as follows:
+
+1. **Overall Scaffold:**
+   - A bicyclic fused heteroaromatic system composed of two fused rings labeled as ring ""1"" and ring ""2"".
+   - The fusion involves atoms numbered in the SMARTS as ""1"" and ""2"" to indicate ring closure.
+
+2. **Atoms and Connectivity:**
+   - The pattern starts with a nitrogen atom ([#7]) connected to a carbon atom that is part of ring ""1"".
+   - Ring ""1"" contains:
+     - A nitrogen atom (n) at position 1 (aromatic nitrogen).
+     - A carbon atom with one implicit hydrogen ([c;h1]).
+     - Another nitrogen atom (n).
+   - Ring ""2"" contains:
+     - A carbon atom with one implicit hydrogen ([c;h1]).
+     - A carbon atom substituted with an oxygen atom (-[#8]) attached as a substituent.
+     - A carbon atom with zero implicit hydrogens ([c;h0]), indicating substitution or double bonding.
+     - Another carbon atom with one implicit hydrogen ([c;h1]).
+
+3. **Key Functional Groups:**
+   - An exocyclic oxygen substituent attached to a carbon in the fused bicyclic system.
+   - Multiple nitrogen atoms incorporated into the bicyclic heteroaromatic ring system.
+   - The initial nitrogen atom connected externally to the bicyclic system.
+
+4. **Topological Features:**
+   - The bicyclic system is a fused heteroaromatic ring system containing at least three nitrogen atoms.
+   - The pattern specifies hydrogen counts on carbons, indicating aromatic carbons with specific substitution patterns (hydrogenated or substituted).
+   - The oxygen substituent is attached directly to a ring carbon, likely as a hydroxyl or carbonyl substituent due to single bond indicated by ""-[#8]"".
+
+5. **Summary:**
+   - The structure is a bicyclic fused heterocycle with nitrogen atoms integrated into the ring system.
+   - It contains an exocyclic oxygen substituent on one of the carbons in the second ring.
+   - The bicyclic system is aromatic and contains carbons with defined hydrogen counts, including one fully substituted carbon ([c;h0]).
+   - The bicyclic system is connected via an external nitrogen atom.
+
+This constraint defines a bicyclic nitrogen-rich heteroaromatic scaffold with a pendant oxygen substituent and a specific pattern of hydrogenation on ring carbons."
+15,"The given SMARTS pattern: [#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Structural decoding:
+
+1. Atoms and connectivity:
+   - [#7]: A nitrogen atom (generic nitrogen, any hybridization or environment).
+   - This nitrogen is connected to a fused bicyclic aromatic heterocycle described by the remainder of the pattern.
+
+2. Bicyclic fused system:
+   - The bicyclic system consists of two fused rings, labeled with ring closures ""1"" and ""2"":
+     - Ring ""1"" involves atoms: c1 (aromatic carbon), n (aromatic nitrogen), [c;h1], n, c2 (aromatic carbon starting ring 2).
+     - Ring ""2"" involves atoms: c2 (aromatic carbon), [c;h1], c(-[#8]) (aromatic carbon substituted with an oxygen), [c;h0], [c;h1], c1 (closing ring 1).
+
+3. Atom types and hydrogen counts:
+   - [c;h1]: aromatic carbon with exactly one hydrogen.
+   - [c;h0]: aromatic carbon with no hydrogens (substituted).
+   - [n;c;h1]: aromatic nitrogen with one hydrogen.
+   - [n]: aromatic nitrogen (hydrogen count unspecified).
+   - The oxygen substituent is directly attached to an aromatic carbon within the fused ring system.
+
+4. Functional groups and features:
+   - The fused bicyclic system is a nitrogen-containing heterocycle with at least two nitrogen atoms in the ring system.
+   - The oxygen substituent (-[#8]) is likely a hydroxyl group or a carbonyl oxygen attached at the indicated carbon.
+   - The nitrogen atom external to the bicyclic system ([#7]-) is connected to the fused bicyclic ring system through an aromatic carbon.
+
+5. Overall, this pattern describes:
+   - An external nitrogen atom connected to a bicyclic fused aromatic heterocycle.
+   - The bicyclic heterocycle contains two nitrogens and multiple aromatic carbons with defined hydrogenation states.
+   - One aromatic carbon in the bicyclic system is substituted with an oxygen atom.
+
+Summary:
+- External nitrogen atom connected to a fused bicyclic aromatic heterocycle.
+- The bicyclic system contains:
+  - Two fused aromatic rings.
+  - Two nitrogen atoms within the ring system.
+  - One aromatic carbon substituted with oxygen.
+  - Aromatic carbons with specified hydrogen counts (0 or 1).
+- The oxygen substituent is directly attached to the bicyclic ring system carbon."
+16,"The given constraint is a SMARTS pattern describing a specific molecular substructure. Breaking it down into fundamental chemical components and topology:
+
+- Atom Types and Connectivity:
+  - A nitrogen atom (#7) connected to:
+  - A fused bicyclic system composed of two heterocyclic rings:
+    - Ring 1: a five-membered ring with atoms:
+      - n (nitrogen, aromatic, in ring)
+      - [c;h1] (carbon, aromatic, with 1 implicit hydrogen)
+      - n (nitrogen, aromatic, in ring)
+    - Ring 2: a six-membered ring fused to the five-membered ring, with atoms:
+      - [c;h1] (carbon, aromatic, 1 implicit hydrogen)
+      - c(-[#8]) (carbon, aromatic, substituted with an oxygen atom)
+      - [c;h0] (carbon, aromatic, no implicit hydrogens)
+      - [c;h1] (carbon, aromatic, 1 implicit hydrogen)
+  - The fusion is indicated by the shared atoms c1 and c2, forming a bicyclic system.
+
+- Functional Groups:
+  - A nitrogen atom connected externally (outside the bicyclic system) to the fused bicyclic ring.
+  - An oxygen substituent (likely a hydroxyl or carbonyl oxygen) attached to one of the aromatic carbons in the six-membered ring.
+  
+- Ring System:
+  - A fused bicyclic heteroaromatic system containing:
+    - Three nitrogen atoms in total (two in the five-membered ring, one attached externally)
+    - Aromatic carbons with varying hydrogen counts (some with one hydrogen, one without hydrogens)
+    - The six-membered ring has an oxygen substituent on one carbon.
+
+Summary:
+- The substructure consists of a nitrogen atom linked to a fused bicyclic heteroaromatic system.
+- The bicyclic system includes a five-membered ring with two nitrogens and a six-membered aromatic ring.
+- The six-membered ring bears an oxygen substituent on one carbon.
+- The aromatic carbons have defined hydrogen counts (some with one hydrogen, one without).
+- The overall motif is a nitrogen-linked fused bicyclic heteroaromatic scaffold with a specific oxygen substitution pattern."
+17,"The constraint is a structural identity defined by the SMARTS pattern:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissecting this pattern into fundamental chemical components:
+
+1. **Atom Types and Connectivity:**
+   - Starts with a nitrogen atom ([#7]) connected to:
+   - A bicyclic fused heteroaromatic system described by two fused rings (rings 1 and 2).
+
+2. **Ring System:**
+   - The first ring (ring 1) is a six-membered ring containing:
+     - A nitrogen atom (n) at position 1 (likely pyrimidine-like).
+     - A carbon atom with one implicit hydrogen ([c;h1]).
+     - Another nitrogen atom (n).
+   - The second ring (ring 2) is fused to the first and contains:
+     - Several carbons with defined hydrogen counts:
+       - [c;h1]: carbon with one hydrogen.
+       - [c;h0]: carbon with no hydrogens (likely substituted or part of double bonds).
+       - The fused bicyclic system is aromatic, as indicated by lowercase letters.
+
+3. **Key Functional Groups:**
+   - An oxygen substituent attached to one of the carbons in the second ring: c(-[#8]) — a carbon bonded to an oxygen atom (likely a hydroxyl or ether oxygen).
+   - The initial nitrogen [#7] is connected externally to the bicyclic system, acting as an exocyclic nitrogen substituent.
+
+4. **Hydrogenation Pattern:**
+   - Specific carbons are annotated with hydrogen counts ([c;h1], [c;h0]), indicating precise saturation and substitution pattern in the bicyclic system.
+
+5. **Overall Structural Characteristics:**
+   - The pattern corresponds to a bicyclic heteroaromatic scaffold with two fused rings containing nitrogen atoms.
+   - Presence of an exocyclic nitrogen substituent connected to the bicyclic core.
+   - A hydroxyl or ether oxygen substituent on the fused ring system.
+   - Aromaticity is preserved in the fused ring system.
+   - The hydrogen count annotations suggest partial saturation or selective substitution on the ring carbons.
+
+In summary, the reference structure consists of:
+
+- An exocyclic nitrogen atom bonded to a bicyclic fused heteroaromatic system.
+- The fused system contains two nitrogen atoms within the rings.
+- One carbon in the fused ring system bears an oxygen substituent.
+- The bicyclic system is aromatic with defined hydrogenation states on ring carbons.
+- The overall topology is a fused bicyclic heteroaromatic scaffold with specific substitution pattern including an oxygen substituent and an external nitrogen anchor."
+18,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Dissection of the target structure:
+
+1. Atom and Bond Components:
+   - [#7]: A nitrogen atom (generic nitrogen, any hybridization or environment).
+   - ""-"": Single bond connecting the nitrogen to the next atom.
+   - c1...c12: Aromatic carbons forming fused ring systems, with ring closure labels 1 and 2 indicating fused bicyclic structure.
+   - n: Aromatic nitrogen atoms within rings.
+   - [c;h1]: Aromatic carbon atom bearing exactly one implicit hydrogen.
+   - [c;h0]: Aromatic carbon atom bearing zero implicit hydrogens (fully substituted).
+   - [c;h1] and [c;h0] specify hydrogen counts on aromatic carbons, important for substitution pattern.
+   - [-[#8]]: A substituent oxygen atom (likely a hydroxyl or carbonyl oxygen) attached to one aromatic carbon.
+
+2. Topological and Ring Features:
+   - The pattern contains a bicyclic fused heteroaromatic system.
+   - Ring 1 and ring 2 are fused, as indicated by ring closure digits '1' and '2'.
+   - The ring system includes two nitrogen atoms within the aromatic rings.
+   - The nitrogen [#7] outside the fused rings is bonded to the ring system, presumably at the carbon labeled c1.
+   - One aromatic carbon in the fused ring system is substituted with an oxygen atom (likely a hydroxyl or similar group).
+   - Hydrogenation pattern on carbons indicates partial substitution: some carbons have one hydrogen, others none.
+
+3. Core Ring System:
+   - The fused bicyclic heteroaromatic system with two ring nitrogens and an oxygen substituent.
+   - The ring system resembles a purine-like or pyrimidine-like scaffold, given the nitrogen and aromatic carbon pattern.
+   - The presence of the oxygen substituent on an aromatic carbon suggests a hydroxyl or keto group on the ring.
+
+4. Functional Groups:
+   - Aromatic nitrogen atoms within the ring.
+   - Aromatic carbons with defined hydrogenation states.
+   - Oxygen substituent on an aromatic carbon.
+   - External nitrogen atom attached to the ring system.
+
+Summary:
+
+The reference structure consists of a bicyclic fused heteroaromatic system containing two aromatic nitrogen atoms, one oxygen substituent on an aromatic carbon, and an external nitrogen atom singly bonded to the fused ring system. The aromatic carbons have defined hydrogen counts indicating substitution pattern. The overall scaffold resembles a purine-like bicyclic heteroaromatic core with a hydroxyl or keto group substituent."
+19,"The given SMARTS pattern is:
+
+[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Breaking down the structure:
+
+1. Atom and Bond Types:
+   - [#7]: Nitrogen atom (generic nitrogen).
+   - c: aromatic carbon.
+   - n: aromatic nitrogen.
+   - [c;h1]: aromatic carbon with exactly one hydrogen.
+   - [c;h0]: aromatic carbon with zero hydrogens.
+   - [c;h1]: aromatic carbon with one hydrogen.
+   - -[#8]: single bond to an oxygen atom.
+
+2. Topology and Ring System:
+   - The pattern denotes a bicyclic fused heteroaromatic system formed by two fused rings labeled ""1"" and ""2"".
+   - The ring numbering indicates a bicyclic fused system with shared atoms between rings 1 and 2.
+   - The first ring includes atoms labeled with ""1"", the second ring with ""2"", and some atoms belong to both rings (fused atoms).
+
+3. Detailed ring and substituent interpretation:
+   - The pattern starts with a nitrogen atom ([#7]) bonded to an aromatic carbon (c1).
+   - The first ring (ring 1) includes an aromatic nitrogen (n), an aromatic carbon with one hydrogen ([c;h1]), another nitrogen (n), and aromatic carbons.
+   - The second ring (ring 2) is fused to ring 1, containing aromatic carbons with specified hydrogen counts.
+   - There is a substituent oxygen atom (-[#8]) attached to one aromatic carbon in ring 2 (c(-[#8])).
+
+4. Functional groups:
+   - Aromatic nitrogens within the bicyclic system.
+   - Aromatic carbons with defined hydrogen counts.
+   - An oxygen substituent attached to one aromatic carbon (likely a hydroxyl or ether oxygen, depending on the context).
+   - A nitrogen atom attached externally to the bicyclic system.
+
+5. Overall, the structure corresponds to a bicyclic fused heteroaromatic system containing:
+   - Two fused aromatic rings.
+   - Multiple nitrogen atoms incorporated into the ring system.
+   - One oxygen substituent on the ring.
+   - One external nitrogen substituent linked to the ring system.
+
+This pattern is consistent with a bicyclic heteroaromatic scaffold such as a purine-type or related fused heterocycle with an oxygen substituent and an external nitrogen substituent."
+20,"The given SMARTS pattern: [#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12
+
+Structural dissection:
+
+1. Atom Types and Connectivity:
+   - [#7]: A nitrogen atom (generic nitrogen).
+   - This nitrogen is connected to an aromatic carbon ring system starting with ""c1"".
+   
+2. Core Ring System:
+   - The pattern describes a bicyclic fused heteroaromatic system with two fused rings labeled as ""1"" and ""2"".
+   - Ring 1: c1n[c;h1]nc2...
+     - The first ring contains:
+       - An aromatic carbon (c1)
+       - A nitrogen atom (n)
+       - A carbon with exactly one hydrogen ([c;h1])
+       - Another nitrogen (n)
+   - Ring 2: ...c2[c;h1]c(-[#8])[c;h0][c;h1]c12
+     - The second ring includes:
+       - Aromatic carbons with specified hydrogen counts:
+         - One carbon with one hydrogen ([c;h1])
+         - One carbon substituted with an oxygen atom (-[#8])
+         - One carbon with zero hydrogens ([c;h0])
+         - One carbon with one hydrogen ([c;h1])
+     - The numbering ""c12"" closes both rings, indicating fusion.
+   
+3. Functional Groups and Substituents:
+   - The fused bicyclic heteroaromatic system contains:
+     - Nitrogen atoms embedded within the rings (heteroatoms).
+     - A substituent oxygen atom attached directly to one of the carbons in the second ring.
+   
+4. Hydrogen Count Specificity:
+   - Selective specification of hydrogens on carbons:
+     - Several carbons have exactly one hydrogen ([c;h1]).
+     - One carbon is explicitly without hydrogens ([c;h0]), indicating substitution or quaternary carbon in aromatic system.
+
+Summary:
+
+- The molecule contains a bicyclic fused heteroaromatic system comprised of two rings sharing atoms.
+- The first ring has nitrogen atoms and aromatic carbons with defined hydrogen counts.
+- The second ring also contains aromatic carbons with one oxygen substituent attached to a carbon.
+- The system is connected via a nitrogen atom to an external nitrogen ([#7]-), indicating a nitrogen-nitrogen linkage.
+- The pattern likely corresponds to a bicyclic heterocycle with nitrogen atoms in the ring system and an oxygen substituent on the fused ring, with precise hydrogenation pattern on the carbons."

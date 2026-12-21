@@ -1,0 +1,721 @@
+﻿generation,smiles,score,sub_score,explore/exploit
+1,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)NCC1CCC1,0.01,{'jnk3': 0.01},explore
+2,DUPLICATE,N/A,{},exploit
+2,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)NCC1CCC1C,0.02,{'jnk3': 0.02},middle
+3,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)Nc1ncc(N)cn1,0.06,{'jnk3': 0.06},explore
+4,INVALID,N/A,{},exploit
+4,INVALID,N/A,{},middle
+5,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)nc(N)c1NC(=O)Nc1ccc2ncnc(N)c2c1O,0.03,{'jnk3': 0.03},explore
+6,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)Nc1ccc2[nH]cnc2c1,0.07,{'jnk3': 0.07},exploit
+7,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)Nc1ccc2c(c1)N=C1N=CC=NC12OCCO,0.04,{'jnk3': 0.04},explore
+8,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1NC(=O)Nc1ccc2cnc(N)nc2c1,0.05,{'jnk3': 0.05},exploit
+9,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)nc2c1ncn2-c1ccc2[nH]cnc2c1,0.08,{'jnk3': 0.08},explore
+10,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)nc2c1ncn2CCOc1nc2ccccc2[nH]1,0.04,{'jnk3': 0.04},exploit
+11,INVALID,N/A,{},explore
+11,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cc(N)c1Cc1ncnc2ccnc(N)c12,0.05,{'jnk3': 0.05},middle
+12,CCOc1cc(O)c2c(O)cc(=O)oc2c1NC(=O)Nc1nc(N)cnc1Cc1c[nH]c2ccccc12,0.03,{'jnk3': 0.03},exploit
+13,INVALID,N/A,{},explore
+13,INVALID,N/A,{},middle
+14,INVALID,N/A,{},exploit
+14,CCOc1cc(O)c2c(=O)oc(NC(=O)Nc3nc(N)nc4c3ncn4-c3ccccc3)c(O)c2c1,0.04,{'jnk3': 0.04},middle
+15,CCOc1cc(O)c2c(=O)oc(NC(=O)Nc3nc(N)cc(N)c3-c3ccccc3)c(O)c2c1,0.02,{'jnk3': 0.02},explore
+16,CCOc1cc(O)c2c(=O)oc(NC(=O)Nc3cc(N)cc(N)n3)c(O)c2c1,0.04,{'jnk3': 0.04},exploit
+17,INVALID,N/A,{},explore
+17,INVALID,N/A,{},middle
+18,CCOc1cc(O)c2c(=O)oc(NC(=O)Nc3nccc(N)n3)c(O)c2c1,0.07,{'jnk3': 0.07},exploit
+19,CCOc1cc(O)ccc1C(=O)Nc1nccc(N)n1,0.02,{'jnk3': 0.02},explore
+20,INVALID,N/A,{},exploit
+20,INVALID,N/A,{},middle
+21,CCOc1cc(O)ccc1C(=O)Nc1ncc(N)cn1,0.04,{'jnk3': 0.04},explore
+22,DUPLICATE,N/A,{},exploit
+22,CCOc1cc(OC)ccc1C(=O)Nc1nccc(N)n1,0.02,{'jnk3': 0.02},middle
+23,CCOc1cc(OC)ccc1C(=O)Nc1nc(N)cnc1N,0.03,{'jnk3': 0.03},explore
+24,INVALID,N/A,{},exploit
+24,INVALID,N/A,{},middle
+25,CCOCc1nc2ccccc2n1C(=O)Nc1nc(N)cnc1N,0.03,{'jnk3': 0.03},explore
+26,CCOCc1cnc(N)nc1C(=O)Nc1cc(OC)ccc1N,0.01,{'jnk3': 0.01},exploit
+27,INVALID,N/A,{},explore
+27,INVALID,N/A,{},middle
+28,INVALID,N/A,{},exploit
+28,COCc1nc(N)nc(C(=O)Nc2ccc3ccn(N)c3c2)n1,0.0,{'jnk3': 0.0},middle
+29,CCOCc1cnc(Nc2ncc(N)cn2)nc1C(=O)Nc1cc(OC)ccc1N,0.13,{'jnk3': 0.13},explore
+30,CCOCc1cnc(Nc2cnc(N)cn2)nc1C(=O)Nc1cc(N)ccc1OC,0.19,{'jnk3': 0.19},exploit
+31,COc1cc(N)ccc1Nc1nc2ccccc2n1NCc1cc(N)ncn1,0.07,{'jnk3': 0.07},explore
+32,COc1cc(N)ccc1NCc1nc(N)cnc1Nc1cc(N)ncn1,0.18,{'jnk3': 0.18},exploit
+33,Nc1ccc(Nn2c(OCCNc3ncc(N)nc3N)nc3ccccc32)cc1,0.04,{'jnk3': 0.04},explore
+34,INVALID,N/A,{},exploit
+34,COc1ccc(N)c(NN2C=NC(N)=NC2NCCOCc2ncnc(N)n2)c1,0.0,{'jnk3': 0.0},middle
+35,INVALID,N/A,{},explore
+35,Nc1ccc(Nc2cc(OCCO)cc(N)n2)cc1,0.16,{'jnk3': 0.16},middle
+36,INVALID,N/A,{},exploit
+36,COc1c(N)ccc(Nc2c(N)cc(N)nc2N)c1OCCO,0.11,{'jnk3': 0.11},middle
+37,COc1cc(N)ccc1NCc1c(N)cc(N)nc1N,0.01,{'jnk3': 0.01},explore
+38,COc1cc(N)ccc1NCc1nc(N)cnc1Nc1cncc(N)c1,0.11,{'jnk3': 0.11},exploit
+39,INVALID,N/A,{},explore
+39,INVALID,N/A,{},middle
+40,INVALID,N/A,{},exploit
+40,INVALID,N/A,{},middle
+41,COc1ccc(N)cc1NCc1nc(N)cnc1Nc1cnc2[nH]cnc2c1,0.13,{'jnk3': 0.13},explore
+42,COc1ccc(N)cc1NCCOc1nc(N)cnc1Nc1cnc2[nH]cnc2c1,0.13,{'jnk3': 0.13},exploit
+43,COc1cc(N)ccc1NCCOCC1c2cnc(N)nc2NN1Nc1cnc2[nH]cnc2c1,0.08,{'jnk3': 0.08},explore
+44,INVALID,N/A,{},exploit
+44,COc1cc(N)ccc1NCCOCC1Nc2cc(N)ccc2Nc2nc(N)ncc21,0.03,{'jnk3': 0.03},middle
+45,COc1cc(N)ccc1NCCOCC1Nc2c(N)cccc2N=C1Nc1ccnc(N)n1,0.16,{'jnk3': 0.16},explore
+46,COc1cc(N)ccc1NCCOCCNc1nc(N)cnc1N,0.03,{'jnk3': 0.03},exploit
+47,INVALID,N/A,{},explore
+47,INVALID,N/A,{},middle
+48,COc1cc(N)ccc1NCCNc1nc(N)cnc1N,0.03,{'jnk3': 0.03},exploit
+49,COc1cc(N)ccc1CNc1nc2ccccc2n1N,0.0,{'jnk3': 0.0},explore
+50,COc1cc(N)ccc1NCCOc1nc(N)cnc1N,0.02,{'jnk3': 0.02},exploit
+51,INVALID,N/A,{},explore
+51,INVALID,N/A,{},middle
+52,COc1cc(N)ccc1NCCNC(=O)c1nc(N)cnc1N,0.03,{'jnk3': 0.03},exploit
+53,INVALID,N/A,{},explore
+53,INVALID,N/A,{},middle
+54,COc1cc(N)ccc1NCCOCC(=O)c1nc(N)cnc1N,0.01,{'jnk3': 0.01},exploit
+55,NCCOc1ccncc1NCCOCC(=O)c1nc(N)cnc1N,0.04,{'jnk3': 0.04},explore
+56,INVALID,N/A,{},exploit
+56,INVALID,N/A,{},middle
+57,COc1cc(OCCN)cc(NCCOCC(=O)c2nc(N)cnc2N)n1,0.05,{'jnk3': 0.05},explore
+58,COc1cc(N)ccc1NCCc1nc(N)cnc1Nc1ncc2ccccc2n1,0.27,{'jnk3': 0.27},exploit
+59,COc1cc(N)ccc1CNc1nc(N)cnc1Nc1c(O)nc2ccccn12,0.1,{'jnk3': 0.1},explore
+60,COc1cc(N)ccc1NCCC1=Nc2ncc(N)nc2N=C2C(O)=Nc3ccccc3N12,0.05,{'jnk3': 0.05},exploit
+61,INVALID,N/A,{},explore
+61,INVALID,N/A,{},middle
+62,COc1cc(N)ccc1NCCc1cncc(N)n1,0.01,{'jnk3': 0.01},exploit
+63,COc1cc(N)ccc1CNc1cncc(N)c1,0.01,{'jnk3': 0.01},explore
+64,COc1cc(N)ccc1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.3,{'jnk3': 0.3},exploit
+65,INVALID,N/A,{},explore
+65,NCCc1cc(O)ccc1Nn1cnc2c(N)nc(N)nc21,0.01,{'jnk3': 0.01},middle
+66,INVALID,N/A,{},exploit
+66,INVALID,N/A,{},middle
+67,COc1cc(Nn2cnc3c(N)nc(N)nc32)c(CCN)cc1O,0.02,{'jnk3': 0.02},explore
+68,COc1cc(O)c(N)cc1CNc1nc(N)cc(-c2ccc3ccccc3c2)n1,0.13,{'jnk3': 0.13},exploit
+69,INVALID,N/A,{},explore
+69,INVALID,N/A,{},middle
+70,INVALID,N/A,{},exploit
+70,COc1ccc(N)cc1CN1C=Nc2c(N)ncnc2N1c1ccc2ccccc2c1,0.08,{'jnk3': 0.08},middle
+71,COc1ccc(N)cc1CNc1nc(N)cnc1Nc1ccc2ccccc2c1,0.11,{'jnk3': 0.11},explore
+72,INVALID,N/A,{},exploit
+72,INVALID,N/A,{},middle
+73,INVALID,N/A,{},explore
+73,COc1ccc(N)cc1CNc1ncnc(N)c1Cc1ccc2ccccc2c1,0.06,{'jnk3': 0.06},middle
+74,INVALID,N/A,{},exploit
+74,INVALID,N/A,{},middle
+75,COc1ccc(CNc2ncnc(N)c2Cc2ccc3ccccc3c2)cc1,0.03,{'jnk3': 0.03},explore
+76,COc1ccc(CNc2cnc(N)cn2)cc1,0.03,{'jnk3': 0.03},exploit
+77,Nc1ccc2[nH]c(NCc3nccnc3N)nc2c1,0.02,{'jnk3': 0.02},explore
+78,COc1cncc(N)c1CNc1nc2cc(N)ccc2[nH]1,0.05,{'jnk3': 0.05},exploit
+79,COc1cnc(N)nc1CNc1nc2c(N)cccc2[nH]1,0.01,{'jnk3': 0.01},explore
+80,INVALID,N/A,{},exploit
+80,COc1ccc(N)cc1CNc1ncnc2nc(Nc3nc4ccccc4[nH]3)nc(N)c12,0.09,{'jnk3': 0.09},middle
+81,INVALID,N/A,{},explore
+81,COc1cc(O)ccc1CCn1cnc2c(NCCOCCO)ncnc21,0.02,{'jnk3': 0.02},middle
+82,COc1cc(N)ccc1CNc1nc(N)cnc1-n1cnc2ccccc21,0.05,{'jnk3': 0.05},exploit
+83,COc1cc(N)ccc1CNc1nc(N)cnc1-c1ncnc2[nH]c3ccccc3c12,0.12,{'jnk3': 0.12},explore
+84,DUPLICATE,N/A,{},exploit
+84,Nc1ccc(CNc2nc(N)cnc2Nc2ncc3ccccc3n2)c(F)c1,0.33,{'jnk3': 0.33},middle
+85,COc1ccc2c(Nc3ncc(N)nc3NCc3ccc(N)cc3F)nccc2c1,0.13,{'jnk3': 0.13},explore
+86,COc1ccc(CNc2nccc(N)n2)cc1Nc1ccc(N)cc1F,0.15,{'jnk3': 0.15},exploit
+87,INVALID,N/A,{},explore
+87,COc1ccc(NCc2ncnc3c2ncn3N)cc1N,0.01,{'jnk3': 0.01},middle
+88,INVALID,N/A,{},exploit
+88,INVALID,N/A,{},middle
+89,COc1ccc(Nc2ncnc(N)n2)cc1N,0.09,{'jnk3': 0.09},explore
+90,COc1ccc(N)cc1CNc1nc2ccccc2[nH]1,0.01,{'jnk3': 0.01},exploit
+91,INVALID,N/A,{},explore
+91,COc1ccc(CN)cc1Nc1nc(N)cnc1-c1c[nH]c2ccccc12,0.16,{'jnk3': 0.16},middle
+92,COc1ccc(CNc2cncc(N)n2)cc1Nc1c[nH]c2ccccc12,0.12,{'jnk3': 0.12},exploit
+93,INVALID,N/A,{},explore
+93,INVALID,N/A,{},middle
+94,COc1ccc(CNc2cnc(N)nc2)cc1Nc1c[nH]c2ccccc12,0.14,{'jnk3': 0.14},exploit
+95,COc1ccc(CNc2ncc(N)nc2Nc2c[nH]c3ccccc23)cc1N,0.09,{'jnk3': 0.09},explore
+96,COc1cc(N)cc(F)c1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.33,{'jnk3': 0.33},exploit
+97,INVALID,N/A,{},explore
+97,Nc1cnc(Nc2ncnc3c2ncn3-c2ccc(O)cc2)c(N)n1,0.07,{'jnk3': 0.07},middle
+98,Nc1cnc(Nc2ncnc3c2ncn3Cc2ccc(N)c(F)c2)c(N)n1,0.11,{'jnk3': 0.11},exploit
+99,INVALID,N/A,{},explore
+99,INVALID,N/A,{},middle
+100,INVALID,N/A,{},exploit
+100,COc1cc(N)ccc1Cn1c(N)nc2ncnc(Nc3ccc(N)cc3OC)c21,0.02,{'jnk3': 0.02},middle
+101,Nc1nc(N)c2ncn(CNc3c[nH]c4ccc(O)cc34)c2n1,0.02,{'jnk3': 0.02},explore
+102,INVALID,N/A,{},exploit
+102,INVALID,N/A,{},middle
+103,INVALID,N/A,{},explore
+103,INVALID,N/A,{},middle
+104,INVALID,N/A,{},exploit
+104,INVALID,N/A,{},middle
+105,Nc1nc(N)c2ncn(CNc3cnc4c(O)cccc4n3)c2n1,0.03,{'jnk3': 0.03},explore
+106,COc1cc(N)ccc1NCn1cnc2c(N)nc(N)nc21,0.0,{'jnk3': 0.0},exploit
+107,INVALID,N/A,{},explore
+107,INVALID,N/A,{},middle
+108,INVALID,N/A,{},exploit
+108,COc1cc(N)ccc1CNc1ncnc2c(N)c(F)cnc12,0.05,{'jnk3': 0.05},middle
+109,COc1cc(N)ccc1CNCc1nc2ccccc2n1N,0.0,{'jnk3': 0.0},explore
+110,DUPLICATE,N/A,{},exploit
+110,Nc1ccc(CNc2nc(N)cnc2Nc2ncc3ccccc3n2)c(O)c1,0.27,{'jnk3': 0.27},middle
+111,COc1nc2ccccn2c1Nc1ncc(N)nc1NCc1cc(N)ccc1O,0.1,{'jnk3': 0.1},explore
+112,INVALID,N/A,{},exploit
+112,INVALID,N/A,{},middle
+113,INVALID,N/A,{},explore
+113,COc1cc(O)ccc1CNc1ncnc(N)c1N,0.01,{'jnk3': 0.01},middle
+114,INVALID,N/A,{},exploit
+114,COc1cc(N)ccc1CNc1ncnc2c1ncn2Nc1ccc(N)c(F)c1,0.09,{'jnk3': 0.09},middle
+115,INVALID,N/A,{},explore
+115,INVALID,N/A,{},middle
+116,COc1cc(N)ccc1CNc1nc(N)cc(N)c1Nc1ccc(N)c(F)c1,0.17,{'jnk3': 0.17},exploit
+117,COc1ccc(N)cc1CNc1nc(N)cc(N)c1Nc1ccc(F)c(O)c1,0.13,{'jnk3': 0.13},explore
+118,INVALID,N/A,{},exploit
+118,COc1ccc(N)cc1CNC1=NC(N)=NC2=NC=NC21N,0.02,{'jnk3': 0.02},middle
+119,COc1ccc(CNc2ncnc(N)c2N)cc1NCCN,0.05,{'jnk3': 0.05},explore
+120,COc1cc(N)c(F)cc1CNc1ncc2ccccc2n1,0.22,{'jnk3': 0.22},exploit
+121,INVALID,N/A,{},explore
+121,COc1cc(N)ccc1CNc1ncnc2[nH]cnc12,0.02,{'jnk3': 0.02},middle
+122,DUPLICATE,N/A,{},exploit
+122,DUPLICATE,N/A,{},middle
+123,INVALID,N/A,{},explore
+123,INVALID,N/A,{},middle
+124,INVALID,N/A,{},exploit
+124,COc1ccc(N)cc1CNc1nc(N)cc(-c2ccc(F)cc2)n1,0.02,{'jnk3': 0.02},middle
+125,COc1ccc(CNc2nccc(N)n2)cc1-c1ccc(F)cc1,0.14,{'jnk3': 0.14},explore
+126,INVALID,N/A,{},exploit
+126,DUPLICATE,N/A,{},middle
+127,INVALID,N/A,{},explore
+127,COc1ccc(CNc2c(O)c(N)nc(N)c2-c2ccc(F)cc2)cc1,0.02,{'jnk3': 0.02},middle
+128,INVALID,N/A,{},exploit
+128,COc1ccc(N)cc1CNc1nc(N)nc2[nH]cnc12,0.03,{'jnk3': 0.03},middle
+129,INVALID,N/A,{},explore
+129,INVALID,N/A,{},middle
+130,INVALID,N/A,{},exploit
+130,INVALID,N/A,{},middle
+131,INVALID,N/A,{},explore
+131,COc1ccc(O)cc1CNc1ncnc2c1ncn2N,0.02,{'jnk3': 0.02},middle
+132,COc1cc(N)c(F)cc1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.32,{'jnk3': 0.32},exploit
+133,INVALID,N/A,{},explore
+133,INVALID,N/A,{},middle
+134,DUPLICATE,N/A,{},exploit
+134,CCOc1cc(N)ccc1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.3,{'jnk3': 0.3},middle
+135,CCOc1cc(N)ccc1CNc1nc(N)cnc1Nc1c(N)nc2ccccn12,0.11,{'jnk3': 0.11},explore
+136,CCOc1cc(N)c(F)cc1CNc1nc(N)cnc1Nc1cc2nc[nH]c2cn1,0.28,{'jnk3': 0.28},exploit
+137,INVALID,N/A,{},explore
+137,CCOc1cc(N)ccc1CNc1nc(N)nc2[nH]cnc12,0.01,{'jnk3': 0.01},middle
+138,INVALID,N/A,{},exploit
+138,INVALID,N/A,{},middle
+139,INVALID,N/A,{},explore
+139,INVALID,N/A,{},middle
+140,INVALID,N/A,{},exploit
+140,CCOc1cc(N)ccc1CNc1ncnc2c1ncn2N,0.01,{'jnk3': 0.01},middle
+141,CCOc1ccc(N)cc1CNc1nc(N)nc2c(N)ncn12,0.0,{'jnk3': 0.0},explore
+142,INVALID,N/A,{},exploit
+142,CCOc1cc(F)c(N)cc1CNc1ncnc2c1ncn2N,0.03,{'jnk3': 0.03},middle
+143,INVALID,N/A,{},explore
+143,INVALID,N/A,{},middle
+144,INVALID,N/A,{},exploit
+144,CCOc1cc(F)c(N)cc1CNc1ncnc2c(Nc3ccccc3)c(N)c(N)nc12,0.1,{'jnk3': 0.1},middle
+145,INVALID,N/A,{},explore
+145,CCOc1cc(F)c(N)cc1CNc1ncnc(N)c1Nc1ccc(OC)cc1,0.12,{'jnk3': 0.12},middle
+146,CCOc1cc(N)cc(F)c1CNc1nc(N)cnc1Nc1nccc2ccccc12,0.11,{'jnk3': 0.11},exploit
+147,INVALID,N/A,{},explore
+147,CCOc1ccc(N)cc1CNc1ncnc2nc(-c3ccccc3O)c(N)nc12,0.02,{'jnk3': 0.02},middle
+148,INVALID,N/A,{},exploit
+148,CCOc1ccc(F)c(N)c1CN1C2=C(O)C=CC=C(N)C2=Nc2c(N)ncnc21,0.02,{'jnk3': 0.02},middle
+149,CCOc1ccc(N)c(F)c1CNc1nc(N)cnc1CN1CN=CNc2ccccc21,0.04,{'jnk3': 0.04},explore
+150,CCOc1ccc(N)c(F)c1CNc1nc(N)cnc1CNc1ccc(F)cc1,0.07,{'jnk3': 0.07},exploit
+151,CCOc1ccc(N)c(F)c1CNc1nc(N)cnc1NCCNc1ccc(F)cc1,0.05,{'jnk3': 0.05},explore
+152,INVALID,N/A,{},exploit
+152,INVALID,N/A,{},middle
+153,INVALID,N/A,{},explore
+153,CCOc1ccc(N)c(F)c1CNc1nc(N)nc(N)c1NCCOCCNc1ccc(F)cc1,0.04,{'jnk3': 0.04},middle
+154,INVALID,N/A,{},exploit
+154,CCOc1ccc(N)c(F)c1CNc1ncnc2c3ccccc3n(CCOCCNc3ccc(F)cc3)c12,0.05,{'jnk3': 0.05},middle
+155,INVALID,N/A,{},explore
+155,CCOc1ccc(N)c(F)c1CNc1nc(N)nc2c1ncn2NCCOCCNc1ccc(F)cc1,0.06,{'jnk3': 0.06},middle
+156,CCOc1ccc(N)c(F)c1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.29,{'jnk3': 0.29},exploit
+157,Nc1ccc(NCC23C=CC(O)=CC2=Nc2nc(Nc4ncc(N)nc4N)ncc23)cc1,0.25,{'jnk3': 0.25},explore
+158,Nc1ccc(NCCNc2nccc(N)n2)c(F)c1,0.09,{'jnk3': 0.09},exploit
+159,Nc1ccc(NCCNc2nc(N)cc(N)n2)c(F)c1,0.03,{'jnk3': 0.03},explore
+160,INVALID,N/A,{},exploit
+160,COc1ncc2ncnc(NCCNCc3cc(F)ccc3N)c2n1,0.02,{'jnk3': 0.02},middle
+161,INVALID,N/A,{},explore
+161,INVALID,N/A,{},middle
+162,COc1cc(F)ccc1CNc1cncc(N)n1,0.06,{'jnk3': 0.06},exploit
+163,COc1cc(F)ccc1CNc1nccc(N)n1,0.1,{'jnk3': 0.1},explore
+164,COc1cc(N)c(F)cc1CNc1nc(N)cnc1N,0.04,{'jnk3': 0.04},exploit
+165,INVALID,N/A,{},explore
+165,COc1cc(N)cc(CNc2nc(N)nc3ccccc23)c1,0.01,{'jnk3': 0.01},middle
+166,COc1cc(N)c(F)cc1CNc1cncc(N)n1,0.07,{'jnk3': 0.07},exploit
+167,COc1cc(N)c(F)cc1CNc1c(N)ncnc1N,0.02,{'jnk3': 0.02},explore
+168,INVALID,N/A,{},exploit
+168,INVALID,N/A,{},middle
+169,INVALID,N/A,{},explore
+169,COc1cc(F)c(N)cc1Cn1cnc2nc(N)ncc21,0.04,{'jnk3': 0.04},middle
+170,INVALID,N/A,{},exploit
+170,INVALID,N/A,{},middle
+171,INVALID,N/A,{},explore
+171,INVALID,N/A,{},middle
+172,COc1cc(F)cc(N)c1CNc1nccc(N)n1,0.09,{'jnk3': 0.09},exploit
+173,COc1cc(F)cc(N)c1CNc1cc(N)cnc1N,0.03,{'jnk3': 0.03},explore
+174,INVALID,N/A,{},exploit
+174,INVALID,N/A,{},middle
+175,COc1cc(F)cc(N)c1CNc1nc(N)cnc1N,0.05,{'jnk3': 0.05},explore
+176,COc1cc(F)cc(N)c1CNc1nc(N)cnc1Nc1nc2ccccc2[nH]1,0.1,{'jnk3': 0.1},exploit
+177,INVALID,N/A,{},explore
+177,INVALID,N/A,{},middle
+178,COc1cc(N)ccc1CNc1nc(N)cc(Nc2nc3ccccc3[nH]2)n1,0.06,{'jnk3': 0.06},exploit
+179,DUPLICATE,N/A,{},explore
+179,CCOc1cc(N)ccc1CNc1nc(N)cc(Nc2nc3ccccc3[nH]2)n1,0.09,{'jnk3': 0.09},middle
+180,CCOc1cc(N)ccc1CNc1nc(N)cc(Nc2ccc(F)cc2)n1,0.13,{'jnk3': 0.13},exploit
+181,INVALID,N/A,{},explore
+181,INVALID,N/A,{},middle
+182,DUPLICATE,N/A,{},exploit
+182,Nc1ccc(CNc2nc(N)cc(Nc3ccc(F)cc3)n2)c(CCO)c1,0.11,{'jnk3': 0.11},middle
+183,INVALID,N/A,{},explore
+183,INVALID,N/A,{},middle
+184,INVALID,N/A,{},exploit
+184,Nc1cc(N)c(OCCOc2ccccc2F)c(NCc2ccc(N)c(CO)c2)n1,0.03,{'jnk3': 0.03},middle
+185,Nc1cc(CO)c(OCCOc2ccccc2F)c(N)n1,0.01,{'jnk3': 0.01},explore
+186,Nc1cnc(N)c(COc2ccc(F)cc2)c1,0.01,{'jnk3': 0.01},exploit
+187,COc1ccc(OCCOCc2cc(N)cnc2N)cc1,0.0,{'jnk3': 0.0},explore
+188,INVALID,N/A,{},exploit
+188,INVALID,N/A,{},middle
+189,COc1ccc(OCCNCc2cc(N)ncn2)cc1,0.01,{'jnk3': 0.01},explore
+190,COc1ccc(N)c(F)c1CNCCNc1nccc(N)n1,0.09,{'jnk3': 0.09},exploit
+191,INVALID,N/A,{},explore
+191,COc1ccc(N)cc1CNc1c(N)nc(N)nc1N,0.01,{'jnk3': 0.01},middle
+192,INVALID,N/A,{},exploit
+192,INVALID,N/A,{},middle
+193,COc1ccc(N)cc1CNc1c(N)nc2ncnc-2n1Nc1nc2ccccc2[nH]1,0.07,{'jnk3': 0.07},explore
+194,COc1ccc(N)c(F)c1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.28,{'jnk3': 0.28},exploit
+195,COc1ccc(N)c(F)c1CNc1nc(N)cc(Nc2nc3ccccc3[nH]2)n1,0.09,{'jnk3': 0.09},explore
+196,INVALID,N/A,{},exploit
+196,COc1ccc(N)c(F)c1CNc1ncnc2c1ncn2N,0.04,{'jnk3': 0.04},middle
+197,INVALID,N/A,{},explore
+197,COc1ccc(N)cc1CNc1ncnc2c1ncn2Nc1nc2ccccc2[nH]1,0.06,{'jnk3': 0.06},middle
+198,COc1ccc(N)cc1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.31,{'jnk3': 0.31},exploit
+199,COc1cc(O)ccc1CNc1nc(N)cnc1Nc1ncn2c(N)cccc12,0.07,{'jnk3': 0.07},explore
+200,INVALID,N/A,{},exploit
+200,COc1cc(N)ccc1CNc1nc(N)nc2c1ncn2F,0.05,{'jnk3': 0.05},middle
+201,INVALID,N/A,{},explore
+201,INVALID,N/A,{},middle
+202,INVALID,N/A,{},exploit
+202,COc1cc(N)ccc1CNc1nc(N)nc2[nH]cnc12,0.03,{'jnk3': 0.03},middle
+203,INVALID,N/A,{},explore
+203,Nc1ncnc2c1ncn2CNc1ccc2c(c1)[nH]c1ccccc12,0.02,{'jnk3': 0.02},middle
+204,Nc1cc(CNc2ccc(N)c(F)c2CNc2ccc3c(c2)[nH]c2ccccc23)nc(N)n1,0.07,{'jnk3': 0.07},exploit
+205,Nc1cc(CNc2ccc3c(c2)ncn3-c2ccc(F)cc2N)nc(N)n1,0.02,{'jnk3': 0.02},explore
+206,Nc1cnc(Nc2nc3ccccc3[nH]2)c(Nc2cc(N)n(Nc3ccc(N)c(F)c3)c2N)n1,0.19,{'jnk3': 0.19},exploit
+207,INVALID,N/A,{},explore
+207,INVALID,N/A,{},middle
+208,COc1cccc(Nc2nc(N)cnc2Nc2ccccc2NCc2ccc(N)c(F)c2)c1,0.22,{'jnk3': 0.22},exploit
+209,COc1cccc(Nc2nc(N)cnc2Nc2ccccc2NCc2ccc(O)c(F)c2)c1,0.22,{'jnk3': 0.22},explore
+210,COc1ccc(O)c(F)c1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.27,{'jnk3': 0.27},exploit
+211,COc1ccc(O)c(F)c1CNc1nc(N)cnc1Nc1nc2ccccc2[nH]1,0.06,{'jnk3': 0.06},explore
+212,COc1ccc(N)c(CNc2nc(N)cnc2Nc2ncc3ccccc3n2)c1,0.27,{'jnk3': 0.27},exploit
+213,INVALID,N/A,{},explore
+213,COc1ccc(O)c(CNc2ncnc3c2ncn3N)c1,0.02,{'jnk3': 0.02},middle
+214,INVALID,N/A,{},exploit
+214,COc1ccc(O)c(N)c1CNc1cnc(N)nc1F,0.03,{'jnk3': 0.03},middle
+215,COc1ccc(O)c(N)c1CNCc1nc2ccccc2n1N,0.01,{'jnk3': 0.01},explore
+216,INVALID,N/A,{},exploit
+216,COc1ccc(N)cc1CNCc1nc(N)cc(N)n1,0.01,{'jnk3': 0.01},middle
+217,INVALID,N/A,{},explore
+217,COc1ccc(CNc2ncnc(N)c2N)cc1,0.01,{'jnk3': 0.01},middle
+218,COc1ccc(N)c(F)c1CNc1ncnc2[nH]cnc12,0.01,{'jnk3': 0.01},exploit
+219,COc1ccc(CN)c(F)c1CNc1ncnc2ncnc(N)c12,0.02,{'jnk3': 0.02},explore
+220,COc1ccc(F)c(CN)c1Nc1ncc(N)cn1,0.15,{'jnk3': 0.15},exploit
+221,INVALID,N/A,{},explore
+221,INVALID,N/A,{},middle
+222,NCc1ccc(N)cc1Nc1nc(N)cnc1N,0.05,{'jnk3': 0.05},exploit
+223,INVALID,N/A,{},explore
+223,Nc1ccc(CNc2ncnc3nc[nH]c23)cc1N,0.02,{'jnk3': 0.02},middle
+224,Nc1cnc(Nc2ncc3ccccc3n2)c(NCc2c(N)ccc(N)c2F)n1,0.25,{'jnk3': 0.25},exploit
+225,INVALID,N/A,{},explore
+225,INVALID,N/A,{},middle
+226,INVALID,N/A,{},exploit
+226,INVALID,N/A,{},middle
+227,INVALID,N/A,{},explore
+227,INVALID,N/A,{},middle
+228,INVALID,N/A,{},exploit
+228,COc1ccc(CNc2c(N)ccc(Nn3cnc4c(N)ncnc43)c2F)c(N)c1,0.02,{'jnk3': 0.02},middle
+229,COc1ccc(Nc2ncnc(N)n2)c(N)c1N,0.02,{'jnk3': 0.02},explore
+230,COc1ccc(NCc2nc(N)cnc2Nc2ncc3ccccc3n2)c(F)c1,0.35,{'jnk3': 0.35},exploit
+231,COc1ccc(NCc2nc(N)cnc2Nc2cc3n[nH]cc3cn2)c(F)c1OCCN,0.26,{'jnk3': 0.26},explore
+232,INVALID,N/A,{},exploit
+232,INVALID,N/A,{},middle
+233,DUPLICATE,N/A,{},explore
+233,COc1ccc(NCc2nc(N)cnc2Nc2cc3n[nH]cc3cn2)c(Cl)c1OCCN,0.2,{'jnk3': 0.2},middle
+234,COc1ccc(NCc2nc(N)cnc2Nc2ncc3ccccc3n2)c(F)c1N,0.32,{'jnk3': 0.32},exploit
+235,COc1ccc(NCc2ncnc3ccccc23)c(F)c1N,0.04,{'jnk3': 0.04},explore
+236,INVALID,N/A,{},exploit
+236,COc1ccc(N)c(F)c1Nc1ncnc2c1ncn2N,0.1,{'jnk3': 0.1},middle
+237,INVALID,N/A,{},explore
+237,COc1ccc(N)cc1Nc1ncnc2nc(N)c(-c3ccc4ncccc4c3)n12,0.07,{'jnk3': 0.07},middle
+238,DUPLICATE,N/A,{},exploit
+238,COc1ccc(NCc2nc(N)cnc2Nc2ncc3ccccc3n2)c(Cl)c1,0.34,{'jnk3': 0.34},middle
+239,INVALID,N/A,{},explore
+239,COc1ccc(Cl)c(NCc2ncnc3c2ncn3O)c1,0.02,{'jnk3': 0.02},middle
+240,DUPLICATE,N/A,{},exploit
+240,COc1ccc(N)c(Cl)c1CNc1nc(N)cnc1Nc1ncc2ccccc2n1,0.31,{'jnk3': 0.31},middle
+241,INVALID,N/A,{},explore
+241,INVALID,N/A,{},middle
+242,DUPLICATE,N/A,{},exploit
+242,CSc1ccc(F)cc1NCc1nc(N)cnc1Nc1ncc2ccccc2n1,0.33,{'jnk3': 0.33},middle
+243,Nc1cnc(Nc2nc3ccccc3[nH]2)c(CNc2cc(F)ccc2CO)n1,0.12,{'jnk3': 0.12},explore
+244,COc1nc(N)ccc1NCc1nc(N)cnc1Nc1nc2ccccc2[nH]1,0.11,{'jnk3': 0.11},exploit
+245,INVALID,N/A,{},explore
+245,COc1nc(N)ccc1NCc1ncnc2[nH]cnc12,0.03,{'jnk3': 0.03},middle
+246,Nc1ncnc2c1ncn2CNc1ccc(F)cc1Nc1ncc2ccccc2n1,0.29,{'jnk3': 0.29},exploit
+247,INVALID,N/A,{},explore
+247,INVALID,N/A,{},middle
+248,Nc1cnc(CNc2ccc(F)cc2Nc2ncc3ccccc3n2)c(N)n1,0.31,{'jnk3': 0.31},exploit
+249,INVALID,N/A,{},explore
+249,INVALID,N/A,{},middle
+250,COc1ccc(NCc2cc(N)nc(N)n2)c(Nc2ncc3ccccc3n2)c1F,0.32,{'jnk3': 0.32},exploit
+251,INVALID,N/A,{},explore
+251,INVALID,N/A,{},middle
+252,COc1ccc(NCc2nc(N)cc(N)n2)c(Nc2ncc3ccccc3n2)c1F,0.31,{'jnk3': 0.31},exploit
+253,COc1ccc(NCc2nc(N)cc(N)n2)c(NCCO)c1F,0.02,{'jnk3': 0.02},explore
+254,DUPLICATE,N/A,{},exploit
+254,CCOc1ccc(NCc2nc(N)cnc2Nc2ncc3ccccc3n2)c(F)c1,0.33,{'jnk3': 0.33},middle
+255,INVALID,N/A,{},explore
+255,CCOc1ccc(F)c(NCCO)c1NCc1ncnc(N)n1,0.02,{'jnk3': 0.02},middle
+256,CCOc1ccc(F)c(NCCO)c1NCc1nc(N)cnc1Nc1ncc2ccccc2n1,0.28,{'jnk3': 0.28},exploit
+257,INVALID,N/A,{},explore
+257,CCOc1cc(F)c(NCCO)c(NCc2ncnc3c2ncn3N)c1,0.02,{'jnk3': 0.02},middle
+258,INVALID,N/A,{},exploit
+258,INVALID,N/A,{},middle
+259,CCOc1cc(F)c(NCCO)c(NCc2cc(N)ncn2)c1,0.08,{'jnk3': 0.08},explore
+260,INVALID,N/A,{},exploit
+260,CCOc1cc(F)c(NCc2cnc(N)nc2)c(NCc2ncnc3ccccc23)c1,0.15,{'jnk3': 0.15},middle
+261,INVALID,N/A,{},explore
+261,CCOc1cc(F)c(NCc2cnc(N)nc2)c(NCCOc2cn3c4ccccc4n3cn2)c1,0.12,{'jnk3': 0.12},middle
+262,CCOc1cc(F)c(NC(=O)Nc2cncc(N)n2)c(NCc2ncc3ccccc3n2)c1,0.13,{'jnk3': 0.13},exploit
+263,INVALID,N/A,{},explore
+263,INVALID,N/A,{},middle
+264,INVALID,N/A,{},exploit
+264,INVALID,N/A,{},middle
+265,CCOc1cc(F)c(NC(=O)Nc2cnc(N)cn2)c(NCc2ncc3ccccc3n2)c1,0.13,{'jnk3': 0.13},explore
+266,CCOc1cc(F)c(NCc2cnc(N)nc2)c(NCc2ncc3ccccc3n2)c1,0.17,{'jnk3': 0.17},exploit
+267,INVALID,N/A,{},explore
+267,INVALID,N/A,{},middle
+268,CCOc1cc(F)c(NCc2cnc(N)nc2)c(NCc2cnc(N)nc2)c1,0.12,{'jnk3': 0.12},exploit
+269,CCOc1cc(F)c(NCc2cnc(N)nc2)c(NCc2n[nH]c3ccccc23)c1OC,0.11,{'jnk3': 0.11},explore
+270,COC1=CC(F)=CC(NCc2nccnc2N)C1OCNCc1cncc(N)n1,0.01,{'jnk3': 0.01},exploit
+271,COC1=CC(F)=CC(NCc2cncnc2N)C1OCNCc1cncc(N)n1,0.01,{'jnk3': 0.01},explore
+272,INVALID,N/A,{},exploit
+272,INVALID,N/A,{},middle
+273,COC1=CC(F)=CC(NCc2cnc(N)nc2)C1OCCOCCc1cncc(N)n1,0.03,{'jnk3': 0.03},explore
+274,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncc3ccccc3n2)c1,0.36,{'jnk3': 0.36},exploit
+275,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncn3c(N)cccc23)c1,0.12,{'jnk3': 0.12},explore
+276,COc1ccc(F)c(NCc2nc(N)cnc2Nc2nc3ccccc3n2N)c1,0.17,{'jnk3': 0.17},exploit
+277,INVALID,N/A,{},explore
+277,INVALID,N/A,{},middle
+278,INVALID,N/A,{},exploit
+278,INVALID,N/A,{},middle
+279,INVALID,N/A,{},explore
+279,COc1ccc(F)c(NCc2ncnc3c2ncn3N)c1,0.03,{'jnk3': 0.03},middle
+280,COc1ccc(F)c(NCc2cncc(N)n2)c1N,0.02,{'jnk3': 0.02},exploit
+281,COc1ccc(NCc2cnc(N)nc2)c(N)c1,0.05,{'jnk3': 0.05},explore
+282,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncc3cc[nH]c3n2)c1,0.39,{'jnk3': 0.39},exploit
+283,INVALID,N/A,{},explore
+283,INVALID,N/A,{},middle
+284,INVALID,N/A,{},exploit
+284,INVALID,N/A,{},middle
+285,INVALID,N/A,{},explore
+285,DUPLICATE,N/A,{},middle
+286,DUPLICATE,N/A,{},exploit
+286,COC(F)F,0.0,{'jnk3': 0.0},middle
+287,COc1ccc(F)c(NCc2nc(N)cc(N)c2Nc2ncc3cc[nH]c3n2)c1,0.4,{'jnk3': 0.4},explore
+288,INVALID,N/A,{},exploit
+288,INVALID,N/A,{},middle
+289,COc1ccc(F)c(Nc2ncnc(N)n2)c1,0.06,{'jnk3': 0.06},explore
+290,COc1ccc(F)c(CNc2cc(N)cc(N)n2)n1,0.04,{'jnk3': 0.04},exploit
+291,COc1ccc(F)c(CNc2cc(N)cnc2N)n1,0.11,{'jnk3': 0.11},explore
+292,COc1ccc(F)c(CNc2nc(N)cc3[nH]cnc23)n1,0.02,{'jnk3': 0.02},exploit
+293,COc1ccc(F)c(CNc2nccc(N)n2)n1,0.08,{'jnk3': 0.08},explore
+294,COc1ccc(F)c(CNc2nc(N)cc(N)n2)n1,0.03,{'jnk3': 0.03},exploit
+295,INVALID,N/A,{},explore
+295,COc1ccc(F)cc1NCCOc1nc(N)cc(N)n1,0.02,{'jnk3': 0.02},middle
+296,INVALID,N/A,{},exploit
+296,INVALID,N/A,{},middle
+297,INVALID,N/A,{},explore
+297,COc1ccccc1NCCOC1=NC(N)=NC2=NC=NC21c1nccc2ccccc12,0.06,{'jnk3': 0.06},middle
+298,COc1ccc(F)c(NCCOc2cc(N)cc(N)n2)c1,0.03,{'jnk3': 0.03},exploit
+299,COc1ccc(F)c(NCCOc2cc(N)cnc2N)c1,0.03,{'jnk3': 0.03},explore
+300,COc1ccc(F)c(NCc2nc3cc(N)ccc3[nH]2)c1,0.07,{'jnk3': 0.07},exploit
+301,INVALID,N/A,{},explore
+301,INVALID,N/A,{},middle
+302,COc1ccc(F)c(NCc2cc(N)cc(N)n2)c1,0.04,{'jnk3': 0.04},exploit
+303,COc1ccc(F)c(NCc2cnc(N)cn2)c1,0.06,{'jnk3': 0.06},explore
+304,COc1ccc(F)c(NCc2nc(N)c3[nH]ccc3n2)c1,0.06,{'jnk3': 0.06},exploit
+305,COc1ccc(F)c(NCc2cc(N)nc(N)n2)c1,0.04,{'jnk3': 0.04},explore
+306,COc1ccc(F)c(NCc2nc3ncc(N)nc3[nH]2)c1,0.09,{'jnk3': 0.09},exploit
+307,COc1ccc(N)c(CNc2cncc(N)n2)c1,0.04,{'jnk3': 0.04},explore
+308,COc1ccc(NCc2cc(N)cc(N)n2)c(F)c1,0.04,{'jnk3': 0.04},exploit
+309,INVALID,N/A,{},explore
+309,COc1ccc(F)c(NCc2ncc(N)cn2)c1,0.05,{'jnk3': 0.05},middle
+310,INVALID,N/A,{},exploit
+310,INVALID,N/A,{},middle
+311,INVALID,N/A,{},explore
+311,COc1ccc(NCc2ncnc3[nH]c(N)nc23)cc1,0.01,{'jnk3': 0.01},middle
+312,DUPLICATE,N/A,{},exploit
+312,COc1ccc(Cl)c(NCc2nc(N)cnc2Nc2ncc3cc[nH]c3n2)c1,0.38,{'jnk3': 0.38},middle
+313,COc1ccc(Cl)c(NCc2nc(N)cnc2Nc2nc3ccccc3[nH]2)c1,0.13,{'jnk3': 0.13},explore
+314,DUPLICATE,N/A,{},exploit
+314,INVALID,N/A,{},middle
+315,INVALID,N/A,{},explore
+315,COc1ccc(O)c(Cl)c1CNc1ncnc2c1[nH]c1c(N)cccc12,0.04,{'jnk3': 0.04},middle
+316,DUPLICATE,N/A,{},exploit
+316,INVALID,N/A,{},middle
+317,COc1ccc(O)c(Cl)c1CNc1nc(N)cnc1N,0.01,{'jnk3': 0.01},explore
+318,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncc3ccncc3n2)c1,0.41,{'jnk3': 0.41},exploit
+319,INVALID,N/A,{},explore
+319,INVALID,N/A,{},middle
+320,COc1ccc(F)c(NCc2nc(N)cc(N)c2Nc2ncc3ccncc3n2)c1,0.41,{'jnk3': 0.41},exploit
+321,INVALID,N/A,{},explore
+321,COc1ccc(F)c(N)c1Nc1ncnc2c1ncn2N,0.09,{'jnk3': 0.09},middle
+322,INVALID,N/A,{},exploit
+322,COc1ccc(F)c(NCc2ncnc3ncnc(N)c23)c1,0.08,{'jnk3': 0.08},middle
+323,INVALID,N/A,{},explore
+323,NC1=NC=NC2=NC=NC12CNc1ccc(O)cc2nccc1-2,0.03,{'jnk3': 0.03},middle
+324,COc1ccc(Nc2nccnc2N)c(CNc2cncc(N)n2)c1F,0.17,{'jnk3': 0.17},exploit
+325,INVALID,N/A,{},explore
+325,COc1ccc(Nc2cnc(N)cn2)cc1Cn1ccc2cc(O)ccc21,0.16,{'jnk3': 0.16},middle
+326,INVALID,N/A,{},exploit
+326,INVALID,N/A,{},middle
+327,INVALID,N/A,{},explore
+327,COc1ccc(Nc2cnc(N)cn2)cc1CN1c2cc(O)ccc2N=C2C=CN=CC21N,0.14,{'jnk3': 0.14},middle
+328,COc1ccc(F)cc1CNc1nc(N)cnc1Nc1ncc2ccncc2n1,0.35,{'jnk3': 0.35},exploit
+329,COc1cc(O)ccc1CNc1ncnc2[nH]c(Nc3ncc4ccncc4n3)nc12,0.28,{'jnk3': 0.28},explore
+330,DUPLICATE,N/A,{},exploit
+330,COc1ccc(Cl)c(NCc2nc(N)cnc2Nc2ncc3ccncc3n2)c1,0.37,{'jnk3': 0.37},middle
+331,INVALID,N/A,{},explore
+331,INVALID,N/A,{},middle
+332,DUPLICATE,N/A,{},exploit
+332,Nc1cnc(Nc2ncc3ccncc3n2)c(CNc2cc(O)ccc2F)n1,0.43,{'jnk3': 0.43},middle
+333,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncc3cnc4ccccc4n23)c1,0.12,{'jnk3': 0.12},explore
+334,INVALID,N/A,{},exploit
+334,COc1ccc(F)c(NCc2ncnc3c(N)[nH]c(=O)nc23)c1,0.06,{'jnk3': 0.06},middle
+335,COc1ccc(F)c(CNc2cc(N)nc(N)n2)c1,0.03,{'jnk3': 0.03},explore
+336,INVALID,N/A,{},exploit
+336,INVALID,N/A,{},middle
+337,COc1ccc(OC)c(CN(C)Cc2cc(N)nc(N)n2)c1,0.0,{'jnk3': 0.0},explore
+338,INVALID,N/A,{},exploit
+338,COc1ccc(F)c(CCNCCOc2ncn3c2[nH]c2ccccc23)c1,0.05,{'jnk3': 0.05},middle
+339,COc1ccc(F)c(CCNCCOCCc2cnc(N)nc2)c1,0.03,{'jnk3': 0.03},explore
+340,COc1ccc(F)c(CNc2cncc(N)n2)c1,0.06,{'jnk3': 0.06},exploit
+341,COc1ccc(Nc2cnc(N)nc2)cc1,0.07,{'jnk3': 0.07},explore
+342,INVALID,N/A,{},exploit
+342,INVALID,N/A,{},middle
+343,COc1ccc(Nc2cnc(N)nc2)cc1CN,0.03,{'jnk3': 0.03},explore
+344,INVALID,N/A,{},exploit
+344,INVALID,N/A,{},middle
+345,INVALID,N/A,{},explore
+345,INVALID,N/A,{},middle
+346,COc1ccc(F)cc1CNc1ccc(N)nc1,0.04,{'jnk3': 0.04},exploit
+347,COc1ccc(O)cc1Nc1ncc(N)cn1,0.06,{'jnk3': 0.06},explore
+348,COc1ccc(F)c(NCc2nc(N)cnc2Nc2ncc(N)cn2)c1,0.21,{'jnk3': 0.21},exploit
+349,INVALID,N/A,{},explore
+349,COc1ccc(F)cc1NCc1nc(N)cc(N)c1NCc1cc(N)cc(N)n1,0.06,{'jnk3': 0.06},middle
+350,INVALID,N/A,{},exploit
+350,INVALID,N/A,{},middle
+351,INVALID,N/A,{},explore
+351,COc1ccc(F)cc1NCc1nc(N)nc(N)c1NCc1cc(N)cc(N)c1,0.04,{'jnk3': 0.04},middle
+352,INVALID,N/A,{},exploit
+352,COc1cc(F)ccc1CNc1ncnc2c(N)nc(N)nc12,0.03,{'jnk3': 0.03},middle
+353,INVALID,N/A,{},explore
+353,INVALID,N/A,{},middle
+354,Nc1nc(N)c2ncnc(NCc3ccc(F)cc3O)c2n1,0.03,{'jnk3': 0.03},exploit
+355,Nc1nc(N)c2ncnc(NCc3ncnc4ccccc34)c2n1,0.03,{'jnk3': 0.03},explore
+356,COc1c(F)ccc(CNc2ncnc3c(N)nc(N)nc23)c1N,0.02,{'jnk3': 0.02},exploit
+357,Nc1ccc(F)c(NCc2nccnc2N)c1,0.05,{'jnk3': 0.05},explore
+358,COc1c(N)ccc(F)c1NCc1cncc(N)n1,0.01,{'jnk3': 0.01},exploit
+359,COc1c(N)ccc(NC(C)c2cnc(N)cn2)c1N,0.01,{'jnk3': 0.01},explore
+360,COc1ccc(NCc2nc3ccccc3[nH]2)c(F)c1,0.04,{'jnk3': 0.04},exploit
+361,COc1ccc(CNc2nccc(N)n2)c(F)c1,0.1,{'jnk3': 0.1},explore
+362,COc1ccc(CNc2cc(N)cc(N)n2)c(F)c1,0.03,{'jnk3': 0.03},exploit
+363,COc1ccc(CNc2cc(N)cnc2N)c(F)c1,0.05,{'jnk3': 0.05},explore
+364,INVALID,N/A,{},exploit
+364,COc1ccc(F)cc1CNc1ncnc2c1ncn2N,0.04,{'jnk3': 0.04},middle
+365,COc1ccc(CNc2ncnc3c2ncn3NCc2nc3ccccc3[nH]2)cc1,0.08,{'jnk3': 0.08},explore
+366,INVALID,N/A,{},exploit
+366,COc1ccc(F)c(O)c1CNc1ncnc(N)c1NCc1ncc2ccccc2n1,0.04,{'jnk3': 0.04},middle
+367,COc1ccc(O)c(F)c1CNc1nc(N)cc(NCC2=Nc3nc4ccccc4n32)n1,0.08,{'jnk3': 0.08},explore
+368,COc1ccc(O)c(F)c1CNc1nc(N)cc(N)c1NCCNc1ncc(N)cn1,0.15,{'jnk3': 0.15},exploit
+369,COc1ccc(O)c(F)c1NCCNc1nc(N)cc(N)c1OCCNCc1ncc(N)cn1,0.05,{'jnk3': 0.05},explore
+370,INVALID,N/A,{},exploit
+370,INVALID,N/A,{},middle
+371,COc1ccc(O)c(F)c1NCCNc1nc(N)cc(N)c1OCCNCc1cnc(N)cn1,0.07,{'jnk3': 0.07},explore
+372,COc1ccc(O)c(F)c1CNc1nc(N)cc(N)c1OCCNCc1cnc(N)cn1,0.06,{'jnk3': 0.06},exploit
+373,INVALID,N/A,{},explore
+373,INVALID,N/A,{},middle
+374,COc1ccc(F)c(O)c1CNc1nc(N)cc(N)c1OCCNCc1ncc(N)cn1,0.03,{'jnk3': 0.03},exploit
+375,COc1ccc(F)c(O)c1CNc1nc(N)cc(N)c1Cc1ncnc2[nH]cnc12,0.03,{'jnk3': 0.03},explore
+376,COc1ccc(F)c(O)c1CNc1nc(N)cc(N)c1Cc1ncc(N)cn1,0.02,{'jnk3': 0.02},exploit
+377,COc1ccc(O)c(N)c1CNc1cc(N)cc(N)n1,0.01,{'jnk3': 0.01},explore
+378,COc1ccc(F)c(NCc2nccc(N)n2)c1,0.07,{'jnk3': 0.07},exploit
+379,COc1ccc(F)c(CNc2nccc(N)n2)c1,0.09,{'jnk3': 0.09},explore
+380,COc1ccc(F)c(CNc2nc(N)cc(N)n2)c1,0.02,{'jnk3': 0.02},exploit
+381,INVALID,N/A,{},explore
+381,COc1ccc(CNc2ncnc3ncnc(N)c23)cc1,0.02,{'jnk3': 0.02},middle
+382,INVALID,N/A,{},exploit
+382,INVALID,N/A,{},middle
+383,INVALID,N/A,{},explore
+383,COc1ccc(CCNCCOCCn2cnc3c(N)nc(N)nc3c2=O)cc1,0.01,{'jnk3': 0.01},middle
+384,INVALID,N/A,{},exploit
+384,INVALID,N/A,{},middle
+385,INVALID,N/A,{},explore
+385,COc1ccc(CCNCCOCc2ncnc(N)n2)cc1,0.01,{'jnk3': 0.01},middle
+386,INVALID,N/A,{},exploit
+386,COc1ccc(F)cc1CCNCCOc1nccc2cnccc12,0.09,{'jnk3': 0.09},middle
+387,COc1ccc(F)cc1CCNCCOc1ncncc1N,0.03,{'jnk3': 0.03},explore
+388,COc1ccc(F)cc1CNc1cc(N)cc(N)n1,0.02,{'jnk3': 0.02},exploit
+389,COc1ccc(F)cc1CNc1cc(N)nc(N)n1,0.02,{'jnk3': 0.02},explore
+390,INVALID,N/A,{},exploit
+390,COc1ccc(F)cc1CNc1ncnc(N)c1N,0.03,{'jnk3': 0.03},middle
+391,COc1ccc(F)cc1CNc1nc(N)cnc1N,0.05,{'jnk3': 0.05},explore
+392,INVALID,N/A,{},exploit
+392,INVALID,N/A,{},middle
+393,COc1ccc(CNc2nc(N)cnc2Nc2ncnc3[nH]cnc23)cc1,0.05,{'jnk3': 0.05},explore
+394,Nc1cc(N)c(Nc2ncc3ccncc3n2)c(NCc2cc(O)ccc2F)n1,0.39,{'jnk3': 0.39},exploit
+395,COc1cccc(CNc2cc(Nc3cc(N)nc(N)n3)ncn2)c1,0.16,{'jnk3': 0.16},explore
+396,COc1ccc(F)c(CNc2nc(N)cc(N)c2Nc2ncc3ccncc3n2)c1,0.4,{'jnk3': 0.4},exploit
+397,INVALID,N/A,{},explore
+397,COc1ccc(NC[C@H]2N=CNc3ncnc(N)c32)cc1Nc1ncnc2cccnc12,0.1,{'jnk3': 0.1},middle
+398,COc1ccc(F)c(NCC2C(N)=CN=CN2Nc2ncc3ccncc3n2)c1O,0.27,{'jnk3': 0.27},exploit
+399,COc1ccc(F)c(O)c1NCCNc1cnc(N)nc1,0.04,{'jnk3': 0.04},explore
+400,COc1ccc(F)c(O)c1NCCNc1nccc(N)n1,0.07,{'jnk3': 0.07},exploit
+401,COc1ccc(O)c(CNCCNc2ncc(N)cn2)c1,0.06,{'jnk3': 0.06},explore
+402,INVALID,N/A,{},exploit
+402,COc1ccc(O)c(CNCCNc2nc(N)cc(F)n2)c1,0.03,{'jnk3': 0.03},middle
+403,COc1ccc(O)c(CNCc2nc(N)cc(F)n2)c1,0.0,{'jnk3': 0.0},explore
+404,DUPLICATE,N/A,{},exploit
+404,COc1ccc(O)c(CNCCNc2nc(N)cc(Cl)n2)c1,0.01,{'jnk3': 0.01},middle
+405,COc1ccc(O)c(CNCCNc2nc(N)cc(N)n2)c1,0.01,{'jnk3': 0.01},explore
+406,COc1ccc(F)c(CNCCNc2nc(N)cc(N)n2)c1,0.04,{'jnk3': 0.04},exploit
+407,INVALID,N/A,{},explore
+407,COc1ccc(F)c(OCCNc2nc(N)cc(N)n2)c1,0.04,{'jnk3': 0.04},middle
+408,COc1ccc(F)c(NCc2nc(N)cc(N)n2)c1,0.04,{'jnk3': 0.04},exploit
+409,INVALID,N/A,{},explore
+409,INVALID,N/A,{},middle
+410,DUPLICATE,N/A,{},exploit
+410,COc1ccc(Cl)c(NCc2ncnc3ncnc(N)c23)c1,0.02,{'jnk3': 0.02},middle
+411,COc1ccc(Cl)c(NCc2cc(N)nc(N)n2)c1,0.02,{'jnk3': 0.02},explore
+412,COc1ccc(F)c(NCc2cncc(N)n2)c1,0.08,{'jnk3': 0.08},exploit
+413,COc1ccc(F)c(NCc2cnc(N)nc2)c1,0.1,{'jnk3': 0.1},explore
+414,COc1ccc(F)c(NCc2nc(N)cnc3ncnc2-3)c1,0.08,{'jnk3': 0.08},exploit
+415,COc1ccc(F)c(Nc2nccnc2N)c1,0.08,{'jnk3': 0.08},explore
+416,DUPLICATE,N/A,{},exploit
+416,COc1ccc(Cl)c(CNc2nc(N)cc(N)n2)c1,0.01,{'jnk3': 0.01},middle
+417,COc1ccc(N)c(CNc2cc(N)cnc2N)c1,0.02,{'jnk3': 0.02},explore
+418,DUPLICATE,N/A,{},exploit
+418,COc1ccc(F)c(CNc2nc(O)cc(N)c2Nc2ncc3cc(F)cnc3n2)c1,0.37,{'jnk3': 0.37},middle
+419,COc1ccc(F)c(CNc2cnc(N)nc2)c1,0.02,{'jnk3': 0.02},explore
+420,COc1ccc(F)c(CNCc2nccnc2N)c1,0.01,{'jnk3': 0.01},exploit
+421,COc1ccc(F)c(CNCc2nc(N)cnc2N)c1,0.03,{'jnk3': 0.03},explore
+422,INVALID,N/A,{},exploit
+422,INVALID,N/A,{},middle
+423,COc1cc(F)c(CNCCOCC2N=CN=C(N)N2)c(OC)c1,0.04,{'jnk3': 0.04},explore
+424,COc1cc(F)c(CNCC2C=NC(N)=NC2)c(OC)c1,0.02,{'jnk3': 0.02},exploit
+425,COc1cc(F)c(OC)c(Cn2cnc(N)c2N)c1OC,0.0,{'jnk3': 0.0},explore
+426,COc1cc(F)cc(CNCC2C=NC(N)NC2N)c1,0.0,{'jnk3': 0.0},exploit
+427,COc1cc(F)c(CNCC2C=NC(N)N=C2)c(OC)c1,0.05,{'jnk3': 0.05},explore
+428,COc1cc(F)c(CNc2nccnc2N)c(OC)c1,0.01,{'jnk3': 0.01},exploit
+429,INVALID,N/A,{},explore
+429,INVALID,N/A,{},middle
+430,COc1cc(F)c(CNc2cc(N)cc(N)n2)c(OC)c1,0.04,{'jnk3': 0.04},exploit
+431,COc1cc(F)c(OC)c(CNc2ncncc2N)c1,0.03,{'jnk3': 0.03},explore
+432,INVALID,N/A,{},exploit
+432,COc1cc(F)c(O)cc1CNc1cc(N)cc(N)n1,0.04,{'jnk3': 0.04},middle
+433,COc1cc(F)c(O)cc1CNc1nc(N)cc(N)n1,0.0,{'jnk3': 0.0},explore
+434,COc1cc(F)c(O)cc1CNCc1cc(N)cc(N)n1,0.0,{'jnk3': 0.0},exploit
+435,DUPLICATE,N/A,{},explore
+435,INVALID,N/A,{},middle
+436,DUPLICATE,N/A,{},exploit
+436,COc1cc(CNc2nc(N)cc(N)n2)c(OC)cc1F,0.03,{'jnk3': 0.03},middle
+437,COc1cc(CNc2cncc(N)c2)c(OC)cc1F,0.02,{'jnk3': 0.02},explore
+438,INVALID,N/A,{},exploit
+438,INVALID,N/A,{},middle
+439,INVALID,N/A,{},explore
+439,COc1cc(CNc2ncnc3[nH]cnc23)c(OC)cc1F,0.03,{'jnk3': 0.03},middle
+440,INVALID,N/A,{},exploit
+440,COc1cc(F)cc(OC)c1CNc1nc(N)cnc1N,0.05,{'jnk3': 0.05},middle
+441,COc1ccc2nc[nH]c2c1CNc1nc(N)cnc1N,0.0,{'jnk3': 0.0},explore
+442,INVALID,N/A,{},exploit
+442,Nc1nc(NCc2ccc(F)cc2O)c2ncn(N)c2n1,0.04,{'jnk3': 0.04},middle
+443,Nc1ccc(CNc2nc(N)nc3c2ncn3N)nc1,0.03,{'jnk3': 0.03},explore
+444,INVALID,N/A,{},exploit
+444,COc1cc(NCn2cnc3c(N)nc(N)nc32)ccc1F,0.02,{'jnk3': 0.02},middle
+445,COc1cc(F)ccc1OCCNc1cnc(N)nc1,0.02,{'jnk3': 0.02},explore
+446,COc1ccc(F)c(NCCNc2cc(N)cc(N)n2)c1,0.07,{'jnk3': 0.07},exploit
+447,DUPLICATE,N/A,{},explore
+447,COc1ccc(F)c(NCCNc2cc(N)cc(O)n2)c1,0.07,{'jnk3': 0.07},middle
+448,COc1ccc(F)c(NCCNc2nc(N)cc(N)n2)c1,0.05,{'jnk3': 0.05},exploit
+449,COc1ccc(F)c(NCCOCCNc2nc(N)cc(N)n2)c1,0.04,{'jnk3': 0.04},explore
+450,DUPLICATE,N/A,{},exploit
+450,CCOc1ccc(F)c(NCc2nc(N)cc(N)n2)c1,0.03,{'jnk3': 0.03},middle
+451,CCOc1ccc(Nc2cc(N)cc(N)n2)cc1N,0.12,{'jnk3': 0.12},explore
+452,COCc1ccc(NCc2nc(N)cc(N)n2)c(F)c1N,0.03,{'jnk3': 0.03},exploit
+453,COCc1ccc(NCc2cc(N)cc(N)n2)c(F)c1N,0.04,{'jnk3': 0.04},explore
+454,COCc1ccc(F)c(NCc2nc(N)cc(N)n2)c1N,0.02,{'jnk3': 0.02},exploit
+455,COCc1ccc(F)c(CNc2nccc3[nH]cnc23)c1N,0.04,{'jnk3': 0.04},explore
+456,COCc1ccc(F)c(CNc2nc(N)ncc2N)c1N,0.0,{'jnk3': 0.0},exploit
+457,COCc1ccc(F)c(CNc2cncc(N)c2)c1N,0.02,{'jnk3': 0.02},explore
+458,COCc1ccc(F)c(CNc2cc(N)cc(N)n2)c1N,0.03,{'jnk3': 0.03},exploit
+459,COCc1ccc(F)c(CNc2ncncc2N)c1N,0.01,{'jnk3': 0.01},explore
+460,COc1ccc(F)c(CNc2cc(N)cc(N)n2)c1N,0.03,{'jnk3': 0.03},exploit
+461,COc1ccc(F)c(CNc2cnc(N)cc2N)c1N,0.07,{'jnk3': 0.07},explore
+462,COc1ccc(F)c(CNc2nc3ccncc3[nH]2)c1N,0.03,{'jnk3': 0.03},exploit
+463,COc1ccc(F)c(CNc2cncc(N)n2)c1N,0.03,{'jnk3': 0.03},explore
+464,COc1ccc(F)c(CNc2nccc(N)n2)c1N,0.06,{'jnk3': 0.06},exploit
+465,COc1cc(F)cc(CNc2ncc(N)cn2)c1N,0.06,{'jnk3': 0.06},explore
+466,DUPLICATE,N/A,{},exploit
+466,DUPLICATE,N/A,{},middle
+467,COc1cc(O)cc(CNc2ncc(N)cn2)c1N,0.02,{'jnk3': 0.02},explore
+468,INVALID,N/A,{},exploit
+468,COc1cc(F)c(O)c(N)c1CNc1cc(N)cc(N)n1,0.04,{'jnk3': 0.04},middle
+469,INVALID,N/A,{},explore
+469,COc1cc(F)c(O)c(N)c1CNc1ncnc2c(N)cc(N)nc12,0.02,{'jnk3': 0.02},middle
+470,COc1ccc(F)c(NCc2nc(N)cc(N)c2Nc2ncnc3c(N)cc(N)nc23)c1,0.1,{'jnk3': 0.1},exploit
+471,COc1ccc(F)c(NCc2nc(N)cc(N)c2Nc2ncnc3cc4ncnc(N)c4cc23)c1,0.2,{'jnk3': 0.2},explore
+472,INVALID,N/A,{},exploit
+472,INVALID,N/A,{},middle
+473,INVALID,N/A,{},explore
+473,COc1ccc(O)c(F)c1NCCO,0.0,{'jnk3': 0.0},middle
+474,INVALID,N/A,{},exploit
+474,INVALID,N/A,{},middle
+475,INVALID,N/A,{},explore
+475,COc1cc(NCCO)ncn1,0.0,{'jnk3': 0.0},middle
+476,INVALID,N/A,{},exploit
+476,INVALID,N/A,{},middle
+477,COc1ccc(OCCNc2cc(N)ncn2)cc1,0.02,{'jnk3': 0.02},explore
+478,INVALID,N/A,{},exploit
+478,COC1=CC=C(F)C(N)=C(OCCNc2cncc(N)n2)C=C1,0.06,{'jnk3': 0.06},middle
+479,COC1=CC=C(F)C(N)=C(OCCN2C=NC(N)=NC2)C=C1,0.02,{'jnk3': 0.02},explore
+480,DUPLICATE,N/A,{},exploit
+480,COc1ccc(Cl)c(NCc2cc(N)cc(N)n2)c1,0.03,{'jnk3': 0.03},middle
+481,COc1ccc(Cl)c(CNc2ccc(N)nc2)c1,0.02,{'jnk3': 0.02},explore
+482,DUPLICATE,N/A,{},exploit
+482,COc1ccc(Cl)c(CNc2nccc(N)n2)c1,0.11,{'jnk3': 0.11},middle
+483,COc1ccc(Cl)c(CNc2cncc(N)c2)c1,0.0,{'jnk3': 0.0},explore
+484,DUPLICATE,N/A,{},exploit
+484,DUPLICATE,N/A,{},middle
+485,COc1ccc(Cl)c(CNc2cnc(N)nc2)c1,0.02,{'jnk3': 0.02},explore
+486,DUPLICATE,N/A,{},exploit
+486,COc1ccc(Cl)c(CNc2cncc(N)n2)c1,0.03,{'jnk3': 0.03},middle
+487,DUPLICATE,N/A,{},explore
+487,DUPLICATE,N/A,{},middle
+488,COc1ccc(Cl)c(CNc2cc(N)cc(N)n2)c1,0.0,{'jnk3': 0.0},exploit
+489,COc1ccc(O)c(CNc2cnc(N)cn2)c1,0.04,{'jnk3': 0.04},explore
+490,COc1ccc(O)c(CNc2ncnc3[nH]cnc23)c1F,0.01,{'jnk3': 0.01},exploit
+491,COc1ccc(O)c(CNc2cncc(N)c2)c1F,0.01,{'jnk3': 0.01},explore
+492,COc1ccc(O)c(CNc2cc(N)cc(N)n2)c1F,0.04,{'jnk3': 0.04},exploit
+493,COc1ccc(O)c(CN)c1CNc1nccnc1N,0.03,{'jnk3': 0.03},explore
+494,COc1ccc(O)c(CN)c1CNc1nc(N)cc(F)n1,0.01,{'jnk3': 0.01},exploit
+495,INVALID,N/A,{},explore
+495,COc1ccc(O)cc1CNCCNc1nc(N)nc2c1ncn2N,0.03,{'jnk3': 0.03},middle
+496,COc1ccc(F)c(CNCCNc2cc(N)cc(N)n2)n1,0.06,{'jnk3': 0.06},exploit
+497,COc1ccc(F)c(CNCCNc2cc(N)cnc2N)n1,0.07,{'jnk3': 0.07},explore
+498,COc1ccc(F)c(CNc2nc(N)cc(N)c2O)n1,0.02,{'jnk3': 0.02},exploit
+499,COc1ccc(F)c(CNc2cnc(N)cc2N)n1,0.13,{'jnk3': 0.13},explore
+500,COc1ccc(F)c(CNc2nc(N)cc(N)c2Nc2ccc3ncccn23)n1,0.11,{'jnk3': 0.11},exploit

@@ -1,0 +1,389 @@
+﻿expert_id,description
+1,"The target constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core atoms: 2 carbon atoms (C), 1 sulfur atom (S), and 2 oxygen atoms (O).
+- Connectivity:
+  - A sulfur atom (S) is bonded to one carbon atom (C) indicated by ""[#6]"" (generic carbon).
+  - The sulfur atom is doubly bonded to two oxygen atoms (=O, =O), forming two S=O double bonds.
+- Functional groups:
+  - The presence of a sulfonyl group (–SO2–) attached to a carbon.
+- Topology:
+  - No ring systems; the structure is acyclic.
+- Overall, this corresponds to a methylsulfonyl fragment or a sulfonyl substituent attached to a carbon.
+
+Summary: The reference structure consists of a methylsulfonyl moiety characterized by a sulfur atom doubly bonded to two oxygens and singly bonded to a carbon atom, with no ring systems present."
+2,"The target constraint specifies the substructure ""CS([#6])(=O)=O"" as forbidden. This fragment can be structurally decoded as follows:
+
+- Central atom: Sulfur (S)
+- Sulfur is bonded to:
+  - One carbon atom (C) which itself is connected to another carbon atom (indicated by [#6], generic carbon)
+  - Two double-bonded oxygen atoms (=O), making the sulfur atom part of a sulfonyl functional group
+- Overall, this is a sulfonyl moiety (–SO2–) attached to a carbon substituent
+- No rings are present in this fragment
+- Total atom count: 2 carbon atoms, 1 sulfur atom, 2 oxygen atoms
+- The structure corresponds to a sulfonyl group linked to an alkyl or aryl carbon, i.e., a sulfone-type fragment or sulfonyl substituent on a carbon framework
+
+In summary, the forbidden fragment consists of a sulfonyl group (S double bonded to two oxygens) attached via sulfur to a carbon substituent, with no ring systems."
+3,"The reference structure described by the SMARTS ""CS([#6])(=O)=O"" consists of the following chemical components and features:
+
+- Core atoms:
+  - 1 sulfur atom (S)
+  - 2 oxygen atoms (O), each double bonded to the sulfur (S=O)
+  - 2 carbon atoms (C)
+
+- Topological linkages:
+  - One carbon atom directly bonded to the sulfur atom (S–C single bond)
+  - The sulfur atom is doubly bonded to two oxygen atoms (sulfonyl group, S(=O)2)
+  - The sulfur is bonded to a carbon substituent which is further bonded to another carbon (as indicated by the [#6] atom connected to S and the additional carbon in the formula)
+
+- Functional groups:
+  - Sulfonyl group (–SO2–), characterized by sulfur doubly bonded to two oxygens
+  - Alkyl substitution on sulfur (methyl or alkyl carbon substituent)
+
+- Ring systems:
+  - None detected; the structure is acyclic
+
+In summary, this fragment corresponds to a sulfonyl group attached to a carbon substituent, with no ring systems and a total of 2 carbons, 1 sulfur, and 2 oxygens arranged as a sulfonyl moiety linked to an alkyl carbon."
+4,"The target constraint structure ""CS([#6])(=O)=O"" can be chemically decoded as follows:
+
+- Core atoms and connectivity:
+  - One sulfur (S) atom centrally bonded.
+  - Two oxygen (O) atoms doubly bonded to sulfur, forming two S=O double bonds.
+  - One carbon (C) atom single bonded to sulfur.
+  - The carbon atom is further connected to another carbon atom (indicated by [#6]), likely representing an alkyl or aryl substituent attached to the sulfur.
+
+- Functional groups:
+  - Sulfonyl group (–SO2–): sulfur atom bonded to two oxygens via double bonds.
+  - Alkyl or aryl substituent attached to sulfur via carbon.
+
+- Topology:
+  - No ring systems present.
+  - Linear or branched chain connectivity around the sulfonyl moiety.
+
+- Atom count:
+  - Total 2 carbon atoms.
+  - 1 sulfur atom.
+  - 2 oxygen atoms.
+
+- Overall, this describes a sulfone functional group attached to a carbon substituent, specifically a methylsulfone fragment (methyl-SO2-)."
+5,"The target constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core Atoms and Connectivity:
+  - One sulfur (S) atom bonded to:
+    - One carbon (C) atom (specified as [#6], i.e., any carbon atom).
+    - Two oxygen (O) atoms, each double bonded to the sulfur (S=O), indicating sulfonyl functionality.
+  - The carbon connected to sulfur is also bonded to a methyl group (C), as implied by ""CS"".
+
+- Functional Groups:
+  - Sulfonyl group (–S(=O)2–) attached directly to a carbon atom.
+  - The carbon bonded to sulfur is likely a methyl group (–CH3) given the formula ""CS"" and total atom counts.
+
+- Topology and Structure:
+  - No ring systems present.
+  - The fragment corresponds to a methylsulfonyl moiety (methyl–S(=O)2–).
+
+- Atom Counts and Stoichiometry:
+  - Total atoms: 2 carbons, 1 sulfur, 2 oxygens.
+  - Matches the exact full atom budget.
+
+In summary, the forbidden substructure is a methylsulfonyl group, consisting of a sulfur atom double bonded to two oxygens and single bonded to a methyl carbon."
+6,"The target constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core atoms: 2 carbon atoms (C), 1 sulfur atom (S), and 2 oxygen atoms (O).
+- Connectivity:
+  - A sulfur atom (S) is bonded to one carbon atom (C) that is unspecified but implied as an aliphatic carbon ([#6]).
+  - The sulfur atom is double bonded to two oxygen atoms (=O, =O), indicating sulfone or sulfonyl-like connectivity.
+- Functional groups:
+  - The sulfur atom with two double-bonded oxygens corresponds to a sulfonyl group (–SO2–).
+  - The sulfur is also single bonded to a carbon atom, which itself is bonded to another carbon (the [#6] in parentheses likely denotes a carbon substituent attached to the S).
+- Ring systems: None detected; the structure is acyclic.
+- Topology: Linear or branched chain fragment containing a sulfonyl functional group attached to carbon atoms.
+
+In summary, the forbidden motif is a sulfonyl group (–SO2–) directly attached to carbon atoms, without any ring structures, consisting of exactly 2 carbons, 1 sulfur, and 2 oxygens."
+7,"The reference structure ""CS([#6])(=O)=O"" can be decoded as follows:
+
+- Core atoms and connectivity:
+  - A central sulfur (S) atom.
+  - The sulfur is bonded to one carbon atom (#6).
+  - The sulfur is double bonded to two oxygen atoms (=O) twice, indicating two sulfonyl-type double bonds.
+
+- Functional groups:
+  - The sulfur with two double-bonded oxygens corresponds to a sulfonyl functional group (–SO2–).
+  - The carbon connected to sulfur is a generic carbon substituent (alkyl or aryl carbon).
+
+- Topology and ring systems:
+  - No ring systems are present.
+  - The structure is linear or branched but acyclic.
+
+- Overall chemical identity:
+  - This is a sulfone or sulfonyl-containing moiety where sulfur is bonded to one carbon and two oxygen atoms via double bonds.
+  - The minimal fragment corresponds to a methylsulfonyl group (methyl-SO2-) if the carbon is methyl, but here the carbon is generic.
+
+Summary: The forbidden substructure consists of a sulfonyl group (S=O double bonds twice) attached directly to a carbon atom, with no rings, totaling 2 carbons (including the generic carbon), 1 sulfur, and 2 oxygens."
+8,"The target constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core atoms:
+  - 1 sulfur (S) atom
+  - 2 oxygen (O) atoms
+  - 2 carbon (C) atoms total, one explicitly indicated by ""[#6]"" attached to S, and one as the methyl carbon directly bonded to S
+
+- Functional groups and bonding:
+  - A sulfonyl-type moiety where sulfur is bonded to two oxygen atoms via double bonds (=O)
+  - The sulfur is also bonded to a carbon atom that is a methyl group (–CH3), indicated by ""C"" attached directly to S
+  - The ""[#6]"" notation indicates a carbon atom attached to the sulfur, which can be any carbon environment but here corresponds to the methyl carbon
+  - No ring systems present; the structure is fully acyclic
+
+- Topological features:
+  - A sulfone functional group: sulfur center doubly bonded to two oxygens (S(=O)2)
+  - The sulfur is tetrahedral, bonded to two oxygens and two carbons (one being the methyl)
+  - The molecule is a methylsulfonyl fragment (methylsulfonyl group)
+
+In summary, the reference structure consists of a methylsulfonyl group: a sulfur atom bonded to a methyl carbon and two double-bonded oxygens, with no rings or additional atoms beyond these four heavy atoms (C2, S1, O2)."
+9,"The target constraint specifies the substructure ""CS([#6])(=O)=O"" which can be decoded as follows:
+
+- Central atom: Sulfur (S)
+- Attached substituents on sulfur:
+  - One carbon atom (C) connected via a single bond (the [#6] indicates any carbon atom)
+  - Two double-bonded oxygen atoms (=O), indicating sulfone or sulfonyl-like functionality
+- Total atom count: 2 carbons, 1 sulfur, 2 oxygens
+- No ring systems present
+- Core scaffold: acyclic
+- Functional groups present:
+  - Sulfonyl group (S double bonded to two oxygens)
+  - Carbon attached directly to sulfur (alkyl or aryl carbon)
+- Topological linkage: carbon-sulfur double oxygen motif, typical of sulfone or sulfonyl moiety attached to a carbon substituent
+
+This chemical fragment corresponds to a sulfonyl substituent (R–S(=O)2–R') where one side is a carbon substituent and the other carbon is unspecified but present. The exact structure is a sulfonyl group bound to carbon atoms, with no rings involved."
+10,"The given structural constraint ""CS([#6])(=O)=O"" corresponds to a specific molecular fragment with the following detailed chemical composition and topology:
+
+- Core Atom Framework:
+  - One sulfur atom (S) as the central heteroatom.
+  - Two carbon atoms (C), one directly bonded to sulfur as a substituent ([#6] denotes any carbon atom).
+  
+- Functional Groups:
+  - One methyl group attached to sulfur (indicated by ""C"" bonded to S).
+  - Two double-bonded oxygen atoms (=O) attached to the sulfur, forming sulfonyl functionality.
+  
+- Overall Fragment Identity:
+  - This fragment represents a methylsulfonyl group (–SO2–CH3).
+  
+- Topology and Connectivity:
+  - The sulfur is tetra-coordinated: bonded to one methyl carbon and two oxygens via double bonds.
+  - No ring systems or cyclic structures are present.
+  
+- Physicochemical Implications:
+  - The sulfonyl group is strongly electron-withdrawing and polar.
+  - The fragment is small, with a total of 2 carbons, 1 sulfur, and 2 oxygens.
+  
+In summary, this forbidden fragment is a linear methylsulfonyl moiety, characterized by a sulfur atom double-bonded to two oxygens and single-bonded to a methyl carbon, with no ring structures involved."
+11,"The target constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core Atom Composition:
+  - 1 Carbon atom bonded to sulfur (indicated by [#6] as a carbon atom).
+  - 1 Sulfur atom.
+  - 2 Oxygen atoms.
+
+- Functional Groups:
+  - A sulfonyl functional group where sulfur is doubly bonded to two oxygen atoms (=O, =O).
+  - The sulfur is also bonded to a carbon atom (alkyl or aryl carbon).
+  - The carbon attached to sulfur is a single carbon atom without rings or additional substituents specified.
+
+- Topology and Connectivity:
+  - Linear connectivity: Carbon–Sulfur–(double bonded Oxygen)2.
+  - No ring systems present.
+  - The carbon attached to sulfur is likely a methyl group (C–S), given only 2 carbons total and no rings.
+
+- Overall Structural Identity:
+  - This is the methylsulfonyl moiety (CH3–S(=O)2–), a sulfonyl functional group bonded to a methyl carbon.
+  - No additional complexity or branching; minimalistic sulfonyl substituent.
+
+Summary: The forbidden structural motif consists of a methylsulfonyl group, comprising a sulfur atom doubly bonded to two oxygens and singly bonded to a methyl carbon, with no ring structures and a total of 2 carbons, 1 sulfur, and 2 oxygens."
+12,"The given constraint structure ""CS([#6])(=O)=O"" corresponds to the following chemical components and topology:
+
+- Core atoms: 1 sulfur (S) atom, 2 oxygen (O) atoms, and 2 carbon (C) atoms in total.
+- Functional groups:
+  - A sulfonyl group (–SO2–) is present, characterized by a sulfur atom double bonded to two oxygens.
+- Connectivity:
+  - The sulfur atom is bonded to a carbon atom (C) which is further connected to another carbon atom (indicated by [#6], a generic carbon atom).
+  - No ring structures are present; the scaffold is fully acyclic.
+- Topological features:
+  - The sulfur is in the oxidation state consistent with sulfone/sulfonyl functionality.
+  - The carbon attached directly to sulfur is part of the chain, likely a methyl or alkyl substituent given the ""CS"" fragment.
+- Overall, the fragment corresponds structurally to a methylsulfonyl group (methyl–SO2–), i.e., a methyl sulfone moiety.
+
+Summary:
+- 2 carbon atoms total: one methyl directly bonded to sulfur, another carbon bonded to the methyl carbon.
+- 1 sulfur atom in sulfonyl oxidation state.
+- 2 double-bonded oxygens to sulfur (sulfonyl group).
+- No rings or cyclic systems.
+- Linear, acyclic sulfonyl-containing fragment."
+13,"The reference structure ""CS([#6])(=O)=O"" can be decoded as follows:
+
+- Core atoms and connectivity:
+  - One sulfur atom (S) as the central atom.
+  - One carbon atom (C) directly bonded to the sulfur.
+  - Two oxygen atoms (O) doubly bonded to the sulfur (S=O and S=O), representing two sulfonyl-type double bonds.
+  - The sulfur is connected to a carbon substituent, where the carbon itself is bonded to another carbon atom indicated by ""[#6]"" (generic carbon atom).
+
+- Functional groups:
+  - Sulfonyl group (–SO2–) characterized by sulfur doubly bonded to two oxygens.
+  - A methyl or alkyl substituent attached to sulfur via carbon (the ""CS"" linkage).
+
+- Topological and structural features:
+  - No ring systems present.
+  - Linear or branched alkyl-sulfonyl fragment.
+  - Exact atom count: 2 carbons, 1 sulfur, 2 oxygens.
+  - The sulfur is in a high oxidation state (+6), typical of sulfone or sulfonyl functional groups.
+
+Summary:
+This fragment corresponds to a sulfonyl moiety attached to a small alkyl group (likely methylsulfonyl). It consists of a sulfur atom doubly bonded to two oxygens and singly bonded to a carbon chain with two carbons total. No rings or aromaticity are involved."
+14,"The reference structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core Atoms: 
+  - 1 sulfur (S) atom
+  - 2 carbon (C) atoms total (one explicitly indicated as [#6], the other implied attached to S)
+  - 2 oxygen (O) atoms
+
+- Functional Groups:
+  - Sulfur atom bonded to one carbon atom (alkyl or aryl carbon indicated by [#6])
+  - The sulfur atom is doubly bonded to two oxygen atoms, indicating a sulfone or sulfonyl-type moiety
+  - The SMILES suggests a sulfonyl group attached to a carbon substituent (CS(=O)=O fragment)
+
+- Topology:
+  - No ring systems are present
+  - The sulfur is tetra-coordinated: bonded to one carbon and two double-bonded oxygens
+  - The carbon attached to sulfur is a single carbon center (alkyl or aryl)
+
+- Overall:
+  This is a sulfonyl functional group (R–S(=O)_2–R'), where one R group is a carbon substituent, and the other attachment is implicit but here represented as a carbon substituent as well (CS fragment). The exact structure corresponds to a methylsulfonyl or similar sulfonyl fragment attached to a carbon.
+
+Summary: The forbidden motif consists of a sulfonyl group (S atom doubly bonded to two oxygens) attached directly to a carbon atom (alkyl or aryl), with no ring structures, totaling 2 carbons, 1 sulfur, and 2 oxygens."
+15,"The target constraint specifies the substructure ""CS([#6])(=O)=O"" which can be decoded as follows:
+
+- Core atoms and connectivity:
+  - One sulfur (S) atom centrally bonded.
+  - The sulfur is bonded to one carbon atom (C) that is further bonded to another carbon atom ([#6] denotes any carbon).
+  - The sulfur bears two double-bonded oxygens (=O), indicating two S=O bonds.
+
+- Functional groups and features:
+  - The sulfur atom is in a sulfonyl functional group context (S with two double-bonded oxygens).
+  - The sulfur is connected to a carbon substituent rather than directly to heteroatoms or hydrogens.
+  - No rings present; the structure is acyclic.
+  - The total atom count is 2 carbons, 1 sulfur, and 2 oxygens, consistent with a sulfonyl moiety attached to a carbon substituent.
+
+- Topological and chemical interpretation:
+  - This corresponds to a sulfonyl substituent (–SO2–) linked to a carbon atom.
+  - The pattern excludes any ring systems or extended conjugation involving the sulfur.
+  - The sulfur is in its highest common oxidation state (+6) with two double-bonded oxygens.
+
+Summary: The reference structure consists of a sulfonyl group (S=O double bonds twice) attached to a carbon substituent, with no rings, totaling 2 carbons, 1 sulfur, and 2 oxygens."
+16,"The isolated constraint specifies the forbidden substructure ""CS([#6])(=O)=O"" with the following detailed chemical composition and topology:
+
+- Atom count and types:
+  - Carbon (C): 2 atoms total
+    - One carbon atom directly bonded to sulfur (S)
+    - One carbon atom represented by [#6], indicating any carbon atom connected to sulfur
+  - Sulfur (S): 1 atom
+  - Oxygen (O): 2 atoms
+
+- Connectivity and bonding:
+  - The sulfur atom is bonded to one carbon atom (C) and double-bonded to two oxygen atoms (=O, =O), indicating a sulfonyl functional group.
+  - The carbon atom bonded to sulfur ([#6]) is a generic carbon substituent, likely an alkyl or aryl group.
+  - The other carbon atom (C) is directly bonded to sulfur (S).
+
+- Functional groups:
+  - Sulfonyl group (S(=O)₂) attached to a carbon substituent.
+  - The overall moiety corresponds to a sulfonyl substituent attached to a carbon atom.
+
+- Topology:
+  - No ring systems are present.
+  - The structure is acyclic.
+  - The fragment represents a sulfone-like fragment where the sulfur is bonded to carbon and two oxygens.
+
+In summary, the forbidden substructure is a sulfonyl group (S double bonded to two oxygens) attached to a carbon substituent, with a total of 2 carbon atoms, 1 sulfur, and 2 oxygens, arranged acyclically without any ring systems."
+17,"The constraint structure ""CS([#6])(=O)=O"" can be dissected as follows:
+
+- Core atoms and connectivity:
+  - One sulfur (S) atom bonded to one carbon (C) atom.
+  - The carbon atom connected to the sulfur is also bonded to another carbon atom (indicated by [#6], generic carbon).
+- Functional groups:
+  - The sulfur atom is doubly bonded to two oxygen atoms (=O, =O), indicating a sulfonyl group.
+- Overall fragment identity:
+  - This is a sulfonyl functional group attached to a carbon atom, specifically a methylsulfonyl moiety (a methyl group attached to a sulfonyl).
+- Topology:
+  - No rings are present.
+  - The fragment consists of a linear arrangement: methyl group (C) – sulfonyl sulfur (S) – two double bonded oxygens (O=).
+- Atom count:
+  - 2 carbon atoms total (one methyl carbon, one carbon attached to sulfonyl).
+  - 1 sulfur atom.
+  - 2 oxygen atoms double bonded to sulfur.
+- No additional heteroatoms or substituents indicated.
+
+Summary: The forbidden fragment is a methylsulfonyl group, characterized by a sulfur atom doubly bonded to two oxygens (sulfonyl) and singly bonded to a carbon atom that is further connected to another carbon. This fragment lacks ring structures and contains exactly 2 carbons, 1 sulfur, and 2 oxygens."
+18,"The specified molecular constraint corresponds to the SMARTS pattern: CS([#6])(=O)=O.
+
+Structural decoding of this fragment reveals the following components:
+
+- Central Atom: Sulfur (S) atom.
+- Connectivity:
+  - The sulfur is bonded to a carbon atom (C) which itself is connected to another carbon atom (indicated by [#6])—specifically, the sulfur is attached to a carbon substituent.
+  - The sulfur atom is double bonded to two oxygen atoms (=O and =O), forming two sulfur-oxygen double bonds.
+- Functional Group Identity:
+  - This pattern corresponds to a sulfonyl group (R–SO2–), where the sulfur atom is in a +6 oxidation state and bonded to two oxygens via double bonds.
+- Atom Count and Topology:
+  - Total atoms: 2 carbons, 1 sulfur, 2 oxygens.
+  - No ring systems are present; the fragment is acyclic.
+- Core features:
+  - The fragment is essentially a sulfonyl substituent attached to a carbon atom. The carbon directly bonded to sulfur is further connected to another carbon.
+
+In summary, this forbidden fragment is a sulfonyl moiety (–SO2–) attached to a carbon framework, characterized by a sulfur atom double bonded to two oxygens and single bonded to a carbon substituent, with no ring structures involved."
+19,"The target constraint structure ""CS([#6])(=O)=O"" can be decoded as follows:
+
+- Core atoms:
+  - One sulfur (S) atom centrally bonded.
+  - Two oxygen (O) atoms doubly bonded to sulfur, forming two S=O bonds.
+  - Two carbon (C) atoms total: one explicitly bonded to sulfur (the [#6] placeholder indicates a carbon substituent), and one additional carbon attached to that substituent carbon.
+
+- Functional groups:
+  - Sulfonyl group (–SO2–) characterized by sulfur doubly bonded to two oxygens.
+  - The sulfur is bonded to a carbon substituent (alkyl or aryl).
+  - The carbon substituent bonded to sulfur is further bonded to another carbon, making it a methyl or alkyl substituent attached to sulfur.
+
+- Topology:
+  - No ring systems present.
+  - Linear or branched chain connectivity with sulfur as a central atom bonded to two oxygens and one carbon substituent.
+
+- Overall, the structure corresponds to a sulfone moiety with a methyl or alkyl substituent on sulfur: methylsulfonyl fragment (–SO2–CH3).
+
+Summary:
+- 2 carbon atoms total (one bonded directly to sulfur, one bonded to that carbon).
+- 1 sulfur atom bonded to two oxygens via double bonds (sulfonyl group).
+- No rings.
+- Functional group: methylsulfonyl (–SO2–CH3) or sulfone fragment."
+20,"The given structural constraint corresponds to the substructure defined by the SMARTS pattern: CS([#6])(=O)=O.
+
+Dissection of this substructure:
+
+- Atoms:
+  - 1 sulfur (S) atom
+  - 2 oxygen (O) atoms
+  - 2 carbon (C) atoms total, with one carbon explicitly bonded to sulfur and another carbon atom connected as a substituent ([#6])
+
+- Bonding and Functional Groups:
+  - The sulfur atom is bonded to one carbon atom (C) and double bonded to two oxygen atoms (=O, =O), indicating a sulfonyl group.
+  - The sulfur is in a sulfonyl (SO2) oxidation state.
+  - The carbon directly attached to sulfur (the first C in ""CS"") is a methyl group (C) bonded to sulfur.
+  - The other carbon ([#6]) attached to sulfur is unspecified but is a carbon atom; this implies the sulfur is bonded to two carbons in total: one methyl and one generic carbon substituent.
+  
+- Topology:
+  - No rings present.
+  - Linear or branched connectivity involving a sulfonyl sulfur atom bonded to two carbon atoms and two double-bonded oxygens.
+
+- Summary of key components:
+  - Sulfonyl functional group (S(=O)2)
+  - Methyl substituent attached to sulfur
+  - Another carbon substituent attached to sulfur
+  - Absence of ring systems
+  - Total atom count: 2 carbons, 1 sulfur, 2 oxygens
+
+This substructure is essentially a sulfone moiety with two carbon substituents attached to the sulfur, one of which is a methyl group."

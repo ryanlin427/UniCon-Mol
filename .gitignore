@@ -1,0 +1,33 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments & Conda artifacts
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, API keys & local job scripts/logs
+*.env
+*.key
+secrets.json
+*.job.o*
+*.job.e*
+*.pbs.o*
+*.pbs.e*
+
+# scratch outputs
+TARTARUS_SCRATCH/
